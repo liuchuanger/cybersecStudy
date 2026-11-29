@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>网络安全学习地图</title>
+  <style>
+    :root {
+      --bg: #12110f;
+      --ink: #f3eee6;
+      --muted: #a79f93;
+      --line: #3c362e;
+      --base: #e2b657;
+      --web: #7ec4d4;
+      --net: #8fce9f;
+      --bin: #e09a72;
+      --merge: #e7e1d6;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+    }
+
+    button:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 100%;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px 22px 28px;
+    }
+
+    header,
+    .stage {
+      width: 100%;
+      min-width: 0;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      column-gap: 28px;
+      row-gap: 10px;
+      align-items: end;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Microsoft YaHei", serif;
+      font-size: 28px;
+      font-weight: 500;
+    }
+
+    .lede {
+      margin: 0;
+      max-width: 46em;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+      align-self: center;
+    }
+
+    .legend {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .legend button {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: transparent;
+      font-size: 13px;
+      line-height: 1;
+      padding: 6px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .legend button[aria-pressed="true"] { background: #26231e; }
+    .legend button[data-focus="base"][aria-pressed="true"] { border-color: var(--base); color: var(--base); }
+    .legend button[data-focus="web"][aria-pressed="true"] { border-color: var(--web); color: var(--web); }
+    .legend button[data-focus="net"][aria-pressed="true"] { border-color: var(--net); color: var(--net); }
+    .legend button[data-focus="bin"][aria-pressed="true"] { border-color: var(--bin); color: var(--bin); }
+    .legend button[data-focus="merge"][aria-pressed="true"] { border-color: var(--merge); color: var(--merge); }
+    .legend button[data-focus="all"][aria-pressed="true"] { border-color: var(--ink); }
+
+    .stage {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: 18px;
+      align-items: start;
+      min-width: 0;
+    }
+
+    #map {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .band {
+      --c: var(--ink);
+      --dot: 12px;
+      --line: 2px;
+      display: grid;
+      grid-template-columns: 108px minmax(0, 1fr);
+      gap: 8px 12px;
+      align-items: start;
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 14px 16px;
+    }
+
+    .band[data-lane="base"] {
+      --c: var(--base);
+      --dot: 14px;
+      --line: 3px;
+      background: rgba(226, 182, 87, 0.1);
+      border-color: rgba(226, 182, 87, 0.5);
+    }
+
+    .band[data-lane="web"] {
+      --c: var(--web);
+      background: rgba(126, 196, 212, 0.06);
+      border-color: rgba(126, 196, 212, 0.28);
+    }
+
+    .band[data-lane="net"] {
+      --c: var(--net);
+      background: rgba(143, 206, 159, 0.06);
+      border-color: rgba(143, 206, 159, 0.28);
+    }
+
+    .band[data-lane="bin"] {
+      --c: var(--bin);
+      background: rgba(224, 154, 114, 0.06);
+      border-color: rgba(224, 154, 114, 0.28);
+    }
+
+    .band[data-lane="merge"] {
+      --c: var(--merge);
+      background: rgba(231, 225, 214, 0.05);
+      border-color: rgba(231, 225, 214, 0.28);
+    }
+
+    .band.is-quiet {
+      background: transparent;
+      border-color: #2a261f;
+    }
+
+    .band.is-quiet .band-name { opacity: 0.38; }
+
+    .band-name {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--c);
+      text-align: left;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.35;
+      cursor: pointer;
+    }
+
+    .track {
+      display: grid;
+      column-gap: 0;
+      row-gap: 16px;
+      min-width: 0;
+    }
+
+    .base-track { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+    .lane-track { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+
+    .station {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      margin: 0;
+      padding: 0 4px;
+      border: 0;
+      background: none;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .station::before {
+      content: "";
+      position: absolute;
+      z-index: 0;
+      top: calc((var(--dot) - var(--line)) / 2);
+      left: 0;
+      right: 0;
+      height: var(--line);
+      background: var(--c);
+    }
+
+    .base-track .station:first-child::before { left: 50%; }
+    .base-track .station:last-child::before { right: 50%; }
+
+    .lane-track .station:nth-child(6n+1)::before { left: 50%; }
+    .lane-track .station:nth-child(6n)::before,
+    .lane-track .station:last-child::before { right: 50%; }
+
+    .dot {
+      position: relative;
+      z-index: 1;
+      width: var(--dot);
+      height: var(--dot);
+      border: 2px solid var(--c);
+      border-radius: 50%;
+      background: #17140f;
+    }
+
+    .name {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 100%;
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .idx {
+      display: block;
+      color: var(--c);
+      font-size: 11px;
+      line-height: 1;
+    }
+
+    .station[aria-pressed="true"] .dot {
+      background: var(--c);
+      outline: 2px solid var(--c);
+      outline-offset: 3px;
+    }
+
+    .station.is-dim { opacity: 0.22; }
+
+    .card {
+      position: sticky;
+      top: 16px;
+      max-height: calc(100vh - 32px);
+      overflow: auto;
+      border: 1px solid var(--line);
+      background: #1b1916;
+      padding: 16px 16px 18px;
+    }
+
+    .card .kicker {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .card[data-lane="base"] .kicker { color: var(--base); }
+    .card[data-lane="web"] .kicker { color: var(--web); }
+    .card[data-lane="net"] .kicker { color: var(--net); }
+    .card[data-lane="bin"] .kicker { color: var(--bin); }
+    .card[data-lane="merge"] .kicker { color: var(--merge); }
+
+    .card h2 {
+      margin: 4px 0 8px;
+      font-family: Georgia, "Microsoft YaHei", serif;
+      font-size: 22px;
+      font-weight: 500;
+    }
+
+    .card .en {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .card h3 {
+      margin: 12px 0 4px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 1100px) {
+      .app { padding: 14px 12px 24px; }
+      header { grid-template-columns: minmax(0, 1fr); }
+      .stage { grid-template-columns: minmax(0, 1fr); }
+      .card { position: static; max-height: none; }
+      .band { grid-template-columns: minmax(0, 1fr); }
+      .base-track,
+      .lane-track { grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); }
+      .station::before { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      h1 { font-size: 24px; }
+      .lede { max-width: none; }
+      .legend {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .legend button {
+        width: 100%;
+        white-space: normal;
+        line-height: 1.3;
+      }
+      .base-track,
+      .lane-track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .band, .station, .band-name { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>网络安全学习地图</h1>
+      <p class="lede">最亮的是地基。点一个点，其他点变淡；点分类，只留一条线。</p>
+      <div class="legend" role="group" aria-label="显示哪一条线">
+        <button type="button" data-focus="all" aria-pressed="true">全图</button>
+        <button type="button" data-focus="base">地基</button>
+        <button type="button" data-focus="web">Web 安全</button>
+        <button type="button" data-focus="net">网络与流量</button>
+        <button type="button" data-focus="bin">系统与二进制</button>
+        <button type="button" data-focus="merge">汇合</button>
+      </div>
+    </header>
+    <div class="stage">
+      <div id="map" aria-label="学习地图"></div>
+      <aside class="card" id="card" aria-live="polite"></aside>
+    </div>
+  </div>
+  <script src="map-data.js"></script>
+  <script>
+    const byId = Object.create(null);
+    const laneOf = Object.create(null);
+    MAP.nodes.forEach((node) => {
+      byId[node.id] = node;
+    });
+    MAP.lanes.forEach((lane) => {
+      laneOf[lane.id] = lane;
+    });
+
+    const mapEl = document.getElementById("map");
+    const card = document.getElementById("card");
+    let mode = "overview";
+    let lane = null;
+    let selected = null;
+
+    function add(parent, tag, attrs) {
+      const node = document.createElement(tag);
+      if (attrs) {
+        Object.keys(attrs).forEach((key) => {
+          if (attrs[key] != null) node.setAttribute(key, attrs[key]);
+        });
+      }
+      parent.appendChild(node);
+      return node;
+    }
+
+    function renderMap() {
+      MAP.lanes.forEach((laneInfo) => {
+        const band = add(mapEl, "section", { class: "band", "data-lane": laneInfo.id });
+        const name = add(band, "button", {
+          type: "button",
+          class: "band-name",
+          "data-lane": laneInfo.id
+        });
+        name.textContent = laneInfo.name;
+        const track = add(band, "div", { class: "track " + laneInfo.track });
+        const nodes = MAP.nodes.filter((node) => node.lane === laneInfo.id);
+        nodes.forEach((node, index) => {
+          const button = add(track, "button", {
+            type: "button",
+            class: "station",
+            "data-id": node.id,
+            "data-lane": node.lane,
+            "aria-pressed": "false",
+            "aria-label": node.title
+          });
+          add(button, "span", { class: "dot" });
+          const label = add(button, "span", { class: "name" });
+          const idx = add(label, "span", { class: "idx" });
+          idx.textContent = String(index + 1).padStart(2, "0");
+          label.appendChild(document.createTextNode(node.label));
+        });
+      });
+    }
+
+    function activeIds() {
+      if (mode === "overview") return null;
+      if (mode === "lane") {
+        return new Set(MAP.nodes.filter((node) => node.lane === lane).map((node) => node.id));
+      }
+      return new Set([selected].concat(byId[selected].prior));
+    }
+
+    function laneHas(laneId, ids) {
+      return MAP.nodes.some((node) => node.lane === laneId && ids.has(node.id));
+    }
+
+    function text(tag, className, value) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      node.textContent = value;
+      return node;
+    }
+
+    function renderCard() {
+      card.replaceChildren();
+      card.removeAttribute("data-lane");
+      if (mode === "overview") {
+        card.append(
+          text("p", "kicker", "全图"),
+          text("h2", null, "先看地基"),
+          text("p", null, "最上面的金色一条是起点，共九个点。下面三条可以分开看：Web 安全，网络与流量，系统与二进制。底部是日志、加固，和你自己的实验环境。"),
+          text("h3", null, "怎么用"),
+          text("p", null, "点一个点看说明。点上面的分类，或每条色带左边的名字，只留一条线。")
+        );
+        return;
+      }
+      if (mode === "lane") {
+        const info = laneOf[lane];
+        card.dataset.lane = lane;
+        card.append(
+          text("p", "kicker", info.name),
+          text("h2", null, info.title),
+          text("p", null, info.text)
+        );
+        return;
+      }
+      const node = byId[selected];
+      card.dataset.lane = node.lane;
+      card.append(
+        text("p", "kicker", laneOf[node.lane].name),
+        text("h2", null, node.title),
+        text("p", "en", node.en),
+        text("h3", null, "这是什么"),
+        text("p", null, node.what),
+        text("h3", null, "为什么学"),
+        text("p", null, node.why),
+        text("h3", null, "先要会"),
+        text("p", null, node.priorText)
+      );
+      if (node.tool) {
+        card.append(text("h3", null, "工具"), text("p", null, node.tool));
+      }
+      card.scrollTop = 0;
+    }
+
+    function paint() {
+      const ids = activeIds();
+      document.querySelectorAll(".band").forEach((band) => {
+        const on = mode === "overview" || laneHas(band.dataset.lane, ids);
+        band.classList.toggle("is-quiet", !on);
+      });
+      document.querySelectorAll(".station").forEach((station) => {
+        const on = mode === "overview" || ids.has(station.dataset.id);
+        const isSel = mode === "node" && station.dataset.id === selected;
+        station.classList.toggle("is-dim", !on);
+        station.setAttribute("aria-pressed", isSel ? "true" : "false");
+      });
+      document.querySelectorAll(".band-name").forEach((button) => {
+        const pressed = mode === "lane" && button.dataset.lane === lane;
+        button.setAttribute("aria-pressed", pressed ? "true" : "false");
+      });
+      document.querySelectorAll(".legend button").forEach((button) => {
+        const focus = button.dataset.focus;
+        const pressed =
+          (mode === "overview" && focus === "all") ||
+          (mode === "lane" && focus === lane) ||
+          (mode === "node" && focus === byId[selected].lane);
+        button.setAttribute("aria-pressed", pressed ? "true" : "false");
+      });
+      renderCard();
+    }
+
+    function applyHash() {
+      const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+      if (!hash) {
+        mode = "overview";
+        lane = null;
+        selected = null;
+      } else if (laneOf[hash]) {
+        mode = "lane";
+        lane = hash;
+        selected = null;
+      } else if (byId[hash]) {
+        mode = "node";
+        selected = hash;
+        lane = null;
+      } else {
+        mode = "overview";
+        lane = null;
+        selected = null;
+      }
+      paint();
+    }
+
+    function go(next) {
+      const target = next ? "#" + next : "";
+      if ((location.hash || "") === target || (!next && !location.hash)) {
+        applyHash();
+        return;
+      }
+      if (!next) {
+        history.pushState(null, "", location.pathname + location.search);
+        applyHash();
+        return;
+      }
+      location.hash = next;
+    }
+
+    document.querySelector(".legend").addEventListener("click", (event) => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      go(button.dataset.focus === "all" ? "" : button.dataset.focus);
+    });
+
+    mapEl.addEventListener("click", (event) => {
+      const station = event.target.closest(".station");
+      if (station) {
+        go(station.dataset.id);
+        return;
+      }
+      const name = event.target.closest(".band-name");
+      if (name) go(name.dataset.lane);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") go("");
+    });
+
+    window.addEventListener("hashchange", applyHash);
+    window.addEventListener("popstate", applyHash);
+
+    renderMap();
+    applyHash();
+  </script>
+</body>
+</html>
