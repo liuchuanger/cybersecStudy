@@ -1,0 +1,282 @@
+{
+ "name": "安全开发篇(二)CC++进阶提升课程",
+ "dir": true,
+ "children": [
+  {
+   "name": "1.0 函数-汇编眼中的入口函数参数 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.1 函数-Main函数参数解析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.2 函数-Main函数调用堆栈.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.3 拓展-Main函数定位回溯_IDA [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.4 拓展-Main函数定位回溯_DBG.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.5 函数-函数声明及定义规则 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.6 函数-函数分文件编写 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.7 函数-函数参数传递_值传递.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.8 函数-函数参数传递_地址传递.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.9 拓展-寄存器与线程栈区 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "14.7 项目-项目开发思路与演示 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "14.8 项目-项目流程分析.mp4",
+   "dir": false
+  },
+  {
+   "name": "14.9 项目-项目图解过程与伪代码.mp4",
+   "dir": false
+  },
+  {
+   "name": "15.0 项目-游戏环境构建以及设计思路 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.1 项目-控制台框架配置 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.2 项目-游戏地图绘制 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.3 项目-单链管理游戏节点 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.4 项目-随机对象管理.mp4",
+   "dir": false
+  },
+  {
+   "name": "15.5 项目-操作流程控制 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.6 项目-运行检测与玩法校验 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.7 项目-移动过滤与死亡判断 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.8 项目-完结撒花 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.0 拓展-汇编指令速览 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.1 拓展-函数调用堆栈 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.2 拓展-函数调用约定.mp4",
+   "dir": false
+  },
+  {
+   "name": "2.3 拓展-函数堆栈平衡 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.4 函数-宏函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "2.5 函数-数组参数与返回 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.6 函数-结构体参数样式.mp4",
+   "dir": false
+  },
+  {
+   "name": "2.7 函数-可变量参数 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.8 函数-printf实现原理解析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.9 内存-变量内存布局.mp4",
+   "dir": false
+  },
+  {
+   "name": "3.0 内存-内存属性探测.mp4",
+   "dir": false
+  },
+  {
+   "name": "3.1 内存-VOID指针 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.2 内存-堆区内存管理.mp4",
+   "dir": false
+  },
+  {
+   "name": "3.3 内存-内存回收机制 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.4 内存-设置内存数据 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.5 指针-常量指针与指针常量.mp4",
+   "dir": false
+  },
+  {
+   "name": "3.6 指针指向常量的指针与常量的指针常量- [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.7 指针-数组寻址与指针步长 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.8 指针-指针运算规则 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.9 指针-多级指针属性探测 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.0 指针-指针数组步长 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.1 指针-指针差值计算.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.2 指针-指针基本特性 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.3 指针-指针数组.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.4 指针-数组指针 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.5 指针-指针函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.6 指针-函数指针.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.7 指针-字符与字符串 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.8 拓展-重构sizeof.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.9 拓展-重构strlen [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.0 拓展-重构strcmp [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.1 拓展-重构strcat [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.2 变量-局部性的生命周期 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.3 变量-游戏基址的秘密.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.4 变量-重复包含定义机制.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.5 变量-静态变量特性 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.6 变量-寄存器变量.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.7 变量-枚举变量 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.8 变量-共享内存.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.9 拓展-自定义数据类型.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.0 拓展-结构体别名 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "6.1 拓展-函数指针类型 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "6.2 数据-文件数据样式.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.3 数据-文件指针数据 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "6.4 数据-文件数据交互.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.5 数据-文件内容读写 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "6.6 数据-文件编码处理.mp4",
+   "dir": false
+  }
+ ]
+}

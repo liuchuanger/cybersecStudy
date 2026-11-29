@@ -1,0 +1,1021 @@
+{
+ "name": "03. 逆向进阶-Unity引擎 逆向",
+ "dir": true,
+ "children": [
+  {
+   "name": "01. Unity逆向-引擎逆向分析",
+   "dir": true,
+   "children": [
+    {
+     "name": "01. 引擎基础-底层反射分析",
+     "dir": true,
+     "children": [
+      {
+       "name": "01. Unity反射-环境准备.u3d",
+       "dir": false
+      },
+      {
+       "name": "02. Unity反射-IDA分析定位GameObjectManager来源与特征.u3d",
+       "dir": false
+      },
+      {
+       "name": "03. Unity反射-GameObjectManager 结构解析（一）.u3d",
+       "dir": false
+      },
+      {
+       "name": "04. Unity反射-GameObjectManager 结构解析（二）.u3d",
+       "dir": false
+      },
+      {
+       "name": "05. Unity反射-GameObject 结构解析.u3d",
+       "dir": false
+      },
+      {
+       "name": "06. Unity反射-ComponentPair结构解析.u3d",
+       "dir": false
+      },
+      {
+       "name": "07. Unity反射-UnityComponent与Object结构解析.u3d",
+       "dir": false
+      },
+      {
+       "name": "08. Unity反射-了解Mono描述类与反射API.u3d",
+       "dir": false
+      },
+      {
+       "name": "09. Unity反射-了解il2cpp描述类与反射API.u3d",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "02. 引擎实战-MonoInjector",
+     "dir": true,
+     "children": [
+      {
+       "name": "1. Mono注入器-项目前言.u3d",
+       "dir": false
+      },
+      {
+       "name": "10. Mono注入器-界面设计重构与完善DLL文件获取.u3d",
+       "dir": false
+      },
+      {
+       "name": "11. Mono注入器-设计进程遍历与下拉框交互.u3d",
+       "dir": false
+      },
+      {
+       "name": "12. Mono注入器-设计参数输入引擎完善页面整体设计.u3d",
+       "dir": false
+      },
+      {
+       "name": "13. Mono注入器-集成BlackBone库并进行测试应用.u3d",
+       "dir": false
+      },
+      {
+       "name": "14. Mono注入器-二次封装EnumProcess对接业务.u3d",
+       "dir": false
+      },
+      {
+       "name": "15. Mono注入器-整合遍历信息通杀筛选Mono游戏进程.u3d",
+       "dir": false
+      },
+      {
+       "name": "16. Mono注入器-构建单例日志引擎关联动态日志窗口.u3d",
+       "dir": false
+      },
+      {
+       "name": "17. Mono注入器-修复遍历崩溃与Release编译失败问题.u3d",
+       "dir": false
+      },
+      {
+       "name": "18. Mono注入器-封装GetMonoProcessID与框架流程.u3d",
+       "dir": false
+      },
+      {
+       "name": "19. Mono注入器-封装DetectionInput检测用户输入状态.u3d",
+       "dir": false
+      },
+      {
+       "name": "2. Mono注入器-Mono注入流程详解.u3d",
+       "dir": false
+      },
+      {
+       "name": "20. Mono注入器-封装GetModulePtr与兼容导出函数判定.u3d",
+       "dir": false
+      },
+      {
+       "name": "21. Mono注入器-封装LoadDllFileToMemory与初始化远程调用环境.u3d",
+       "dir": false
+      },
+      {
+       "name": "22. Mono注入器-封装GetRootDomain获取主环境.u3d",
+       "dir": false
+      },
+      {
+       "name": "23. Mono注入器-封装ThreadAttach附加线程同时兼容X64_X86游戏.u3d",
+       "dir": false
+      },
+      {
+       "name": "24. Mono注入器-封装SetSecurityMode关闭游戏安全防护.u3d",
+       "dir": false
+      },
+      {
+       "name": "25. Mono注入器-封装ImageOpenFromData远程加载DLL.u3d",
+       "dir": false
+      },
+      {
+       "name": "26. Mono注入器-封装AssemblyGetImage获取元数据镜像.u3d",
+       "dir": false
+      },
+      {
+       "name": "27. Mono注入器-封装GetClassMethod获取镜像类与方法指针.u3d",
+       "dir": false
+      },
+      {
+       "name": "28. Mono注入器-封装RunTimeInvoke完成DLL注入.u3d",
+       "dir": false
+      },
+      {
+       "name": "3. Mono注入器-兼容线程上下文与动态加载NET流程.u3d",
+       "dir": false
+      },
+      {
+       "name": "4. Mono解密器-Monodll加密通杀解决方案详解.u3d",
+       "dir": false
+      },
+      {
+       "name": "5. Mono解密器-结合反射手写简易mono解密器.u3d",
+       "dir": false
+      },
+      {
+       "name": "6. Mono注入器-详解注入流程所需所有反射API.u3d",
+       "dir": false
+      },
+      {
+       "name": "7. Mono注入器-项目环境准备.u3d",
+       "dir": false
+      },
+      {
+       "name": "8. Mono注入器-Imgui界面库分布式封装.u3d",
+       "dir": false
+      },
+      {
+       "name": "9. Mono注入器-ImguiDialog集成配置封装.u3d",
+       "dir": false
+      },
+      {
+       "name": "wstring_to_string.txt",
+       "dir": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "02. Unity逆向-Mono逆向实战",
+   "dir": true,
+   "children": [
+    {
+     "name": "游戏实战 - 01. FreeMan【Mono注入】",
+     "dir": true,
+     "children": [
+      {
+       "name": "1. Freeman Guerrilla Warfare- 利用DnSpy推测定位玩家类.FM",
+       "dir": false
+      },
+      {
+       "name": "10. Freeman Guerrilla Warfare- 定位实现变态速度与超级跳高能.FM",
+       "dir": false
+      },
+      {
+       "name": "11. Freeman Guerrilla Warfare- 利用数据关联方式定位所需字段.FM",
+       "dir": false
+      },
+      {
+       "name": "12. Freeman Guerrilla Warfare- 定位无限子弹、无后坐力、超级射速等功能.FM",
+       "dir": false
+      },
+      {
+       "name": "13. Freeman Guerrilla Warfare- 分析无后座底层原理实现定位人物手持武器类.FM",
+       "dir": false
+      },
+      {
+       "name": "14. Freeman Guerrilla Warfare- Mono注入代码框架流程详解.FM",
+       "dir": false
+      },
+      {
+       "name": "15. Freeman Guerrilla Warfare- Mono注入控件窗口、单选框封装.FM",
+       "dir": false
+      },
+      {
+       "name": "16. Freeman Guerrilla Warfare- Mono注入控件选项卡、滑块、按钮封装.FM",
+       "dir": false
+      },
+      {
+       "name": "17. Freeman Guerrilla Warfare- Mono注入初始化注入与分发框架.FM",
+       "dir": false
+      },
+      {
+       "name": "18. Freeman Guerrilla Warfare- Mono注入数据分区GUI菜单设计实现.FM",
+       "dir": false
+      },
+      {
+       "name": "19. Freeman Guerrilla Warfare- Mono注入详细讲解组件实例遍历相关函数与方案.FM",
+       "dir": false
+      },
+      {
+       "name": "2. Freeman Guerrilla Warfare- 利用Mono插件验证玩家类实现锁血.FM",
+       "dir": false
+      },
+      {
+       "name": "20. Freeman Guerrilla Warfare- Mono注入定位静态单例直接获取玩家实例.FM",
+       "dir": false
+      },
+      {
+       "name": "21. Freeman Guerrilla Warfare- Mono注入封装无限生命、人物属性满配、无限金币、无限声望.FM",
+       "dir": false
+      },
+      {
+       "name": "22. Freeman Guerrilla Warfare- Mono注入详解C#异常触发与调试技巧.FM",
+       "dir": false
+      },
+      {
+       "name": "23. Freeman Guerrilla Warfare- Mono注入详解无静态字段如果定位获取引用.FM",
+       "dir": false
+      },
+      {
+       "name": "24. Freeman Guerrilla Warfare- Mono注入利用反射获取非public字段并进行读写.FM",
+       "dir": false
+      },
+      {
+       "name": "25. Freeman Guerrilla Warfare- Mono注入利用多种办法分析遍历副本对象类.FM",
+       "dir": false
+      },
+      {
+       "name": "26. Freeman Guerrilla Warfare- Mono注入分析源码定位游戏本身周围对象存储链.FM",
+       "dir": false
+      },
+      {
+       "name": "27. Freeman Guerrilla Warfare- Mono注入封装绘制UI菜单梳理框架核心原理.FM",
+       "dir": false
+      },
+      {
+       "name": "28. Freeman Guerrilla Warfare- Mono注入设计封装敌人可拓展模块化遍历框架.FM",
+       "dir": false
+      },
+      {
+       "name": "29. Freeman Guerrilla Warfare- Mono注入设计遍历敌人骨骼框架.FM",
+       "dir": false
+      },
+      {
+       "name": "3. Freeman Guerrilla Warfare- 分析玩家对象上层结构解释并实验mono基址问题.FM",
+       "dir": false
+      },
+      {
+       "name": "30. Freeman Guerrilla Warfare- Mono注入筛选骨骼数据转屏幕坐标关联敌人属性集.FM",
+       "dir": false
+      },
+      {
+       "name": "31. Freeman Guerrilla Warfare- Mono注入封装绘制函数与绘制流程框架.FM",
+       "dir": false
+      },
+      {
+       "name": "32. Freeman Guerrilla Warfare- Mono注入封装骨骼链接实现骨骼绘制.FM",
+       "dir": false
+      },
+      {
+       "name": "33. Freeman Guerrilla Warfare- Mono注入遍历骨骼列表实现极值提取.FM",
+       "dir": false
+      },
+      {
+       "name": "34. Freeman Guerrilla Warfare- Mono注入利用极值绘制全适应方框与天线.FM",
+       "dir": false
+      },
+      {
+       "name": "35. Freeman Guerrilla Warfare- Mono注入绘制敌人血量、距离、名字等信息.FM",
+       "dir": false
+      },
+      {
+       "name": "36. Freeman Guerrilla Warfare- Mono注入三种方式定位分析人物阵营信息.FM",
+       "dir": false
+      },
+      {
+       "name": "37. Freeman Guerrilla Warfare- Mono注入绘制自适应旋转2D雷达.FM",
+       "dir": false
+      },
+      {
+       "name": "38. Freeman Guerrilla Warfare- Mono注入定位射击函数讲解子弹追踪原理实现全屏爆头秒杀.FM",
+       "dir": false
+      },
+      {
+       "name": "39. Freeman Guerrilla Warfare- Mono注入利用滚动公告提示显示功能开启状态.FM",
+       "dir": false
+      },
+      {
+       "name": "4. Freeman Guerrilla Warfare- 利用CE与DnSpy定位变态地图速度并解读源码.FM",
+       "dir": false
+      },
+      {
+       "name": "40. Freeman Guerrilla Warfare- Mono注入内存自瞄原理与步骤详解.FM",
+       "dir": false
+      },
+      {
+       "name": "41. Freeman Guerrilla Warfare- Mono注入利用多重距离权重值筛选最优自瞄对象.FM",
+       "dir": false
+      },
+      {
+       "name": "42. Freeman Guerrilla Warfare- Mono注入绘制自瞄对象头部标志辅助自瞄.FM",
+       "dir": false
+      },
+      {
+       "name": "43. Freeman Guerrilla Warfare- Mono注入实现平滑内存自瞄算法.FM",
+       "dir": false
+      },
+      {
+       "name": "5. Freeman Guerrilla Warfare- 定位mono游戏静态字段与初步了解反射.FM",
+       "dir": false
+      },
+      {
+       "name": "6. Freeman Guerrilla Warfare- 定位金钱地址与其归属类解释类循环现象.FM",
+       "dir": false
+      },
+      {
+       "name": "7. Freeman Guerrilla Warfare- 逆向联系正向代码揭秘无法在内存中定位的数据.FM",
+       "dir": false
+      },
+      {
+       "name": "8. Freeman Guerrilla Warfare- 揭秘游戏逆向正确思考流程与定位副本变态加速.FM",
+       "dir": false
+      },
+      {
+       "name": "9. Freeman Guerrilla Warfare- 利用多种工具关联验证实例筛选真正所需类.FM",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "游戏实战 - 02. TKF私服",
+     "dir": true,
+     "children": [
+      {
+       "name": "1.了解元数据、反射、托管代码与MonoObject介绍 .sz",
+       "dir": false
+      },
+      {
+       "name": "10.IDA静态分析相对坐标转世界坐标函数与相关代码封装 .sz",
+       "dir": false
+      },
+      {
+       "name": "11.利用CE分析骨骼数据并编写代码获取所有骨骼名 .sz",
+       "dir": false
+      },
+      {
+       "name": "12.封装骨骼绘制相关代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "13.利用CE分析物资数据偏移 .sz",
+       "dir": false
+      },
+      {
+       "name": "14.封装物资绘制相关代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "15.利用CE分析本人数据偏移、完善物资距离 .sz",
+       "dir": false
+      },
+      {
+       "name": "2.从正向角度了解Unity的引擎布局 .sz",
+       "dir": false
+      },
+      {
+       "name": "3.IDA静态分析Unity引擎内存结构 .sz",
+       "dir": false
+      },
+      {
+       "name": "4.IDA静态分析Mono组件对象所在内存位置 .sz",
+       "dir": false
+      },
+      {
+       "name": "5.封装遍历所有游戏对象相关代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "6.利用Dnspy分析塔科夫的玩家类、世界类 .sz",
+       "dir": false
+      },
+      {
+       "name": "7.利用CE与Dnspy分析玩家数据偏移 .sz",
+       "dir": false
+      },
+      {
+       "name": "8.封装遍历所有玩家坐标相关代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "9.CE分析主相机矩阵、封装方框绘制相关代码 .sz",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "游戏实战 - 03. TKF正式服",
+     "dir": true,
+     "children": [
+      {
+       "name": "1.Unity引擎版本与符号说明 .sz",
+       "dir": false
+      },
+      {
+       "name": "10.CE与Dnspy分析官服塔科夫数据偏移 .sz",
+       "dir": false
+      },
+      {
+       "name": "11.遍历哈希表找到相机对象与矩阵偏移 .sz",
+       "dir": false
+      },
+      {
+       "name": "12.封装方框透视相关代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "13.遍历骨骼名，修正骨骼下标并绘制骨骼 .sz",
+       "dir": false
+      },
+      {
+       "name": "14.封装物资透视与本人排除相关代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "15.修复当前存在的代码问题 .sz",
+       "dir": false
+      },
+      {
+       "name": "16.PVP模式下的玩家数组与玩家类 .sz",
+       "dir": false
+      },
+      {
+       "name": "2.通过调试jit代码找到GameObejctManager .sz",
+       "dir": false
+      },
+      {
+       "name": "3.开放地址法哈希表介绍 .sz",
+       "dir": false
+      },
+      {
+       "name": "4.C++实现开放地址法的哈希表 .sz",
+       "dir": false
+      },
+      {
+       "name": "5.C++实现开放地址法哈希表的遍历 .sz",
+       "dir": false
+      },
+      {
+       "name": "6.Unity20220343版本引擎哈希表识别 .sz",
+       "dir": false
+      },
+      {
+       "name": "7.Unity20220343版本引擎结构 .sz",
+       "dir": false
+      },
+      {
+       "name": "8.遍历TaggedNodes中的所有游戏对象 .sz",
+       "dir": false
+      },
+      {
+       "name": "9.利用Dnspy分析塔科夫官服数据 .sz",
+       "dir": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "03. Unity逆向-il2cpp逆向实战",
+   "dir": true,
+   "children": [
+    {
+     "name": "游戏实战 - 01. Rust私服",
+     "dir": true,
+     "children": [
+      {
+       "name": "1.il2cpp介绍与环境安装_finished .sz",
+       "dir": false
+      },
+      {
+       "name": "10.遍历哈希表寻找主相机并绘制 .sz",
+       "dir": false
+      },
+      {
+       "name": "11.通过哈希表找到本人对象 .sz",
+       "dir": false
+      },
+      {
+       "name": "12.另一种方法定位本人对象 .sz",
+       "dir": false
+      },
+      {
+       "name": "13.封装C++实体绘制相关代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "14.区分Human对象 .sz",
+       "dir": false
+      },
+      {
+       "name": "15.Dnspy与CE分析骨骼数据 .sz",
+       "dir": false
+      },
+      {
+       "name": "16.寻找玩家骨骼1 .sz",
+       "dir": false
+      },
+      {
+       "name": "17.寻找玩家骨骼2 .sz",
+       "dir": false
+      },
+      {
+       "name": "18.封装C++骨骼绘制相关代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "19.补充说明-脚本后端引用引擎对象内存布局 .sz",
+       "dir": false
+      },
+      {
+       "name": "2.il2cpp模式下的托管脚本对象结构_finished .sz",
+       "dir": false
+      },
+      {
+       "name": "20.寻找子弹创建函数 .sz",
+       "dir": false
+      },
+      {
+       "name": "21.Hook子弹创建修改子弹射速 .sz",
+       "dir": false
+      },
+      {
+       "name": "22.人物高跳与卡空修改 .sz",
+       "dir": false
+      },
+      {
+       "name": "3.il2cppDumper获取SDK数据与符号恢复_fineshed .sz",
+       "dir": false
+      },
+      {
+       "name": "4.il2cpp静态与运行时元数据介绍_finished .sz",
+       "dir": false
+      },
+      {
+       "name": "5.Rust私服SDKDump与数据分析 .sz",
+       "dir": false
+      },
+      {
+       "name": "6.详细讲解Unity类静态成员变量的内存结构 .sz",
+       "dir": false
+      },
+      {
+       "name": "7.通过运行时元数据找到全局TypeInfo与实体列表 .sz",
+       "dir": false
+      },
+      {
+       "name": "8.全局TypeInfo复习与引擎结构整理 .sz",
+       "dir": false
+      },
+      {
+       "name": "9.封装遍历所有实体相关代码 .sz",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "游戏实战 - 02. Rust正式服",
+     "dir": true,
+     "children": [
+      {
+       "name": "1.Rust官服SDK Dump .sz",
+       "dir": false
+      },
+      {
+       "name": "10.EntityRealm解密相关代码封装 .sz",
+       "dir": false
+      },
+      {
+       "name": "11.GC系统获取指针相关代码封装 .sz",
+       "dir": false
+      },
+      {
+       "name": "12.封装ListDictionary解密代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "13.修正GOM与矩阵偏移 .sz",
+       "dir": false
+      },
+      {
+       "name": "14.更新骨骼偏移与修复代码问题 .sz",
+       "dir": false
+      },
+      {
+       "name": "2.定位玩家数据 .sz",
+       "dir": false
+      },
+      {
+       "name": "3.定位解密代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "4.分析加密流程与解密代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "5.整理加密流程与解密代码 .sz",
+       "dir": false
+      },
+      {
+       "name": "6.详细分析il2cppGC内存数据组织形式 .sz",
+       "dir": false
+      },
+      {
+       "name": "7.实体数组定位与分析 .sz",
+       "dir": false
+      },
+      {
+       "name": "8.通过混淆类名定位周围Dictionary .sz",
+       "dir": false
+      },
+      {
+       "name": "9.分析加密计数器的行为与找到所需偏移 .sz",
+       "dir": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "04. Unity逆向-工具集合",
+   "dir": true,
+   "children": [
+    {
+     "name": "il2cpp工具夹",
+     "dir": true,
+     "children": []
+    },
+    {
+     "name": "Mono工具夹",
+     "dir": true,
+     "children": [
+      {
+       "name": "CDraw.cs",
+       "dir": false
+      },
+      {
+       "name": "dnSpy_6.1.8_x64.zip",
+       "dir": false
+      },
+      {
+       "name": "dnSpy_6.1.8_x86.zip",
+       "dir": false
+      },
+      {
+       "name": "MonoInject.zip",
+       "dir": false
+      },
+      {
+       "name": "难度星级：半星.zip",
+       "dir": false
+      },
+      {
+       "name": "难度星级：零星.zip",
+       "dir": false
+      },
+      {
+       "name": "人物满配.cs",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "通用工具夹",
+     "dir": true,
+     "children": [
+      {
+       "name": "DXSDK_Jun10.exe",
+       "dir": false
+      },
+      {
+       "name": "imgui-master.zip",
+       "dir": false
+      },
+      {
+       "name": "Unity PDB Downloader.exe",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "游戏文件夹",
+     "dir": true,
+     "children": [
+      {
+       "name": "SweetMan.zip",
+       "dir": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "05. Unity逆向-通用操作库",
+   "dir": true,
+   "children": [
+    {
+     "name": "1.反射系统API介绍与用途 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.分析如何获取所有程序集 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.编写代码获取所有程序集 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.搭建测试代码 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.封装FindClass代码 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "06. il2cpp解密实战",
+   "dir": true,
+   "children": [
+    {
+     "name": "1.视频介绍与目标 .sz",
+     "dir": false
+    },
+    {
+     "name": "10.代码浏览-初始化流程-终 .sz",
+     "dir": false
+    },
+    {
+     "name": "11.反射接口实现流程-上 .sz",
+     "dir": false
+    },
+    {
+     "name": "12.反射接口实现流程-下 .sz",
+     "dir": false
+    },
+    {
+     "name": "13.il2cppClass对象来源 .sz",
+     "dir": false
+    },
+    {
+     "name": "14.代码相似度分析工具BinDiff使用-上 .sz",
+     "dir": false
+    },
+    {
+     "name": "15.代码相似度分析工具BinDiff使用-下 .sz",
+     "dir": false
+    },
+    {
+     "name": "16.利用BinDiff找到游戏的MetadataCache-Register函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "17.利用BinDiff找到魔改后的MetadataCache-Initialize-上 .sz",
+     "dir": false
+    },
+    {
+     "name": "18.利用BinDiff找到魔改后的MetadataCache-Initialize-下 .sz",
+     "dir": false
+    },
+    {
+     "name": "19.实战分析-定位Initialize函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.il2cpp基本概念介绍 .sz",
+     "dir": false
+    },
+    {
+     "name": "20.实战分析-初步分析Initialize函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "21.实战分析-字符串表解密代码分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "22.通过Initilize确定魔改字段 .sz",
+     "dir": false
+    },
+    {
+     "name": "23.其他魔改字段的确定方法-上 .sz",
+     "dir": false
+    },
+    {
+     "name": "24.其他魔改字段的确定方法-下 .sz",
+     "dir": false
+    },
+    {
+     "name": "25.断点时机与调试准备 .sz",
+     "dir": false
+    },
+    {
+     "name": "26.手工修复global-metadata真表头数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "28.修复魔术字与版本号 .sz",
+     "dir": false
+    },
+    {
+     "name": "29.通过异常定位其他魔改字段 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.il2cpp导出接口浏览 .sz",
+     "dir": false
+    },
+    {
+     "name": "30.分析genericContainerOffset偏移 .sz",
+     "dir": false
+    },
+    {
+     "name": "31.修复genericContainerOffset偏移 .sz",
+     "dir": false
+    },
+    {
+     "name": "32.重组global-metadata文件并DumpSDK .sz",
+     "dir": false
+    },
+    {
+     "name": "33.深入探究明文数据来源-1 .sz",
+     "dir": false
+    },
+    {
+     "name": "34.深入探究明文数据来源-2 .sz",
+     "dir": false
+    },
+    {
+     "name": "35.IDA安装FindCrypt插件和使用 .sz",
+     "dir": false
+    },
+    {
+     "name": "36.AES-ECB模式的加密过程 .sz",
+     "dir": false
+    },
+    {
+     "name": "37.确定样本使用的加密模式 .sz",
+     "dir": false
+    },
+    {
+     "name": "38.还原元表头数据解密代码-1 .sz",
+     "dir": false
+    },
+    {
+     "name": "39.还原元表头数据解密代码-2 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.代码浏览-初始化流程-上 .sz",
+     "dir": false
+    },
+    {
+     "name": "40.编写解密脚本解密表头数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "41.分析表体解密函数代码 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.代码浏览-初始化流程-下 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.TypeIndex与TypeDefinitioinIndex侧重点 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.il2cppVM的调试方法 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.MetaDataUsage作用 .sz",
+     "dir": false
+    },
+    {
+     "name": "9.metaDataRegistration与codeRegistration .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "07. unity插件开发框架",
+   "dir": true,
+   "children": [
+    {
+     "name": "1.视频介绍及目标 .sz",
+     "dir": false
+    },
+    {
+     "name": "10.定位玩家对象引用位置 .sz",
+     "dir": false
+    },
+    {
+     "name": "11.获取玩家血量 .sz",
+     "dir": false
+    },
+    {
+     "name": "12.定位玩家技能冷却 .sz",
+     "dir": false
+    },
+    {
+     "name": "13.C#的反射操作私有字段 .sz",
+     "dir": false
+    },
+    {
+     "name": "14.HarmonyX操作私有字段 .sz",
+     "dir": false
+    },
+    {
+     "name": "15.玩家移动速度与攻击力 .sz",
+     "dir": false
+    },
+    {
+     "name": "16.定位关卡所有怪物 .sz",
+     "dir": false
+    },
+    {
+     "name": "17.代码遍历关卡怪物-1 .sz",
+     "dir": false
+    },
+    {
+     "name": "18.代码遍历关卡怪物-2 .sz",
+     "dir": false
+    },
+    {
+     "name": "19.关卡怪物属性弱化-1 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.Unity Mono 插件开发整体认识 .sz",
+     "dir": false
+    },
+    {
+     "name": "20.关卡怪物属性弱化-2 .sz",
+     "dir": false
+    },
+    {
+     "name": "21.秒杀房间所有怪物 .sz",
+     "dir": false
+    },
+    {
+     "name": "22.UnityExplorer分析地面物品类 .sz",
+     "dir": false
+    },
+    {
+     "name": "23.分析掉落类与掉落逻辑 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.安装 BepInEx .sz",
+     "dir": false
+    },
+    {
+     "name": "4.NetFramework版本选择 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.创建 C# 插件项目 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.安装UnityExplorer插件 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.Unity脚本的生命周期函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.UnityExplorer定位玩家脚本 .sz",
+     "dir": false
+    },
+    {
+     "name": "9.分析玩家生命值 .sz",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

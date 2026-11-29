@@ -1,0 +1,238 @@
+{
+ "name": "02. 保护模式",
+ "dir": true,
+ "children": [
+  {
+   "name": "1.0 保护模式-保护模式基本概念 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.0 保护模式-段与页特性初探 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.1 保护模式-段寄存器 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.2 保护模式-段寄存器结构解析 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.3 保护模式-段寄存器读写 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.4 保护模式-段寄存器属性探测 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.5 保护模式-全局描述符表 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.6 保护模式-段选择子与段描述符 828.sz",
+   "dir": false
+  },
+  {
+   "name": "1.7 保护模式-段描述符解析 836.sz",
+   "dir": false
+  },
+  {
+   "name": "1.8 保护模式-段描述符P位测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.9 保护模式-段描述符G位测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.0 保护模式-段描述符S位测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.1 保护模式-数据段描述符属性测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.2 保护模式-代码段描述符属性测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.3 保护模式-系统段描述符种类区别 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.4 保护模式-CPU权限等级 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.5 保护模式-CPL & DPL & RPL .sz",
+   "dir": false
+  },
+  {
+   "name": "2.6 保护模式-代码跨段跳转 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.7 保护模式-代码段Conforming测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.8 保护模式-Call Far .sz",
+   "dir": false
+  },
+  {
+   "name": "2.9 保护模式-调用门(Call Gate) .sz",
+   "dir": false
+  },
+  {
+   "name": "3.0 保护模式-权限切换特征 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.1 保护模式-调用门执行流程以及权限校验 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.2 保护模式-有参调用门 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.3 保护模式-嵌套调用门 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.4 保护模式-逃逸进入R1层 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.5 保护模式-应用层调用内核函数 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.6 保护模式-中断描述符 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.7 保护模式-INT3执行流程 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.8 保护模式-中断门提权 & IF TF VM NT .sz",
+   "dir": false
+  },
+  {
+   "name": "3.9 保护模式-变形中断门 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.0 保护模式-陷进门示例 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.1 保护模式-任务段描述符 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.2 保护模式-KTSS .sz",
+   "dir": false
+  },
+  {
+   "name": "4.3 保护模式-任务切换执行流程全解 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.4 保护模式-任务跳转并修复 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.5 保护模式-任务门与任务段 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.6 保护模式-任务切换并修复CR3 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.7 保护模式-段机制完结 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.8 保护模式-分页设置以及内核解析 .sz",
+   "dir": false
+  },
+  {
+   "name": "4.9 保护模式-x86内存布局 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.0 保护模式-10-10-12分页 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.1 保护模式-线性地址与物理地址转换 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.2 保护模式-挂物理页过程 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.3 保护模式-共享内存的本质 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.4 保护模式-不会生效的物理页 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.5 保护模式-物理页读写限制 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.6 保护模式-物理页权限门槛 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.7 保护模式-全局页刷新机制 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.8 保护模式-大小物理页的区分 .sz",
+   "dir": false
+  },
+  {
+   "name": "5.9 保护模式-PDT&PTT基地址 .sz",
+   "dir": false
+  },
+  {
+   "name": "6.0 保护模式-页目录表内存布局 .sz",
+   "dir": false
+  },
+  {
+   "name": "6.1 保护模式-MmIsAddressValid逆向分析 .sz",
+   "dir": false
+  },
+  {
+   "name": "6.2 保护模式-2-9-9-12分页 .sz",
+   "dir": false
+  },
+  {
+   "name": "6.3 保护模式-PAE模式下的物理地址 .sz",
+   "dir": false
+  },
+  {
+   "name": "6.4 保护模式-物理扩展模式属性探测 .sz",
+   "dir": false
+  },
+  {
+   "name": "6.5-保护模式-PDT&PTT基址定位 .sz",
+   "dir": false
+  },
+  {
+   "name": "6.6-保护模式-阶段考核练习 .sz",
+   "dir": false
+  }
+ ]
+}

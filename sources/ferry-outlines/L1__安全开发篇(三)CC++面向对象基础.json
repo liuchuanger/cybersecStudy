@@ -1,0 +1,406 @@
+{
+ "name": "安全开发篇(三)CC++面向对象基础",
+ "dir": true,
+ "children": [
+  {
+   "name": "09.6 项目-数据信息管理系统.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.7 项目-菜单设计(一) [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "09.8 项目-菜单设计(二) [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "09.9 项目-功能分支流程处理.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.0 入门-CPP特性 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.1 入门-CPP控制台框架解析.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.2 入门-iostram [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.3 命名-namespace.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.4 命名-using.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.5 命名-嵌套命名空间 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.6 命名-匿名命名空间.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.7 命名-别名命名空间 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "1.8 命名-合并命名空间.mp4",
+   "dir": false
+  },
+  {
+   "name": "1.9 变量-自动推断与类型回溯.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.0 项目-主框架完善以及退出功能实现 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.1 项目-对象设计以及关系构建 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.2 项目-数据存储与设计思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.3 项目-数据添加与过滤封装 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.4 项目-逻辑搭建封装.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.5 项目-删除容器数据 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.6 项目-数据框架优化.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.7 项目-模板格式编程.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.8 项目-数据归类解析.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.9 项目-OVER [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.0 变量-指针与引用.mp4",
+   "dir": false
+  },
+  {
+   "name": "2.1 引用-引用基本特性 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.2 引用-引用作函数参数 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.3 引用-引用作返回值 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.4 引用-常量引用特性_1.mp4",
+   "dir": false
+  },
+  {
+   "name": "2.5 引用-引用&常量引用&指针.mp4",
+   "dir": false
+  },
+  {
+   "name": "2.6 引用-数组引用样式.mp4",
+   "dir": false
+  },
+  {
+   "name": "2.7 内存-内存分区 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "2.8 内存-new & delete.mp4",
+   "dir": false
+  },
+  {
+   "name": "2.9 内存-内存异常处理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.0 内存-智能指针shared_ptr.mp4",
+   "dir": false
+  },
+  {
+   "name": "3.1 内存-智能指针unique_ptr [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.2 函数-默认参数 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.3 函数-重载机制.mp4",
+   "dir": false
+  },
+  {
+   "name": "3.4 函数-内联函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "3.5 函数-函数模板 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.6 函数-递归函数 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.7 函数-回调函数 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.8 封装-面向对象编程 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "3.9 封装-类与结构体 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.0 封装-类的声明与定义 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.1 封装-类的访问权限 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.2 封装-类的作用域 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.3 封装-类的对象模型.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.4 封装-默认构造函数 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "4.5 封装-带参构造函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.6 封装-拷贝构造函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.7 封装-构造函数重载.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.8 封装-委托构造函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "4.9 封装-初始数据列表 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.0 封装-构造默认参数 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.1 封装-构造函数删除.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.2 封装-析构函数机制 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "5.3 封装-构造析构顺序.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.4 封装-析构出场时机.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.5 封装-浅拷贝深拷贝.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.6 封装-静态成员变量.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.7 封装-静态成员函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.8 封装-常量成员变量.mp4",
+   "dir": false
+  },
+  {
+   "name": "5.9 封装-常量成员函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.0 封装-常量对象特性 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "6.1 封装-对象调用规则.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.2 封装-对象指针本质 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "6.3 封装-对象指针特性.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.4 封装-类的友元函数.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.5 封装-友元函数与类.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.6 封装-运算符号重载.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.7 封装-成员函数重载.mp4",
+   "dir": false
+  },
+  {
+   "name": "6.8 封装-友元函数重载 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "6.9 封装-算术运算重载.mp4",
+   "dir": false
+  },
+  {
+   "name": "7.0 封装-比较运算重载.mp4",
+   "dir": false
+  },
+  {
+   "name": "7.1 封装-逻辑运算重载.mp4",
+   "dir": false
+  },
+  {
+   "name": "7.2 封装-赋值运算重载 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "7.3 封装-自增运算重载.mp4",
+   "dir": false
+  },
+  {
+   "name": "7.4 封装-下标运算重载.mp4",
+   "dir": false
+  },
+  {
+   "name": "7.5 封装-输出运算重载 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "7.6 封装-运算重载特性 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "7.7 继承-继承概念引入.mp4",
+   "dir": false
+  },
+  {
+   "name": "7.8 继承-继承访问权限 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "7.9 继承-继承构造析构.mp4",
+   "dir": false
+  },
+  {
+   "name": "8.0 继承-继承基类调用 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "8.1 继承-继承对象赋值.mp4",
+   "dir": false
+  },
+  {
+   "name": "8.2 继承-继承友元关系.mp4",
+   "dir": false
+  },
+  {
+   "name": "8.3 继承-继承内存布局 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "8.4 继承-继承权限限制.mp4",
+   "dir": false
+  },
+  {
+   "name": "8.5 继承-单继承多继承.mp4",
+   "dir": false
+  },
+  {
+   "name": "8.6 继承-多继承的机制 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "8.7 继承-菱形继承弊端 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "8.8 继承-权限以及布局.mp4",
+   "dir": false
+  },
+  {
+   "name": "8.9 多态-多态触发机制.mp4",
+   "dir": false
+  },
+  {
+   "name": "9.0 多态-虚函数地址表 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "9.1 多态-虚析构执行体.mp4",
+   "dir": false
+  },
+  {
+   "name": "9.2 多态-纯虚函数抽象.mp4",
+   "dir": false
+  },
+  {
+   "name": "9.3 多态-虚函数指针表.mp4",
+   "dir": false
+  },
+  {
+   "name": "9.4 多态-继承函数地址.mp4",
+   "dir": false
+  },
+  {
+   "name": "9.5 多态-多态底层原理 [itjc8.com].mp4",
+   "dir": false
+  }
+ ]
+}

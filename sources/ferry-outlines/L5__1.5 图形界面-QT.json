@@ -1,0 +1,254 @@
+{
+ "name": "1.5 图形界面-QT",
+ "dir": true,
+ "children": [
+  {
+   "name": "01.0 基础-QT 课程介绍.sz",
+   "dir": false
+  },
+  {
+   "name": "01.1 基础-QT 下载安装与配置.sz",
+   "dir": false
+  },
+  {
+   "name": "01.2 基础-QT Creator IDE(界面布局).sz",
+   "dir": false
+  },
+  {
+   "name": "01.3 基础-QT Creator IDE(工程配置).sz",
+   "dir": false
+  },
+  {
+   "name": "01.4 基础-QT 工程框架源码解析.sz",
+   "dir": false
+  },
+  {
+   "name": "01.5 基础-QT 动态创建控件并初始化设置.sz",
+   "dir": false
+  },
+  {
+   "name": "01.6 基础-QT 窗口控件布局管理.sz",
+   "dir": false
+  },
+  {
+   "name": "01.7 消息-SDK - MFC - QT消息处理机制 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.8 消息-信号与槽处理机制.sz",
+   "dir": false
+  },
+  {
+   "name": "01.9 消息-自定义信号与槽函数.sz",
+   "dir": false
+  },
+  {
+   "name": "02.0 消息-信号与槽重载与参数.sz",
+   "dir": false
+  },
+  {
+   "name": "02.1 消息-消息机制拓展.sz",
+   "dir": false
+  },
+  {
+   "name": "02.2 绘制-绘制对象与重载事件.sz",
+   "dir": false
+  },
+  {
+   "name": "02.3 绘制-绘制文字拓展.sz",
+   "dir": false
+  },
+  {
+   "name": "02.4 绘制-绘制基本图形.sz",
+   "dir": false
+  },
+  {
+   "name": "02.5 绘制-绘制图像数据.sz",
+   "dir": false
+  },
+  {
+   "name": "02.6 事件-事件对象&事件类型&事件处理.sz",
+   "dir": false
+  },
+  {
+   "name": "02.7 事件-键鼠事件过滤拦截.sz",
+   "dir": false
+  },
+  {
+   "name": "02.8 窗口-拖拽控件使用介绍.sz",
+   "dir": false
+  },
+  {
+   "name": "02.9 窗口-窗口类型区别.sz",
+   "dir": false
+  },
+  {
+   "name": "03.0 窗口-标题栏属性以及窗口消息处理.sz",
+   "dir": false
+  },
+  {
+   "name": "03.1 窗口-菜单栏使用与属性(API).sz",
+   "dir": false
+  },
+  {
+   "name": "03.2 窗口-菜单栏使用与属性(UI).sz",
+   "dir": false
+  },
+  {
+   "name": "03.3 窗口-工具栏使用与属性(API).sz",
+   "dir": false
+  },
+  {
+   "name": "03.4 窗口-工具栏使用与属性(UI).sz",
+   "dir": false
+  },
+  {
+   "name": "03.5 窗口-状态栏使用与属性.sz",
+   "dir": false
+  },
+  {
+   "name": "03.6 窗口-常见对话框.sz",
+   "dir": false
+  },
+  {
+   "name": "03.7 窗口-文件对话框.sz",
+   "dir": false
+  },
+  {
+   "name": "03.8 窗口-颜色对话框.sz",
+   "dir": false
+  },
+  {
+   "name": "03.9 窗口-字体对话框.sz",
+   "dir": false
+  },
+  {
+   "name": "04.0 窗口-输入对话框.sz",
+   "dir": false
+  },
+  {
+   "name": "04.1 窗口-消息对话框.sz",
+   "dir": false
+  },
+  {
+   "name": "04.2 控件-Push Button .sz",
+   "dir": false
+  },
+  {
+   "name": "04.3 控件-QSS.sz",
+   "dir": false
+  },
+  {
+   "name": "04.4 控件-Tool Button.sz",
+   "dir": false
+  },
+  {
+   "name": "04.5 控件-Radio Button.sz",
+   "dir": false
+  },
+  {
+   "name": "04.6 控件-Check Box.sz",
+   "dir": false
+  },
+  {
+   "name": "04.7 控件-CommandLinkButton.sz",
+   "dir": false
+  },
+  {
+   "name": "04.8 控件-DialogButtonBox.sz",
+   "dir": false
+  },
+  {
+   "name": "04.9 控件-View Widget.sz",
+   "dir": false
+  },
+  {
+   "name": "05.0 控件-Conrtol Attribute.sz",
+   "dir": false
+  },
+  {
+   "name": "05.1 控件-List Widget.sz",
+   "dir": false
+  },
+  {
+   "name": "05.2 控件-Signals lambda.sz",
+   "dir": false
+  },
+  {
+   "name": "05.3 控件-CustomWidget.sz",
+   "dir": false
+  },
+  {
+   "name": "05.4 控件-Tree Widget UI.sz",
+   "dir": false
+  },
+  {
+   "name": "05.5 控件-Tree Widget API.sz",
+   "dir": false
+  },
+  {
+   "name": "05.6 控件-Table Widget UI.sz",
+   "dir": false
+  },
+  {
+   "name": "05.7 控件-Table Widget API.sz",
+   "dir": false
+  },
+  {
+   "name": "05.8 控件-Group Box.sz",
+   "dir": false
+  },
+  {
+   "name": "05.9 控件-Scroll Area.sz",
+   "dir": false
+  },
+  {
+   "name": "06.0 控件-Tool Box.sz",
+   "dir": false
+  },
+  {
+   "name": "06.1 控件-Tab Widget.sz",
+   "dir": false
+  },
+  {
+   "name": "06.2 控件-Stacked Widget.sz",
+   "dir": false
+  },
+  {
+   "name": "06.3 控件-Frame.sz",
+   "dir": false
+  },
+  {
+   "name": "06.4 控件-MDI Area.sz",
+   "dir": false
+  },
+  {
+   "name": "06.5 控件-Dock Widget.sz",
+   "dir": false
+  },
+  {
+   "name": "06.6 控件-ComboBox.sz",
+   "dir": false
+  },
+  {
+   "name": "06.7 控件-Edit Control.sz",
+   "dir": false
+  },
+  {
+   "name": "06.8 控件-Spin Box.sz",
+   "dir": false
+  },
+  {
+   "name": "06.9 控件-Date Time.sz",
+   "dir": false
+  },
+  {
+   "name": "07.0 控件-Slider.sz",
+   "dir": false
+  },
+  {
+   "name": "07.1 补充-项目落地部署.sz",
+   "dir": false
+  }
+ ]
+}

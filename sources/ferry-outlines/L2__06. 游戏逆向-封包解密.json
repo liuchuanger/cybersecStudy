@@ -1,0 +1,30 @@
+{
+ "name": "06. 游戏逆向-封包解密",
+ "dir": true,
+ "children": [
+  {
+   "name": "1. 多线程封包发送的种类与原理.sz",
+   "dir": false
+  },
+  {
+   "name": "2. 筛选心跳包与判断是否为线程发包.sz",
+   "dir": false
+  },
+  {
+   "name": "3. 多线程加密封包分析明文与功能call.sz",
+   "dir": false
+  },
+  {
+   "name": "4. 封包加密call定位技巧.sz",
+   "dir": false
+  },
+  {
+   "name": "5. 封包数据解密与构造.sz",
+   "dir": false
+  },
+  {
+   "name": "6. 分析加密call 详细解密封包构造过程.sz",
+   "dir": false
+  }
+ ]
+}

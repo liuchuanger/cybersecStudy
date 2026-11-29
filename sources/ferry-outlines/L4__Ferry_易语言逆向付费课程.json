@@ -1,0 +1,552 @@
+{
+ "name": "Ferry_易语言逆向付费课程",
+ "dir": true,
+ "children": [
+  {
+   "name": "01. 游戏逆向-汇编基础",
+   "dir": true,
+   "children": [
+    {
+     "name": "1. 游戏逆向的发展史与原理.sz",
+     "dir": false
+    },
+    {
+     "name": "10. GetLastError 错误码获取.sz",
+     "dir": false
+    },
+    {
+     "name": "11. 内存管理详解.sz",
+     "dir": false
+    },
+    {
+     "name": "12. 进制与内存地址的联系.sz",
+     "dir": false
+    },
+    {
+     "name": "13. 有无符号数据类型范围与字的转换.sz",
+     "dir": false
+    },
+    {
+     "name": "13.1[补]有无符号的本质区别【CE读内存正确，代码读内存错误解析】.sz",
+     "dir": false
+    },
+    {
+     "name": "14. 数据的搜索与存储方式.sz",
+     "dir": false
+    },
+    {
+     "name": "15. 内存对齐与快速扫描.sz",
+     "dir": false
+    },
+    {
+     "name": "16. 汇编语言与程序领空的定义.sz",
+     "dir": false
+    },
+    {
+     "name": "17. 通用寄存器与Mov指令.sz",
+     "dir": false
+    },
+    {
+     "name": "18.内存地址的读取写入与Mov拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "19. 调试断点与CRC校验原理.sz",
+     "dir": false
+    },
+    {
+     "name": "2. 贯通游戏逆向.sz",
+     "dir": false
+    },
+    {
+     "name": "20. 正向代码底层逻辑还原.sz",
+     "dir": false
+    },
+    {
+     "name": "21. 编码底层存储与表示原理.sz",
+     "dir": false
+    },
+    {
+     "name": "22. 内存属性与保护.sz",
+     "dir": false
+    },
+    {
+     "name": "23. 寻址方式-直接寻址与间接寻址.sz",
+     "dir": false
+    },
+    {
+     "name": "24. 相加 相减 自增 自减 指令.sz",
+     "dir": false
+    },
+    {
+     "name": "25. 位运算与异或加密.sz",
+     "dir": false
+    },
+    {
+     "name": "26. 判断流程底层演示.sz",
+     "dir": false
+    },
+    {
+     "name": "27. JCC EIP的联系与触发异常本质.sz",
+     "dir": false
+    },
+    {
+     "name": "28. JCC本质 与EFLAGS 寄存器解析.sz",
+     "dir": false
+    },
+    {
+     "name": "29. 剖析堆栈存储本质与原理详细解析.sz",
+     "dir": false
+    },
+    {
+     "name": "3. Cheat Engine 下载与汉化.sz",
+     "dir": false
+    },
+    {
+     "name": "30. 揭秘函数调用的真实本质.sz",
+     "dir": false
+    },
+    {
+     "name": "31. 函数堆栈平衡流程处理.sz",
+     "dir": false
+    },
+    {
+     "name": "32. 函数调用约定.sz",
+     "dir": false
+    },
+    {
+     "name": "33. 函数堆栈处理全方位剖析.sz",
+     "dir": false
+    },
+    {
+     "name": "34. 验证功能回溯破解.sz",
+     "dir": false
+    },
+    {
+     "name": "4. dbg 下载安装与插件配置.sz",
+     "dir": false
+    },
+    {
+     "name": "5. PE结构与游戏逆向的关系.sz",
+     "dir": false
+    },
+    {
+     "name": "6. 进程与注入、远程读写的关系.sz",
+     "dir": false
+    },
+    {
+     "name": "7. 内存的架构与属性.sz",
+     "dir": false
+    },
+    {
+     "name": "8. 动态链接库的编写、注入与导出导入函数.sz",
+     "dir": false
+    },
+    {
+     "name": "9. 调用API 实现库的动态加载与卸载.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "02. 游戏逆向-数据分析",
+   "dir": true,
+   "children": [
+    {
+     "name": "1. 过游戏反调试与追溯数据原理.sz",
+     "dir": false
+    },
+    {
+     "name": "10. 人物信息代码封装.sz",
+     "dir": false
+    },
+    {
+     "name": "11. 信息显示代码优化.sz",
+     "dir": false
+    },
+    {
+     "name": "12. 动态加载信息获取与代码封装.sz",
+     "dir": false
+    },
+    {
+     "name": "2. 手写结构体逆向分析基地址与偏移本质.sz",
+     "dir": false
+    },
+    {
+     "name": "3. 基地址与偏移追溯原理.sz",
+     "dir": false
+    },
+    {
+     "name": "4. UI访问追人物结构基址.sz",
+     "dir": false
+    },
+    {
+     "name": "5. 面板访问追人物结构基址与EAX回溯.sz",
+     "dir": false
+    },
+    {
+     "name": "6. 人物指针属性偏移遍历.sz",
+     "dir": false
+    },
+    {
+     "name": "7. 人物坐标获取的3种思路.sz",
+     "dir": false
+    },
+    {
+     "name": "8. 人物坐标基址定位与CALL嵌套追溯.sz",
+     "dir": false
+    },
+    {
+     "name": "9. 人物名字搜索方式与基址定位.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "03. 游戏逆向-遍历分析",
+   "dir": true,
+   "children": [
+    {
+     "name": "1. 数组结构底层存储原理.sz",
+     "dir": false
+    },
+    {
+     "name": "10. 周围对象结构遍历与条件断点法.sz",
+     "dir": false
+    },
+    {
+     "name": "11. 怪物与NPC名称、血量、坐标遍历.sz",
+     "dir": false
+    },
+    {
+     "name": "12. 代码封装怪物与NPC遍历.sz",
+     "dir": false
+    },
+    {
+     "name": "13. 特殊手段遍历周围对象结构.sz",
+     "dir": false
+    },
+    {
+     "name": "2. 数组嵌套背包结构分析.sz",
+     "dir": false
+    },
+    {
+     "name": "3. 游戏背包存储原理深入分析.sz",
+     "dir": false
+    },
+    {
+     "name": "4. 背包遍历代码封装（新）.sz",
+     "dir": false
+    },
+    {
+     "name": "5. 仓库结构追溯与背包结构比较.sz",
+     "dir": false
+    },
+    {
+     "name": "6. 游戏标志位的详解与应用.sz",
+     "dir": false
+    },
+    {
+     "name": "7. 技能CD标志位回溯与快捷栏遍历.sz",
+     "dir": false
+    },
+    {
+     "name": "8. 技能冷却时间与已学技能遍历.sz",
+     "dir": false
+    },
+    {
+     "name": "9. 金币基址找寻与金币转换算法.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "04. 游戏逆向-函数分析",
+   "dir": true,
+   "children": [
+    {
+     "name": "1. 三大发包函数与CALL检测.sz",
+     "dir": false
+    },
+    {
+     "name": "10. NPC对话call与周围对象ID定位.sz",
+     "dir": false
+    },
+    {
+     "name": "11. 仓库转换存储与取物call.sz",
+     "dir": false
+    },
+    {
+     "name": "12. NPC服务call定位分析.sz",
+     "dir": false
+    },
+    {
+     "name": "13. 隐藏CALL追溯与服务地址分析.sz",
+     "dir": false
+    },
+    {
+     "name": "14. 地面物品对象遍历与拾取call.sz",
+     "dir": false
+    },
+    {
+     "name": "15. 特殊方法回溯任务ID取任务对象CALL.sz",
+     "dir": false
+    },
+    {
+     "name": "16. 无封包定位多种公告CALL方法.sz",
+     "dir": false
+    },
+    {
+     "name": "17. 动态公告call回溯与分析.sz",
+     "dir": false
+    },
+    {
+     "name": "18. 远程线程调用call.sz",
+     "dir": false
+    },
+    {
+     "name": "19. 动态申请内存bug修复.sz",
+     "dir": false
+    },
+    {
+     "name": "2. 封包回溯-有无参数打坐CALL.sz",
+     "dir": false
+    },
+    {
+     "name": "20. 完善异步远程调用call.sz",
+     "dir": false
+    },
+    {
+     "name": "21. 特殊方式分析与调用寻路call.sz",
+     "dir": false
+    },
+    {
+     "name": "3. 堆栈调用-表情动作call.sz",
+     "dir": false
+    },
+    {
+     "name": "4. 人物喊话call与喊话方式回溯.sz",
+     "dir": false
+    },
+    {
+     "name": "5. 内外层使用CALL调用与回溯.sz",
+     "dir": false
+    },
+    {
+     "name": "6. 筛选外平栈整理CALL.sz",
+     "dir": false
+    },
+    {
+     "name": "7. 丢弃call与通配符特征定位call.sz",
+     "dir": false
+    },
+    {
+     "name": "8. 每日、等级、一键领取、签到call 集合回溯.sz",
+     "dir": false
+    },
+    {
+     "name": "9. 穿戴call与脱下call结合.sz",
+     "dir": false
+    },
+    {
+     "name": "补充-清空汇编代码.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "05. 游戏逆向-二叉树分析",
+   "dir": true,
+   "children": [
+    {
+     "name": "二叉树专题-1. 神鬼传奇人物分析.sz",
+     "dir": false
+    },
+    {
+     "name": "二叉树专题-2. 二叉树原理.sz",
+     "dir": false
+    },
+    {
+     "name": "二叉树专题-3. 二叉树逆向追人物基址.sz",
+     "dir": false
+    },
+    {
+     "name": "二叉树专题-4. 代码封装二叉树遍历.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "06. 游戏逆向-封包解密",
+   "dir": true,
+   "children": [
+    {
+     "name": "1. 多线程封包发送的种类与原理.sz",
+     "dir": false
+    },
+    {
+     "name": "2. 筛选心跳包与判断是否为线程发包.sz",
+     "dir": false
+    },
+    {
+     "name": "3. 多线程加密封包分析明文与功能call.sz",
+     "dir": false
+    },
+    {
+     "name": "4. 封包加密call定位技巧.sz",
+     "dir": false
+    },
+    {
+     "name": "5. 封包数据解密与构造.sz",
+     "dir": false
+    },
+    {
+     "name": "6. 分析加密call 详细解密封包构造过程.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "07. 游戏逆向-HOOK分析",
+   "dir": true,
+   "children": [
+    {
+     "name": "HOOK-0. Hook的由来与原理.sz",
+     "dir": false
+    },
+    {
+     "name": "HOOK-1. 函数头构造hook写法.sz",
+     "dir": false
+    },
+    {
+     "name": "HOOK-2.万能构造HOOK模板.sz",
+     "dir": false
+    },
+    {
+     "name": "HOOK-3.HOOK call&jmp.sz",
+     "dir": false
+    },
+    {
+     "name": "HOOK-4.代码封装hook_jmp.sz",
+     "dir": false
+    },
+    {
+     "name": "Hook-5.代码封装parameter拦截.sz",
+     "dir": false
+    },
+    {
+     "name": "HOOK-6.代码封包HOOK异步与HOOK_call.sz",
+     "dir": false
+    },
+    {
+     "name": "Hook-7.代码封装【完全同步】显示封包长度与数据.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "08. 游戏逆向-注入写法",
+   "dir": true,
+   "children": [
+    {
+     "name": "注入-读写内存写法与注意事项.sz",
+     "dir": false
+    },
+    {
+     "name": "注入-辅助DLL自动载入封装.sz",
+     "dir": false
+    },
+    {
+     "name": "注入-辅助呼出有参公告call .sz",
+     "dir": false
+    },
+    {
+     "name": "注入-特殊技巧构造与执行call.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "09. 游戏逆向-发送封包",
+   "dir": true,
+   "children": [
+    {
+     "name": "发送封包-1. 构造加密call问题.sz",
+     "dir": false
+    },
+    {
+     "name": "发送封包-2. 解析完美异步封包.sz",
+     "dir": false
+    },
+    {
+     "name": "发送封包-3. 分析多send发包.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "10. 游戏逆向-检测攻防",
+   "dir": true,
+   "children": [
+    {
+     "name": "R0-1. 驱动读写原理科普.sz",
+     "dir": false
+    },
+    {
+     "name": "R0-2. 驱动保护对接应用.sz",
+     "dir": false
+    },
+    {
+     "name": "R0-3. 驱动读写对接应用.sz",
+     "dir": false
+    },
+    {
+     "name": "R3-4. ApiHook检测.sz",
+     "dir": false
+    },
+    {
+     "name": "R3-5.CRC校验检测原理与攻防.sz",
+     "dir": false
+    },
+    {
+     "name": "R3-6.堆栈&注入检测.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "11. 游戏逆向-商业验证",
+   "dir": true,
+   "children": [
+    {
+     "name": "VMP3.5.0加壳工具.rar",
+     "dir": false
+    },
+    {
+     "name": "反调试模块.e",
+     "dir": false
+    },
+    {
+     "name": "课程源码.e",
+     "dir": false
+    },
+    {
+     "name": "验证-1.平台介绍、嫁接与初始化.sz",
+     "dir": false
+    },
+    {
+     "name": "验证-2.卡密验证与换绑对接.sz",
+     "dir": false
+    },
+    {
+     "name": "验证-3.反调试与加壳技巧.sz",
+     "dir": false
+    },
+    {
+     "name": "验证-4.加壳问题修复.sz",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

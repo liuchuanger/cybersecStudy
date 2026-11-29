@@ -1,0 +1,114 @@
+{
+ "name": "09. 调试异常",
+ "dir": true,
+ "children": [
+  {
+   "name": "调试体系",
+   "dir": true,
+   "children": [
+    {
+     "name": "1.0 调试体系-调试原理 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 调试体系-调试器与调试对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 调试体系-调试通道串联 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 调试体系-建立调试体系 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 调试体系-调试消息传递 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 内核攻防-调试器框架_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 内核攻防-调试器框架_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 内核攻防-软件断点_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 内核攻防-软件断点_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 内核攻防-单步执行 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 内核攻防-硬件断点 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1 内核攻防-内核断点 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "异常处理",
+   "dir": true,
+   "children": [
+    {
+     "name": "1.0 异常处理-中断与异常 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 异常处理-异常捕获 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 异常派发-KiTrap00 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 异常派发-CommonDispatchException .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 异常派发-KiDispatchException .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 异常派发-内核异常派发流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 异常派发-用户异常派发流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 异常派发-VEH .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 异常派发-RtlpAddVectoredHandler .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 异常派发-RtlpCallVectoredHandlers .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 异常派发-SEH .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1 异常派发-结构化异常处理 .sz",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

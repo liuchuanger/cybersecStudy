@@ -1,0 +1,153 @@
+{
+ "name": "02. 外挂反外挂-游戏逆向工具",
+ "dir": true,
+ "children": [
+  {
+   "name": "01. 逆向工具-Cheat Engine",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 Cheat Engine 下载与安装.sz",
+     "dir": false
+    },
+    {
+     "name": "01 Cheat Engine 选项设置(DBVM)与搜索详解.sz",
+     "dir": false
+    },
+    {
+     "name": "02 Cheat Engine 热键、群组与搜索拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "03 Cheat Engine 访问改写调试定位基址.sz",
+     "dir": false
+    },
+    {
+     "name": "04 Cheat Engine 反汇编窗口调试分析代码流程.sz",
+     "dir": false
+    },
+    {
+     "name": "05 Cheat Engine 代码注入模板HOOK代码流程.sz",
+     "dir": false
+    },
+    {
+     "name": "06 Cheat Engine AOB自动汇编脚本实现无视游戏重启HOOK.sz",
+     "dir": false
+    },
+    {
+     "name": "07 Cheat Engine 汇编内存线程等视图详解.sz",
+     "dir": false
+    },
+    {
+     "name": "08 Cheat Engine 自带教程关卡1-6关.sz",
+     "dir": false
+    },
+    {
+     "name": "09 Cheat Engine 自带教程关卡7-9关 拓展结构分析与对象访问器.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "02. 逆向工具-x96Dbg",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 Dbg-下载安装与设置.sz",
+     "dir": false
+    },
+    {
+     "name": "01 Dbg-窗口视图与异常过滤.sz",
+     "dir": false
+    },
+    {
+     "name": "02 Dbg-视图分类与视图功能.sz",
+     "dir": false
+    },
+    {
+     "name": "03 Dbg-反汇编窗口显示与操作详解.sz",
+     "dir": false
+    },
+    {
+     "name": "04 Dbg-内存窗口显示与操作详解.sz",
+     "dir": false
+    },
+    {
+     "name": "05 Dbg-断点种类与断点使用技巧.sz",
+     "dir": false
+    },
+    {
+     "name": "06 Dbg-调试与跟踪回溯技巧.sz",
+     "dir": false
+    },
+    {
+     "name": "07 Dbg-数据库的使用与备份.sz",
+     "dir": false
+    },
+    {
+     "name": "08 Dbg-Scylla dump内存.sz",
+     "dir": false
+    },
+    {
+     "name": "x1 Dbg-ScyllaHide详解.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "03. 逆向工具-VT调试器",
+   "dir": true,
+   "children": [
+    {
+     "name": "VT调试器使用教程.mp4",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "04. 逆向工具-IDA",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 IDA-介绍与载入的基本使用.sz",
+     "dir": false
+    },
+    {
+     "name": "01 IDA-界面介绍与函数跳转.sz",
+     "dir": false
+    },
+    {
+     "name": "02 IDA-窗口分类介绍与多种注释（F5一键源码）.sz",
+     "dir": false
+    },
+    {
+     "name": "03 IDA-交叉引用与模糊搜索.sz",
+     "dir": false
+    },
+    {
+     "name": "04 IDA-分析转换与数据库应用.sz",
+     "dir": false
+    },
+    {
+     "name": "05 IDA-实战手撕某游戏反调试保护.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "05. 逆向工具-ReClass",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 Reclass-根据结构生成C++代码.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "06. 环境工具-Vcpkg",
+   "dir": true,
+   "children": []
+  }
+ ]
+}

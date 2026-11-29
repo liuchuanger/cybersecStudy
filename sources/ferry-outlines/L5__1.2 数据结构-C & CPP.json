@@ -1,0 +1,438 @@
+{
+ "name": "1.2 数据结构-C & CPP",
+ "dir": true,
+ "children": [
+  {
+   "name": "01.0 概念-数据结构绪论.sz",
+   "dir": false
+  },
+  {
+   "name": "01.1 概念-逻辑结构分类.sz",
+   "dir": false
+  },
+  {
+   "name": "01.2 概念-物理结构存储.sz",
+   "dir": false
+  },
+  {
+   "name": "01.3 概念-线性表的样式.sz",
+   "dir": false
+  },
+  {
+   "name": "01.4 数组-数组特性解析.sz",
+   "dir": false
+  },
+  {
+   "name": "01.5 数组-数组内存布局.sz",
+   "dir": false
+  },
+  {
+   "name": "01.6 数组-数组结构样式.sz",
+   "dir": false
+  },
+  {
+   "name": "01.7 数组-数组内存寻址.sz",
+   "dir": false
+  },
+  {
+   "name": "01.8 数组-动态插入元素.sz",
+   "dir": false
+  },
+  {
+   "name": "01.9 数组-元素数据删除.sz",
+   "dir": false
+  },
+  {
+   "name": "02.0 数组-查找修改元素.sz",
+   "dir": false
+  },
+  {
+   "name": "02.1 数组-数组容器设计.sz",
+   "dir": false
+  },
+  {
+   "name": "02.2 数组-动态数组规划.sz",
+   "dir": false
+  },
+  {
+   "name": "02.3 数组-对象实例样式.sz",
+   "dir": false
+  },
+  {
+   "name": "02.4 数组-右值引用移动.sz",
+   "dir": false
+  },
+  {
+   "name": "02.5 数组-列表初始数据.sz",
+   "dir": false
+  },
+  {
+   "name": "02.6 数组-功能函数实现.sz",
+   "dir": false
+  },
+  {
+   "name": "02.7 数组-元素数据追加.sz",
+   "dir": false
+  },
+  {
+   "name": "02.8 数组-数组容器完结.sz",
+   "dir": false
+  },
+  {
+   "name": "02.9 链表-线性链式存储.sz",
+   "dir": false
+  },
+  {
+   "name": "03.0 链表-节点存储样式.sz",
+   "dir": false
+  },
+  {
+   "name": "03.1 链表-链表格式图解.sz",
+   "dir": false
+  },
+  {
+   "name": "03.2 链表-节点指针关联.sz",
+   "dir": false
+  },
+  {
+   "name": "03.3 链表-元素节点插入.sz",
+   "dir": false
+  },
+  {
+   "name": "03.4 链表-元素节点移除.sz",
+   "dir": false
+  },
+  {
+   "name": "03.5 链表-链表常见操作.sz",
+   "dir": false
+  },
+  {
+   "name": "03.6 链表-双向链表结构.sz",
+   "dir": false
+  },
+  {
+   "name": "03.7 链表-双向节点关联.sz",
+   "dir": false
+  },
+  {
+   "name": "03.8 链表-节点移除删除.sz",
+   "dir": false
+  },
+  {
+   "name": "03.9 链表-循环链表定义.sz",
+   "dir": false
+  },
+  {
+   "name": "04,0 链表-链表容器设计.sz",
+   "dir": false
+  },
+  {
+   "name": "04.1 链表-结构设计思路.sz",
+   "dir": false
+  },
+  {
+   "name": "04.2 链表-容器接口搭建.sz",
+   "dir": false
+  },
+  {
+   "name": "04.3 链表-节点隐式关联.sz",
+   "dir": false
+  },
+  {
+   "name": "04.4 链表-容器初始构造.sz",
+   "dir": false
+  },
+  {
+   "name": "04.5 链表-插入关联实现.sz",
+   "dir": false
+  },
+  {
+   "name": "04.6 链表-节点解绑释放.sz",
+   "dir": false
+  },
+  {
+   "name": "04.7 链表-头尾节点同步.sz",
+   "dir": false
+  },
+  {
+   "name": "04.8 链表-赋值运算重载.sz",
+   "dir": false
+  },
+  {
+   "name": "04.9 链表-下标访问节点.sz",
+   "dir": false
+  },
+  {
+   "name": "05.0 链表-链表容器完结.sz",
+   "dir": false
+  },
+  {
+   "name": "05.1 栈-栈的结构特性.sz",
+   "dir": false
+  },
+  {
+   "name": "05.2 栈-栈的结构实现.sz",
+   "dir": false
+  },
+  {
+   "name": "05.3 栈-栈的容器使用.sz",
+   "dir": false
+  },
+  {
+   "name": "05.4 栈-栈的顺序结构.sz",
+   "dir": false
+  },
+  {
+   "name": "05.5 栈-栈的内存布局.sz",
+   "dir": false
+  },
+  {
+   "name": "05.6 栈-栈的顺序容器.sz",
+   "dir": false
+  },
+  {
+   "name": "05.7 栈-栈的链式结构.sz",
+   "dir": false
+  },
+  {
+   "name": "05.8 栈-栈的链式容器.sz",
+   "dir": false
+  },
+  {
+   "name": "05.9 队列-队列端序限制.sz",
+   "dir": false
+  },
+  {
+   "name": "06.0 队列-队列物理结构.sz",
+   "dir": false
+  },
+  {
+   "name": "06.1 队列-单端队列容器.sz",
+   "dir": false
+  },
+  {
+   "name": "06.2 队列-双端队列容器.sz",
+   "dir": false
+  },
+  {
+   "name": "06.3 队列-单端顺序设计.sz",
+   "dir": false
+  },
+  {
+   "name": "06.4 队列-单端顺序循环.sz",
+   "dir": false
+  },
+  {
+   "name": "06.5 队列-循环容器设计.sz",
+   "dir": false
+  },
+  {
+   "name": "06.6 队列-链式存储单列.sz",
+   "dir": false
+  },
+  {
+   "name": "06.7 队列-链式存储封装.sz",
+   "dir": false
+  },
+  {
+   "name": "06.8 队列-双端队列布局.sz",
+   "dir": false
+  },
+  {
+   "name": "06.9 队列-双端队列容器.sz",
+   "dir": false
+  },
+  {
+   "name": "07.0 队列-头尾双向增删.sz",
+   "dir": false
+  },
+  {
+   "name": "07.1 串-字符串处理C.sz",
+   "dir": false
+  },
+  {
+   "name": "07.2 串-字符串处理CPP.sz",
+   "dir": false
+  },
+  {
+   "name": "07.3 串-串的基本概念.sz",
+   "dir": false
+  },
+  {
+   "name": "07.4 串-串的长度处理.sz",
+   "dir": false
+  },
+  {
+   "name": "07.5 串-串的内容赋值.sz",
+   "dir": false
+  },
+  {
+   "name": "07.6 串-串的安全校验.sz",
+   "dir": false
+  },
+  {
+   "name": "07.7 串-串的元素拼接.sz",
+   "dir": false
+  },
+  {
+   "name": "07.8 串-串的截断处理.sz",
+   "dir": false
+  },
+  {
+   "name": "07.9 串-串的元素比较.sz",
+   "dir": false
+  },
+  {
+   "name": "08.0 串-子串索引定位.sz",
+   "dir": false
+  },
+  {
+   "name": "08.1 串-数据模糊匹配.sz",
+   "dir": false
+  },
+  {
+   "name": "08.2 串-子串索引插入.sz",
+   "dir": false
+  },
+  {
+   "name": "08.3 串-指定长度删除.sz",
+   "dir": false
+  },
+  {
+   "name": "08.4 串-字符替换设计.sz",
+   "dir": false
+  },
+  {
+   "name": "08.5 串-替换内存操作.sz",
+   "dir": false
+  },
+  {
+   "name": "08.6 串-分割文本数据.sz",
+   "dir": false
+  },
+  {
+   "name": "08.7 串-代码优化整合.sz",
+   "dir": false
+  },
+  {
+   "name": "08.8 串-串的结构设计.sz",
+   "dir": false
+  },
+  {
+   "name": "08.9 树-树的结构特性.sz",
+   "dir": false
+  },
+  {
+   "name": "09.0 树-树的专业概念.sz",
+   "dir": false
+  },
+  {
+   "name": "09.1 树-树的结点算法.sz",
+   "dir": false
+  },
+  {
+   "name": "09.2 树-树的常见样式.sz",
+   "dir": false
+  },
+  {
+   "name": "09.3 树-树的顺序存储.sz",
+   "dir": false
+  },
+  {
+   "name": "09.4 树-树的链式存储.sz",
+   "dir": false
+  },
+  {
+   "name": "09.5 树-树的元素遍历.sz",
+   "dir": false
+  },
+  {
+   "name": "09.6 树-树的遍历顺序.sz",
+   "dir": false
+  },
+  {
+   "name": "09.7 树-树的遍历图解.sz",
+   "dir": false
+  },
+  {
+   "name": "09.8 树-节点结构关联.sz",
+   "dir": false
+  },
+  {
+   "name": "09.9 树-先序遍历代码.sz",
+   "dir": false
+  },
+  {
+   "name": "10.0 树-中序遍历代码.sz",
+   "dir": false
+  },
+  {
+   "name": "10.1 树-后续遍历技巧.sz",
+   "dir": false
+  },
+  {
+   "name": "10.2 树-节点增删操作.sz",
+   "dir": false
+  },
+  {
+   "name": "10.3 树-二叉搜索排序.sz",
+   "dir": false
+  },
+  {
+   "name": "10.4 树-排序节点关联.sz",
+   "dir": false
+  },
+  {
+   "name": "10.5 树-递归动态排序.sz",
+   "dir": false
+  },
+  {
+   "name": "10.6 树-二分查找数据.sz",
+   "dir": false
+  },
+  {
+   "name": "10.7 树-补充删除节点.sz",
+   "dir": false
+  },
+  {
+   "name": "10.8 树-删除排序元素.sz",
+   "dir": false
+  },
+  {
+   "name": "10.9 树-节点增删重塑.sz",
+   "dir": false
+  },
+  {
+   "name": "11.0 树-平衡的二叉树.sz",
+   "dir": false
+  },
+  {
+   "name": "11.1 树-子树节点失衡.sz",
+   "dir": false
+  },
+  {
+   "name": "11.2 树-树的旋转方式.sz",
+   "dir": false
+  },
+  {
+   "name": "11.3 树-树的旋转类型.sz",
+   "dir": false
+  },
+  {
+   "name": "11.4 树-动态排序平衡.sz",
+   "dir": false
+  },
+  {
+   "name": "11.5 树-图解旋转操作.sz",
+   "dir": false
+  },
+  {
+   "name": "11.6 树-平衡框架搭建.sz",
+   "dir": false
+  },
+  {
+   "name": "11.7 树-旋转高度修正.sz",
+   "dir": false
+  }
+ ]
+}

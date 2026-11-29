@@ -1,0 +1,146 @@
+{
+ "name": "01. 游戏逆向-汇编基础",
+ "dir": true,
+ "children": [
+  {
+   "name": "1. 游戏逆向的发展史与原理.sz",
+   "dir": false
+  },
+  {
+   "name": "10. GetLastError 错误码获取.sz",
+   "dir": false
+  },
+  {
+   "name": "11. 内存管理详解.sz",
+   "dir": false
+  },
+  {
+   "name": "12. 进制与内存地址的联系.sz",
+   "dir": false
+  },
+  {
+   "name": "13. 有无符号数据类型范围与字的转换.sz",
+   "dir": false
+  },
+  {
+   "name": "13.1[补]有无符号的本质区别【CE读内存正确，代码读内存错误解析】.sz",
+   "dir": false
+  },
+  {
+   "name": "14. 数据的搜索与存储方式.sz",
+   "dir": false
+  },
+  {
+   "name": "15. 内存对齐与快速扫描.sz",
+   "dir": false
+  },
+  {
+   "name": "16. 汇编语言与程序领空的定义.sz",
+   "dir": false
+  },
+  {
+   "name": "17. 通用寄存器与Mov指令.sz",
+   "dir": false
+  },
+  {
+   "name": "18.内存地址的读取写入与Mov拓展.sz",
+   "dir": false
+  },
+  {
+   "name": "19. 调试断点与CRC校验原理.sz",
+   "dir": false
+  },
+  {
+   "name": "2. 贯通游戏逆向.sz",
+   "dir": false
+  },
+  {
+   "name": "20. 正向代码底层逻辑还原.sz",
+   "dir": false
+  },
+  {
+   "name": "21. 编码底层存储与表示原理.sz",
+   "dir": false
+  },
+  {
+   "name": "22. 内存属性与保护.sz",
+   "dir": false
+  },
+  {
+   "name": "23. 寻址方式-直接寻址与间接寻址.sz",
+   "dir": false
+  },
+  {
+   "name": "24. 相加 相减 自增 自减 指令.sz",
+   "dir": false
+  },
+  {
+   "name": "25. 位运算与异或加密.sz",
+   "dir": false
+  },
+  {
+   "name": "26. 判断流程底层演示.sz",
+   "dir": false
+  },
+  {
+   "name": "27. JCC EIP的联系与触发异常本质.sz",
+   "dir": false
+  },
+  {
+   "name": "28. JCC本质 与EFLAGS 寄存器解析.sz",
+   "dir": false
+  },
+  {
+   "name": "29. 剖析堆栈存储本质与原理详细解析.sz",
+   "dir": false
+  },
+  {
+   "name": "3. Cheat Engine 下载与汉化.sz",
+   "dir": false
+  },
+  {
+   "name": "30. 揭秘函数调用的真实本质.sz",
+   "dir": false
+  },
+  {
+   "name": "31. 函数堆栈平衡流程处理.sz",
+   "dir": false
+  },
+  {
+   "name": "32. 函数调用约定.sz",
+   "dir": false
+  },
+  {
+   "name": "33. 函数堆栈处理全方位剖析.sz",
+   "dir": false
+  },
+  {
+   "name": "34. 验证功能回溯破解.sz",
+   "dir": false
+  },
+  {
+   "name": "4. dbg 下载安装与插件配置.sz",
+   "dir": false
+  },
+  {
+   "name": "5. PE结构与游戏逆向的关系.sz",
+   "dir": false
+  },
+  {
+   "name": "6. 进程与注入、远程读写的关系.sz",
+   "dir": false
+  },
+  {
+   "name": "7. 内存的架构与属性.sz",
+   "dir": false
+  },
+  {
+   "name": "8. 动态链接库的编写、注入与导出导入函数.sz",
+   "dir": false
+  },
+  {
+   "name": "9. 调用API 实现库的动态加载与卸载.sz",
+   "dir": false
+  }
+ ]
+}

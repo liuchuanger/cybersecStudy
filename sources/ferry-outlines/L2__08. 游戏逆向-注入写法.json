@@ -1,0 +1,22 @@
+{
+ "name": "08. 游戏逆向-注入写法",
+ "dir": true,
+ "children": [
+  {
+   "name": "注入-读写内存写法与注意事项.sz",
+   "dir": false
+  },
+  {
+   "name": "注入-辅助DLL自动载入封装.sz",
+   "dir": false
+  },
+  {
+   "name": "注入-辅助呼出有参公告call .sz",
+   "dir": false
+  },
+  {
+   "name": "注入-特殊技巧构造与执行call.sz",
+   "dir": false
+  }
+ ]
+}

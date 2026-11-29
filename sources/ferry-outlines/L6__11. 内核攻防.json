@@ -1,0 +1,652 @@
+{
+ "name": "11. 内核攻防",
+ "dir": true,
+ "children": [
+  {
+   "name": "01_驱动开发框架搭建",
+   "dir": true,
+   "children": [
+    {
+     "name": "0_驱动实战课程介绍 .sz",
+     "dir": false
+    },
+    {
+     "name": "1_项目配置 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_动态Log管理 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_常用基础类方法 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_获取Ntoskrnl基址 .sz",
+     "dir": false
+    },
+    {
+     "name": "5_字符串动态加密 .sz",
+     "dir": false
+    },
+    {
+     "name": "6_获取导出函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "7_去导入表 .sz",
+     "dir": false
+    },
+    {
+     "name": "8_无api查找进程id .sz",
+     "dir": false
+    },
+    {
+     "name": "9_查询系统模块和完善框架 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "02_特征码搜索",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_特征码自动化提取与搜索 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_特征码实战 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_特征码搜索优化 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "03_驱动通讯和挖掘",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_驱动通讯挖掘 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_建立通讯 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_定义通讯协议和测试通讯 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_驱动通讯优化 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "04_物理内存读写",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_线性地址转物理地址 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_物理地址转换实战 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_线性地址转物理地址代码解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_线性地址转物理地址代码优化 .sz",
+     "dir": false
+    },
+    {
+     "name": "5_读取多物理页内存 .sz",
+     "dir": false
+    },
+    {
+     "name": "6_写入物理内存 .sz",
+     "dir": false
+    },
+    {
+     "name": "7_读写内核物理内存 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "05_无附加读取进程模块",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_无附加读取进程模块信息 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_无模块附加查询模块优化 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_vad解析和数据结构 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_遍历VAD子节点 .sz",
+     "dir": false
+    },
+    {
+     "name": "5_调试VAD bug .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "06_进程伪装",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_进程特征分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_进程伪装代码修改日记 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_进程文件解锁和进程PPL保护 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_进程伪装代码讲解 .sz",
+     "dir": false
+    },
+    {
+     "name": "5_进程文件解锁注意事项 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.PEB深度解析和bug处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "7_进程保护和进程提权 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "07_内核搜索应用层特征码",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_搜索r3进程特征码思路 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_特征码搜索代码 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "08_窗口保护",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_窗口相关api分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_引入InfinityHook .sz",
+     "dir": false
+    },
+    {
+     "name": "3_资源过滤管理 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_在Win32k中获取ShadowSSDT .sz",
+     "dir": false
+    },
+    {
+     "name": "5_初始化InfiniteHook .sz",
+     "dir": false
+    },
+    {
+     "name": "6_拦截 API代码编写  .sz",
+     "dir": false
+    },
+    {
+     "name": "7_启动窗口保护 .sz",
+     "dir": false
+    },
+    {
+     "name": "8_窗口保护 代码完善 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "09_反截图",
+   "dir": true,
+   "children": [
+    {
+     "name": "1、反截图思路 .sz",
+     "dir": false
+    },
+    {
+     "name": "2、反截图过检测 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_窗口反截图深度探索 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_DWM 反截图思路 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "10_内核注入",
+   "dir": true,
+   "children": [
+    {
+     "name": "10_写入PE shellcode_(修复写入跨页bug) .sz",
+     "dir": false
+    },
+    {
+     "name": "11_劫持线程启动并清理特征 .sz",
+     "dir": false
+    },
+    {
+     "name": "12_内核APC启动注入 .sz",
+     "dir": false
+    },
+    {
+     "name": "13_解决APC插了不启动的问题 .sz",
+     "dir": false
+    },
+    {
+     "name": "1_无模块注入思路 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_LDR注入-KeResume_Suspend定位 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_LDR 线程劫持 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_LDR构建shellcode注入 .sz",
+     "dir": false
+    },
+    {
+     "name": "5_shellcode 自动拉伸无模块注入 .sz",
+     "dir": false
+    },
+    {
+     "name": "6_劫持线程启动shellcode注入 .sz",
+     "dir": false
+    },
+    {
+     "name": "7_无附加申请内存 .sz",
+     "dir": false
+    },
+    {
+     "name": "8_获取无法加申请到的内存并清理特征 .sz",
+     "dir": false
+    },
+    {
+     "name": "9_PE转shellcode R3注入 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "11_修改内存属性",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_修改物理内存属性 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "12_驱动加载和痕迹抹除",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_无签名驱动加载 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_ 驱动文件加密 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_驱动解密加载 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_无模块驱动内存申请和对抗思路 .sz",
+     "dir": false
+    },
+    {
+     "name": "6_清理驱动加载痕迹 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "13_驱动云编译和加载",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_驱动文件加密和伪装 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_自动编译 .sz",
+     "dir": false
+    },
+    {
+     "name": "3_git同步代码自动编译 .sz",
+     "dir": false
+    },
+    {
+     "name": "4_Nginx web安全配置 .sz",
+     "dir": false
+    },
+    {
+     "name": "5_定时自动编译 .sz",
+     "dir": false
+    },
+    {
+     "name": "6_驱动云加载 .sz",
+     "dir": false
+    },
+    {
+     "name": "7_注入shellcode加载驱动 .sz",
+     "dir": false
+    },
+    {
+     "name": "8_注入进程安装驱动并兼容32位进程 .sz",
+     "dir": false
+    },
+    {
+     "name": "9_注入加载驱动代码优化和项目设置 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "14_驱动验证卡密",
+   "dir": true,
+   "children": [
+    {
+     "name": "1_卡密编写 .sz",
+     "dir": false
+    },
+    {
+     "name": "2_内核卡密验证 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "15_VT虚拟化",
+   "dir": true,
+   "children": [
+    {
+     "name": "01.0 VT-课程前置与学习路线.sz",
+     "dir": false
+    },
+    {
+     "name": "01.1 VT-虚拟化框架执行流程规划.sz",
+     "dir": false
+    },
+    {
+     "name": "01.2 VT-虚拟化框架体系图解.sz",
+     "dir": false
+    },
+    {
+     "name": "01.3 VT-CPU型号检测.sz",
+     "dir": false
+    },
+    {
+     "name": "01.4 VT-VT功能支持检测.sz",
+     "dir": false
+    },
+    {
+     "name": "01.5 VT-BIOS功能支持检测.sz",
+     "dir": false
+    },
+    {
+     "name": "01.6 VT-CR功能支持检测.sz",
+     "dir": false
+    },
+    {
+     "name": "01.7 VT-多核渲染处理.sz",
+     "dir": false
+    },
+    {
+     "name": "01.8 VT-框架雏形封装搭建.sz",
+     "dir": false
+    },
+    {
+     "name": "01.9 VT-VMXON REGION.sz",
+     "dir": false
+    },
+    {
+     "name": "02.0 VT-多核环境框架完善封装.sz",
+     "dir": false
+    },
+    {
+     "name": "02.1 VT-VMXON INIT.sz",
+     "dir": false
+    },
+    {
+     "name": "02.2 VT-VMCS REGION.sz",
+     "dir": false
+    },
+    {
+     "name": "02.3 VT-VMCS INIT.sz",
+     "dir": false
+    },
+    {
+     "name": "02.4 VT-GUEST-STATE AREA.sz",
+     "dir": false
+    },
+    {
+     "name": "02.5 VT-GUEST_INIT_1.sz",
+     "dir": false
+    },
+    {
+     "name": "02.6 VT-GUEST_INIT_2.sz",
+     "dir": false
+    },
+    {
+     "name": "02.7 VT_GUEST_INIT_3.sz",
+     "dir": false
+    },
+    {
+     "name": "02.8 VT-GUEST_INIT_4.sz",
+     "dir": false
+    },
+    {
+     "name": "02.9 VT-GUEST_INIT_5.sz",
+     "dir": false
+    },
+    {
+     "name": "03.0 VT-HOST-STATE AREA.sz",
+     "dir": false
+    },
+    {
+     "name": "03.1 VT-HOST_INIT1.sz",
+     "dir": false
+    },
+    {
+     "name": "03.2 VT-HOST_INIT2.sz",
+     "dir": false
+    },
+    {
+     "name": "03.3 VT-HOST_INIT3.sz",
+     "dir": false
+    },
+    {
+     "name": "03.4 VT-EXECUTION-CONTROL.sz",
+     "dir": false
+    },
+    {
+     "name": "03.5 VT-STATE-FIELDS.sz",
+     "dir": false
+    },
+    {
+     "name": "03.6 VT-PIN_BASED.sz",
+     "dir": false
+    },
+    {
+     "name": "03.7 VT-PROCESSOR_BASED.sz",
+     "dir": false
+    },
+    {
+     "name": "03.8 VT-ENTRY_CONTROL.sz",
+     "dir": false
+    },
+    {
+     "name": "03.9 VT-EXIT_CONTROL.sz",
+     "dir": false
+    },
+    {
+     "name": "04.0 VT-BUG CHECK.sz",
+     "dir": false
+    },
+    {
+     "name": "04.1 VT-HOSTTOGUEST.sz",
+     "dir": false
+    },
+    {
+     "name": "04.2 VT-VM-EXIT INFORMATIO.sz",
+     "dir": false
+    },
+    {
+     "name": "04.3 VT-VM-EXIT INIT-1.sz",
+     "dir": false
+    },
+    {
+     "name": "04.4 VT-VM-EXIT INIT-2.sz",
+     "dir": false
+    },
+    {
+     "name": "04.5 VT-VM-EXIT INIT-3.sz",
+     "dir": false
+    },
+    {
+     "name": "04.6 VT-VM-EXIT INIT-4.sz",
+     "dir": false
+    },
+    {
+     "name": "04.7 VT-VM-EXIT INIT-5.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "工具",
+   "dir": true,
+   "children": [
+    {
+     "name": "Symbols",
+     "dir": true,
+     "children": [
+      {
+       "name": "109BB17B56627FA1C554C1B34995B70D1_win32k.pdb",
+       "dir": false
+      },
+      {
+       "name": "8E932E392B6744FB0A036B05D994022B1_user32.pdb",
+       "dir": false
+      },
+      {
+       "name": "BE3E0FF92C7A93433D4A950A037EF6561_ntkrnlmp.pdb",
+       "dir": false
+      },
+      {
+       "name": "F99A6E24134785EDAFFB506D7E121C681_fltMgr.pdb",
+       "dir": false
+      },
+      {
+       "name": "FB9DAFFD71C49D3C81344D29E038B4251_ntdll.pdb",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "Baymax Patch Tools v3.1.3.zip",
+     "dir": false
+    },
+    {
+     "name": "CometAssistant.exe",
+     "dir": false
+    },
+    {
+     "name": "DIEW.zip",
+     "dir": false
+    },
+    {
+     "name": "dwm-screen-shot.exe",
+     "dir": false
+    },
+    {
+     "name": "dwm_snapshot_code.zip",
+     "dir": false
+    },
+    {
+     "name": "HRSword火绒剑.zip",
+     "dir": false
+    },
+    {
+     "name": "IDA_Pro_7.7.zip",
+     "dir": false
+    },
+    {
+     "name": "LookHandles (1).exe",
+     "dir": false
+    },
+    {
+     "name": "Nt-Modules-main.zip",
+     "dir": false
+    },
+    {
+     "name": "PE-bear_0.6.5.2_x64_win_vs17.zip",
+     "dir": false
+    },
+    {
+     "name": "pe2shc_1.2 (1).zip",
+     "dir": false
+    },
+    {
+     "name": "PTView.zip",
+     "dir": false
+    },
+    {
+     "name": "WinArk.exe",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

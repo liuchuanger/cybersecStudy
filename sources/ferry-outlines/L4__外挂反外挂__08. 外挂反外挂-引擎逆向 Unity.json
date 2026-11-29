@@ -1,0 +1,336 @@
+{
+ "name": "08. 外挂反外挂-引擎逆向 Unity",
+ "dir": true,
+ "children": [
+  {
+   "name": "【二】Unity 游戏逆向分析",
+   "dir": true,
+   "children": [
+    {
+     "name": "1. Unity逆向-引擎逆向分析",
+     "dir": true,
+     "children": []
+    },
+    {
+     "name": "2. Unity逆向-Mono逆向实战",
+     "dir": true,
+     "children": [
+      {
+       "name": "1. Freeman Guerrilla Warfare",
+       "dir": true,
+       "children": [
+        {
+         "name": "1. Freeman Guerrilla Warfare- 利用DnSpy推测定位玩家类.Ferry",
+         "dir": false
+        },
+        {
+         "name": "10. Freeman Guerrilla Warfare- 定位实现变态速度与超级跳高能.Ferry",
+         "dir": false
+        },
+        {
+         "name": "11. Freeman Guerrilla Warfare- 利用数据关联方式定位所需字段.Ferry",
+         "dir": false
+        },
+        {
+         "name": "12. Freeman Guerrilla Warfare- 定位无限子弹、无后坐力、超级射速等功能.Ferry",
+         "dir": false
+        },
+        {
+         "name": "13. Freeman Guerrilla Warfare- 分析无后座底层原理实现定位人物手持武器类.Ferry",
+         "dir": false
+        },
+        {
+         "name": "14. Freeman Guerrilla Warfare- Mono注入代码框架流程详解.Ferry",
+         "dir": false
+        },
+        {
+         "name": "15. Freeman Guerrilla Warfare- Mono注入控件窗口、单选框封装.Ferry",
+         "dir": false
+        },
+        {
+         "name": "16. Freeman Guerrilla Warfare- Mono注入控件选项卡、滑块、按钮封装.Ferry",
+         "dir": false
+        },
+        {
+         "name": "17. Freeman Guerrilla Warfare- Mono注入初始化注入与分发框架.Ferry",
+         "dir": false
+        },
+        {
+         "name": "18. Freeman Guerrilla Warfare- Mono注入数据分区GUI菜单设计实现.Ferry",
+         "dir": false
+        },
+        {
+         "name": "19. Freeman Guerrilla Warfare- Mono注入详细讲解组件实例遍历相关函数与方案.Ferry",
+         "dir": false
+        },
+        {
+         "name": "2. Freeman Guerrilla Warfare- 利用Mono插件验证玩家类实现锁血.Ferry",
+         "dir": false
+        },
+        {
+         "name": "20. Freeman Guerrilla Warfare- Mono注入定位静态单例直接获取玩家实例.Ferry",
+         "dir": false
+        },
+        {
+         "name": "21. Freeman Guerrilla Warfare- Mono注入封装无限生命、人物属性满配、无限金币、无限声望.Ferry",
+         "dir": false
+        },
+        {
+         "name": "22. Freeman Guerrilla Warfare- Mono注入详解C#异常触发与调试技巧.Ferry",
+         "dir": false
+        },
+        {
+         "name": "23. Freeman Guerrilla Warfare- Mono注入详解无静态字段如果定位获取引用.Ferry",
+         "dir": false
+        },
+        {
+         "name": "24. Freeman Guerrilla Warfare- Mono注入利用反射获取非public字段并进行读写.Ferry",
+         "dir": false
+        },
+        {
+         "name": "25. Freeman Guerrilla Warfare- Mono注入利用多种办法分析遍历副本对象类.Ferry",
+         "dir": false
+        },
+        {
+         "name": "26. Freeman Guerrilla Warfare- Mono注入分析源码定位游戏本身周围对象存储链.Ferry",
+         "dir": false
+        },
+        {
+         "name": "27. Freeman Guerrilla Warfare- Mono注入封装绘制UI菜单梳理框架核心原理.Ferry",
+         "dir": false
+        },
+        {
+         "name": "28. Freeman Guerrilla Warfare- Mono注入设计封装敌人可拓展模块化遍历框架.Ferry",
+         "dir": false
+        },
+        {
+         "name": "29. Freeman Guerrilla Warfare- Mono注入设计遍历敌人骨骼框架.Ferry",
+         "dir": false
+        },
+        {
+         "name": "3. Freeman Guerrilla Warfare- 分析玩家对象上层结构解释并实验mono基址问题.Ferry",
+         "dir": false
+        },
+        {
+         "name": "30. Freeman Guerrilla Warfare- Mono注入筛选骨骼数据转屏幕坐标关联敌人属性集.Ferry",
+         "dir": false
+        },
+        {
+         "name": "31. Freeman Guerrilla Warfare- Mono注入封装绘制函数与绘制流程框架.Ferry",
+         "dir": false
+        },
+        {
+         "name": "32. Freeman Guerrilla Warfare- Mono注入封装骨骼链接实现骨骼绘制.Ferry",
+         "dir": false
+        },
+        {
+         "name": "33. Freeman Guerrilla Warfare- Mono注入遍历骨骼列表实现极值提取.Ferry",
+         "dir": false
+        },
+        {
+         "name": "34. Freeman Guerrilla Warfare- Mono注入利用极值绘制全适应方框与天线.Ferry",
+         "dir": false
+        },
+        {
+         "name": "35. Freeman Guerrilla Warfare- Mono注入绘制敌人血量、距离、名字等信息.Ferry",
+         "dir": false
+        },
+        {
+         "name": "36. Freeman Guerrilla Warfare- Mono注入三种方式定位分析人物阵营信息.Ferry",
+         "dir": false
+        },
+        {
+         "name": "37. Freeman Guerrilla Warfare- Mono注入绘制自适应旋转2D雷达.Ferry",
+         "dir": false
+        },
+        {
+         "name": "38. Freeman Guerrilla Warfare- Mono注入定位射击函数讲解子弹追踪原理实现全屏爆头秒杀.Ferry",
+         "dir": false
+        },
+        {
+         "name": "39. Freeman Guerrilla Warfare- Mono注入利用滚动公告提示显示功能开启状态.Ferry",
+         "dir": false
+        },
+        {
+         "name": "4. Freeman Guerrilla Warfare- 利用CE与DnSpy定位变态地图速度并解读源码.Ferry",
+         "dir": false
+        },
+        {
+         "name": "40. Freeman Guerrilla Warfare- Mono注入内存自瞄原理与步骤详解.Ferry",
+         "dir": false
+        },
+        {
+         "name": "41. Freeman Guerrilla Warfare- Mono注入利用多重距离权重值筛选最优自瞄对象.Ferry",
+         "dir": false
+        },
+        {
+         "name": "42. Freeman Guerrilla Warfare- Mono注入绘制自瞄对象头部标志辅助自瞄.Ferry",
+         "dir": false
+        },
+        {
+         "name": "43. Freeman Guerrilla Warfare- Mono注入实现平滑内存自瞄算法.Ferry",
+         "dir": false
+        },
+        {
+         "name": "5. Freeman Guerrilla Warfare- 定位mono游戏静态字段与初步了解反射.Ferry",
+         "dir": false
+        },
+        {
+         "name": "6. Freeman Guerrilla Warfare- 定位金钱地址与其归属类解释类循环现象.Ferry",
+         "dir": false
+        },
+        {
+         "name": "7. Freeman Guerrilla Warfare- 逆向联系正向代码揭秘无法在内存中定位的数据.Ferry",
+         "dir": false
+        },
+        {
+         "name": "8. Freeman Guerrilla Warfare- 揭秘游戏逆向正确思考流程与定位副本变态加速.Ferry",
+         "dir": false
+        },
+        {
+         "name": "9. Freeman Guerrilla Warfare- 利用多种工具关联验证实例筛选真正所需类.Ferry",
+         "dir": false
+        },
+        {
+         "name": "Logg.cs",
+         "dir": false
+        },
+        {
+         "name": "MonoInject.zip",
+         "dir": false
+        },
+        {
+         "name": "人物满配.cs",
+         "dir": false
+        },
+        {
+         "name": "自由人-武器文档.c",
+         "dir": false
+        }
+       ]
+      },
+      {
+       "name": "2. TKF",
+       "dir": true,
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "3. Unity逆向-il2cpp逆向实战",
+     "dir": true,
+     "children": []
+    },
+    {
+     "name": "4. Unity逆向- 引擎反射分析与实战",
+     "dir": true,
+     "children": []
+    }
+   ]
+  },
+  {
+   "name": "【一】Unity 游戏正向开发",
+   "dir": true,
+   "children": [
+    {
+     "name": "00. Unity 正向开发-环境搭建与配置.mp4",
+     "dir": false
+    },
+    {
+     "name": "01. Unity 正向开发-面板介绍与基础科普.mp4",
+     "dir": false
+    },
+    {
+     "name": "02. Unity 正向开发-素材下载与素材导入.mp4",
+     "dir": false
+    },
+    {
+     "name": "03. Unity 正向开发-布景面板与常用快捷键与讲解.mp4",
+     "dir": false
+    },
+    {
+     "name": "04. Unity 正向开发-GameObject与各类组件详解(人物穿墙原理).mp4",
+     "dir": false
+    },
+    {
+     "name": "05. Unity 正向开发-Camera组件的理解应用模拟第一与第三人称视角（自瞄原理）.mp4",
+     "dir": false
+    },
+    {
+     "name": "06. Unity 正向开发-对象的世界坐标与相对坐标(骨骼绘制转换原理).mp4",
+     "dir": false
+    },
+    {
+     "name": "07. Unity 正向开发-编写第一个C#脚本了解基本模板.mp4",
+     "dir": false
+    },
+    {
+     "name": "08. Unity 正向开发-生命周期函数(一).mp4",
+     "dir": false
+    },
+    {
+     "name": "09. Unity 正向开发-生命周期函数(二).mp4",
+     "dir": false
+    },
+    {
+     "name": "10. Unity 正向开发-简单的角色控制流程.mp4",
+     "dir": false
+    },
+    {
+     "name": "11. Unity 正向开发-利用脚本实现第三人称视角绑定相机与角色.mp4",
+     "dir": false
+    },
+    {
+     "name": "12. Unity 正向开发-利用碰撞回调函数为游戏设计障碍物反馈.mp4",
+     "dir": false
+    },
+    {
+     "name": "13. Unity 正向开发-利用预制体快速设置障碍物对象.mp4",
+     "dir": false
+    },
+    {
+     "name": "14. Unity 正向开发-了解游戏物理引擎关联力的作用.mp4",
+     "dir": false
+    },
+    {
+     "name": "15. Unity 正向开发-利用UI实时更新人物血量.mp4",
+     "dir": false
+    },
+    {
+     "name": "16. Unity 正向开发-创建GameManager管理加载关卡.mp4",
+     "dir": false
+    },
+    {
+     "name": "17. [正向完结]-项目导出与Unity逆向对接说明.mp4",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "游戏工具打包",
+   "dir": true,
+   "children": [
+    {
+     "name": "dnSpy_6.1.8_x64.zip",
+     "dir": false
+    },
+    {
+     "name": "dnSpy_6.1.8_x86.zip",
+     "dir": false
+    },
+    {
+     "name": "MonoInject.zip",
+     "dir": false
+    },
+    {
+     "name": "难度星级：半星.zip",
+     "dir": false
+    },
+    {
+     "name": "难度星级：零星.zip",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

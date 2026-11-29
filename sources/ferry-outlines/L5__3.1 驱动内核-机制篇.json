@@ -1,0 +1,978 @@
+{
+ "name": "3.1 驱动内核-机制篇",
+ "dir": true,
+ "children": [
+  {
+   "name": "1.0 保护模式",
+   "dir": true,
+   "children": [
+    {
+     "name": "保护模式-01.0 前言-保护模式学习前置要求与路线 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.1 前言-内存保护防止进程互相干扰 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.2 前言-特权级隔离防止用户程序破坏系统 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.3 前言-保护模式核心的段页机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.4 段寄存器-常见段寄存器特性及含义 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.5 段寄存器-TR&LDTR配合下的任务切换机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.6 段寄存器-进程切换？线程切换 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.7 段寄存器-段修饰时机 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.8 段寄存器-显示部分及段选择子结构 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-01.9 段寄存器-隐藏部分与段描述符关联及段寄存器加载指令 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.0 段寄存器-段寄存器读写操作与属性探测 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.1 段描述符-GDTR&全局描述符表 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.2 段描述符-GDT中的描述符类型与段选择子拆分定位 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.3 段描述符-段描述符结构拆分与内存布局 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.4 段描述符-SegmentLimit&Base&Type&S&DPL .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.5 段描述符-DB位对代码栈向下拓展数据段影响及特定段属性 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.6 段描述符-windbg解析段描述符dg指令代码实现_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.7 段描述符-windbg解析段描述符dg指令代码实现_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.8 段描述符-windbg解析段描述符dg指令代码实现_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-02.9 段描述符-属性探测P位 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.0 段描述符-属性探测G位 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.1 段描述符-属性探测DATA&DB .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.2 段描述符-属性探测CODE&C .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.3 段描述符-属性探测DB&CODE&STACK .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.4 调用门-代码跨段跳转及堆栈影响 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.5 调用门-提权与平权调用区别及执行流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.6 调用门-CallGate&Descriptor .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.7 调用门-字段解释与Privilege Check .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.8 调用门-Stack Switching与任务堆栈TSS .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-03.9 调用门-Accessing a Code Segment Through a Call Gate .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.0 调用门-Stack Switching During an Interprivilege-Level Call .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.1 调用门-Returning from a Called Procedure .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.2 调用门-驱动定位构建调用门描述符 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.3 调用门-调用门执行测试调试数据查看 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.4 中断门-Interrupt Descriptor Table .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.5 中断门-INT X指令执行流程与可屏蔽中断 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.6 中断门-中断陷阱门测试与IF标志位探测 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.7 任务门-TR&TSS&TASK_GATE .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.8 任务门-任务段执行流程与JMPCALL区别及CR3修复 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-04.9 任务门-任务段定位执行与CPU段机制汇总归纳 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.0 分页模式-内存地址界限与分页模式种类 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.1 分页模式-CR3&PDPT&PD&PT&PHY .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.2 分页模式-线性地址转换物理地址拆解定位过程 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.3 分页模式-物理页挂页过程模拟复现 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.4 分页模式-Linear-Address Translatio & Attributen .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.5 分页模式-Page-Table Entry & P .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.6 分页模式-Page-Attributes .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.7 分页模式-共享内存0线性地址挂页模拟测试 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.8 分页模式-EXECUTE_WRITECPOY内存映射与机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-05.9 分页模式-写拷贝换页机制与分页数据映射 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.0 分页模式-MiIsAddressValid逆向分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.1 分页模式-x86保护模式段机制汇总 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.2 分页模式-x86保护模式页机制汇总 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.3 保护模式-寄存器分类与控制寄存器CR0_CR4 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.4 保护模式-标志寄存器&状态&控制&系统标志位 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.5 保护模式-Translation Lookaside Buffers (TLB) .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.6 x64-64位操作系统配置与x86兼容模式 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.7 x64-初始化IA32-E模式及兼容模式核心 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.8 x64-RIP相对寻址机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-06.9 x64-Canonical地址定义与CPUID地址宽度解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.0 x64-段基址弱化与特殊段寄存器L&MSR属性定位 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.1 x64-64bit系统段描述符拓展及TSS64&IST中断栈表 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.2 x64-32BIT-PAGING&PAE PAGING&4-LEVEL PAGING .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.3 x64-Paging-Structure Entries with 4-Level Paging .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.4 x64-基于windbg通过线性地址定位物理地址 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.5 x64-页表映射机制逆向分析与幽灵页表 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.6 x64-CVE-2017-5754与页表隔离机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.7 x64-页表映射与物理地址映射 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.8 x64-无附加挂靠物理地址数据读写 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-07.9 x64-保护模式与后续系统底层机制关联性 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-08.0 x64-保护模式知识点总结 .sz",
+     "dir": false
+    },
+    {
+     "name": "保护模式-08.1 x64-保护模式完结 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "1.1 系统调用",
+   "dir": true,
+   "children": [
+    {
+     "name": "系统调用-01.0 x32-课程学习路线与前置要求 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.1 x32-OpenProcess执行流程逆向分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.2 x32-ReadVirtualMemory执行流程逆向分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.3 x32-KUSER_SHARED_DATA及CPUID&SEP .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.4 x32-INT2E&KiSystemService .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.5 x32-用户态数据保存与KTRAP_FRAME .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.6 x32-KiSystemService逆向分析初始化 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.7 x32-SYSENTER指令执行与MSR数据获取 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.8 x32-KiFastCallEntry入口解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-01.9 x32-内核堆栈切换与用户数据保存 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.0 x32-系统调用号结构拆解与服务表关联 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.1 x32-参数数量大小计算方式与内核函数执行 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.2 x32-SSDTHOOK信息初始化 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.3 x32-管理数据INIT与函数定位 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.4 x32-Syscall提取与Hook Item信息管理 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.5 x32-CR0写保护关闭与SSDT函数指针替换 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.6 x32-回调函数拦截与默认函数调用 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.7 x32-代码测试与攻防角度考量 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.8 x64-User系统调用执行路线与syscall判断 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-02.9 x64-syscall指令执行路径与寄存器影响 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-03.0 x64-syscall权限切换环境变化 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-03.1 x64-KiSystenCall64陷阱帧初始化 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-03.2 x64-内核函数解密定位与SSDT结构变化 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-03.3 x64-函数参数空间计算与数据拷贝 .sz",
+     "dir": false
+    },
+    {
+     "name": "系统调用-03.4 x64-INT2E&SYSENTER&SYSCALL系统调用方式归纳对比 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "1.2 内核对象",
+   "dir": true,
+   "children": [
+    {
+     "name": "内核对象-1.0 用户态下的句柄与内核对象关联性 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.1 内核对象管理器运作机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.2 内核对象头与对象体&OBJECT_HEADER .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.3 TypeIndex解密算法与对象类型定位 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.4 InfoMask可选信息块定位 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.5 TypeIndex类型解析与回调拦截回溯 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.6 内核&进程私有&全局句柄表 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.7 句柄存在的价值及保护进程小试牛刀 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.8 句柄表层级结构解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-1.9 通过句柄值回溯定位内核对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.0 基于CE探测对象提权降权与保护机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.1 通过PID在全局句柄表中定位内核对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.2 不同类型句柄表的特性及内核函数逆向思路 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.3 内核函数分析思路与统一处理流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.4 PsOpenProcess环境初始化与参数有效性验证 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.5 PsOpenProcess安全审计与获取内核对象并转换写回句柄 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.6 内核函数反汇编与伪代码结合WRK同步分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.7 PsLookupProcessByProcessId调用链 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.8 ExpLookupHandleTableEntry句柄定位内核对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-2.9 PspReferenceCidTableEntry对象解析引用 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.0 ObOpenObjectByPointer对象句柄转换并插入 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.1 ObReferenceObjectByPointerWithTag .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.2 ObfDereferenceObjectWithTag .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.3 内核句柄表遍历与定位内核对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.4 内核对象命名空间与路径解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.5 命名空间整体架构与层次结构展开 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.6 根目录手动遍历命名空间 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.7 C盘符号链接路径解析全流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.8 x64内核对象头变化及对象类型解密 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-3.9 x64句柄表结构变化与解密算法 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.0 x64进程句柄表枚举解析框架 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.1 x64句柄表定位与层级判断及句柄上限校验 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.2 x64公式定位句柄表项对应内核对象及解码 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.3 x64进程私有句柄表数据获取与句柄逆置 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.4 x64保护进程防止黑名单进程打开对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.5 x64进程句柄表保护降权与权限破坏 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.6 x64双架构下攻防一体测试与脱离API调用 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.7 x64内核对象目录解析符号初始化 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.8 x64目录对象类型名称符号数据解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-4.9 x64对象可选信息解密与目录顶层遍历 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-5.0 x64实现windbg !object .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-5.1 x64对象目录路径转换与层级过滤 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-5.2 x64指定路径目录对象定位 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-5.3 x64对象hash名称算法复现与测试 .sz",
+     "dir": false
+    },
+    {
+     "name": "内核对象-5.4 x64内核对象学习路线与阶段汇总 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "1.3 进程管理",
+   "dir": true,
+   "children": [
+    {
+     "name": "进程管理-1.0 进程本质与对象管理容器 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.1 EPROCESS分析思路与内核进程隐藏 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.2 EPROCESS父进程&名称&路径&进程遍历 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.3 EPROCESS进程对象枚举分析线程数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.4 EPROCESS进程保护Protection .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.5 EPROCESS进程私有句柄表HandleTable .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.6 EPROCESS进程环境块PEB .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.7 EPROCESS内存管理VAD .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.8 EPROCESS调试端口&进程标志&退出状态&GUI .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-1.9 EPROCESS回溯文件对象FILE与节对象SECTION .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.0 KPROCESS可等待对象header&CR3 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.1 KPROCESS线程链表&就绪线程&亲和性&时间碎片 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.2 PEB结构解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.3 进程枚举_PID暴力遍历 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.4 进程枚举_activeprocesslink .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.5 进程枚举_systemprocessinfo .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.6 进程枚举_handleinfo .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.7 进程保护机制深度解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.8 进程隐藏与伪装及对应攻防思路 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-2.9 进程暴力结束 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-3.0 进程强杀上 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-3.1 进程强杀下 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-3.2 x64调度中转层与环境拓展 .sz",
+     "dir": false
+    },
+    {
+     "name": "进程管理-3.3 x64内核结构体区分与信息块定位 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "1.4 线程调度",
+   "dir": true,
+   "children": [
+    {
+     "name": "线程调度-1.0 什么是线程？线程与进程的关系 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.1 线程在CPU中执行与并行及并发 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.2 线程与处理器核心的关系 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.3 用户模式与内核模式线程 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.4 线程入口点地址定位与包装引导地址 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.5 ETHREAD结构体成员解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.6 KTHREAD结构体成员解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.7 线程切换本质换栈图解 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.8 线程状态切换及调度触发时机 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-1.9 线程内核堆栈切换核心代码 .sz",
+     "dir": false
+    },
+    {
+     "name": "线程调度-2.0 线程进程空间切换与环境恢复 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "1.5 内存管理",
+   "dir": true,
+   "children": [
+    {
+     "name": "内存管理-1.0 虚拟地址内存管理VAD .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.1 VAD&RTL_AVL_TREE&MMVAD_SHORT .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.2 vadFlags位域&MMVAD .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.3 Subsection&ControlArea&FilePointer .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.4 MMPTE原型PTE与缺页回写流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.5 x64vad节点关联数据解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.6 vad代码解析_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.7 vad代码解析_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.8 vad代码解析_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-1.9 MMPFN页帧数据库 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.0 页帧数据结构解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.1 CR3解密与隐藏进程挖掘 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.2 代码定位页帧数据库机制与总页数 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.3 pfn解密cr3与进程对象回溯 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.4 内核内存池pool机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.5 POOL_HEADER定位与blocksize解密公式 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.6 POOL_TRACKER_BIG_PAGES大页搜索与回溯 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.7 POOL_DESCRIPTOR`池描述符管理与链表组织 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.8 MDL机制与MmGetPhysicalAddress .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-2.9 MDL结构体解析与生命周期管理 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-3.1 创建MDL分配物理页面与映射系统地址 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-3.2 MDL状态解析与PFN一致性对比 .sz",
+     "dir": false
+    },
+    {
+     "name": "内存管理-3.3 MDL用户态内存映射与共享物理页 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "1.6 异常处理",
+   "dir": true,
+   "children": [
+    {
+     "name": "异常处理-1.0 异常的分类与注册派发处理流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.1 异常触发中权限切换及调度链 .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.2 除零异常回调KiDivideErrorFault .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.3 异常栈与信息打包KiExceptionDispatch .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.4 异常CONTEXT信息收集FirstChance .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.5 异常数据回写用户态栈区与劫持返回地址 .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.6 用户态异常栈帧结构布局 .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.7 用户态异常处理失败重返内核流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.8 内核二次机会处理异常解决方案 .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-1.9 用户态异常处理成功修正上下文分支区别 .sz",
+     "dir": false
+    },
+    {
+     "name": "异常处理-2.0 异常处理路线流程图 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "1.7 调试体系",
+   "dir": true,
+   "children": [
+    {
+     "name": "调试体系-1.0 调试器的实现方式与底层模型 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.1 用户态调试器构建 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.2 调试提模型设计与双向通信机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.3 附加调试进程逆向分析执行流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.4 调试器进程创建调试对象并存储至TEB .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.5 被调试进程与内核调试对象建立连接 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.6 附件调试进程首次断点与调试信息派发 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.7 调试事件产生点与内核事件触发机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.8 创建进程&创建线程消息发送流程分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-1.9 退出进程&退出线程调试事件 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.0 模块加载与卸载回调通知 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.1 异常事件派发DbgkForwardException .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.2 调试与异常端口消息发送 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.3 消息发送通道DbgkpSendApiMessage .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.4 调试消息入队DbgkpQueueMessage .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.5 获取调试事件NtWaitForDebugEvent .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.6 调试体系完整处理流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.7 软件断点与硬件断点 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.8 单步实现与内存断点 .sz",
+     "dir": false
+    },
+    {
+     "name": "调试体系-2.9 调试器实现 .sz",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

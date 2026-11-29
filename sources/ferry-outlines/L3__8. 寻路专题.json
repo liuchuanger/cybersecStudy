@@ -1,0 +1,190 @@
+{
+ "name": "8. 寻路专题",
+ "dir": true,
+ "children": [
+  {
+   "name": "端游寻路",
+   "dir": true,
+   "children": [
+    {
+     "name": "A星算法源码",
+     "dir": true,
+     "children": [
+      {
+       "name": "模拟A星算法 自动寻路纯源码.e",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "Dict",
+     "dir": true,
+     "children": [
+      {
+       "name": "zk.txt",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "Map",
+     "dir": true,
+     "children": [
+      {
+       "name": "无量山PS - 副本.bmp",
+       "dir": false
+      },
+      {
+       "name": "无量山乐玩 - 副本.bmp",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "地图测绘工具",
+     "dir": true,
+     "children": [
+      {
+       "name": "E模块反编译工具v3.0.1.0(功能可靠但自行查毒)",
+       "dir": true,
+       "children": [
+        {
+         "name": "E模块反编译工具v3.0.1.0.exe",
+         "dir": false
+        },
+        {
+         "name": "Newtonsoft.Json.dll",
+         "dir": false
+        }
+       ]
+      },
+      {
+       "name": "Astart.dll",
+       "dir": false
+      },
+      {
+       "name": "config.ini",
+       "dir": false
+      },
+      {
+       "name": "dm.dll",
+       "dir": false
+      },
+      {
+       "name": "PS.txt",
+       "dir": false
+      },
+      {
+       "name": "zk.txt",
+       "dir": false
+      },
+      {
+       "name": "地图测绘工具.bak",
+       "dir": false
+      },
+      {
+       "name": "地图测绘工具.e",
+       "dir": false
+      },
+      {
+       "name": "辅助作坊模块.e",
+       "dir": false
+      },
+      {
+       "name": "辅助作坊模块.ec",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "自用寻路",
+     "dir": true,
+     "children": [
+      {
+       "name": "Dict",
+       "dir": true,
+       "children": []
+      },
+      {
+       "name": "Pic",
+       "dir": true,
+       "children": []
+      },
+      {
+       "name": "Astart.dll",
+       "dir": false
+      },
+      {
+       "name": "dm.dll",
+       "dir": false
+      },
+      {
+       "name": "DmReg.dll",
+       "dir": false
+      },
+      {
+       "name": "zk.txt",
+       "dir": false
+      },
+      {
+       "name": "自用寻路.e",
+       "dir": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "0.0寻路原理.sz",
+   "dir": false
+  },
+  {
+   "name": "0.1分析寻路流程.sz",
+   "dir": false
+  },
+  {
+   "name": "0.2游戏地图制作方法.sz",
+   "dir": false
+  },
+  {
+   "name": "0.3转换地图.sz",
+   "dir": false
+  },
+  {
+   "name": "0.4识别当前坐标.sz",
+   "dir": false
+  },
+  {
+   "name": "0.5屏幕坐标与移动坐标.sz",
+   "dir": false
+  },
+  {
+   "name": "0.6坐标系转换.sz",
+   "dir": false
+  },
+  {
+   "name": "0.7移动思路构建.sz",
+   "dir": false
+  },
+  {
+   "name": "0.8步长处理.sz",
+   "dir": false
+  },
+  {
+   "name": "0.9寻路执行流程.sz",
+   "dir": false
+  },
+  {
+   "name": "1.0寻路效果演示.sz",
+   "dir": false
+  },
+  {
+   "name": "1.1封装自用寻路模块.sz",
+   "dir": false
+  },
+  {
+   "name": "1.2测试完善自用寻路.sz",
+   "dir": false
+  }
+ ]
+}

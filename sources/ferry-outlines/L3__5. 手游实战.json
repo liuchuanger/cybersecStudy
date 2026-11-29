@@ -1,0 +1,138 @@
+{
+ "name": "5. 手游实战",
+ "dir": true,
+ "children": [
+  {
+   "name": "0.0封装自用测试.sz",
+   "dir": false
+  },
+  {
+   "name": "0.1封装自用找字.sz",
+   "dir": false
+  },
+  {
+   "name": "0.2封装自用找图.sz",
+   "dir": false
+  },
+  {
+   "name": "0.3封装常用鼠标操作.sz",
+   "dir": false
+  },
+  {
+   "name": "0.4执行任务框架一.sz",
+   "dir": false
+  },
+  {
+   "name": "0.5任务执行框架二.sz",
+   "dir": false
+  },
+  {
+   "name": "0.6完善主线任务框架.sz",
+   "dir": false
+  },
+  {
+   "name": "0.7支线任务处理思路.sz",
+   "dir": false
+  },
+  {
+   "name": "0.8基于框架处理师门任务.sz",
+   "dir": false
+  },
+  {
+   "name": "0.9完善框架处理宝图任务.sz",
+   "dir": false
+  },
+  {
+   "name": "1.0挖宝处理封装查找物品框架.sz",
+   "dir": false
+  },
+  {
+   "name": "1.1套用框架处理帮派任务.sz",
+   "dir": false
+  },
+  {
+   "name": "1.2完善查找任务逻辑.sz",
+   "dir": false
+  },
+  {
+   "name": "1.3秘境降妖任务处理.sz",
+   "dir": false
+  },
+  {
+   "name": "1.4运镖任务针对次数处理.sz",
+   "dir": false
+  },
+  {
+   "name": "1.5三界奇缘代码实现.sz",
+   "dir": false
+  },
+  {
+   "name": "1.6科举乡试流程分析.sz",
+   "dir": false
+  },
+  {
+   "name": "1.7组队任务队员混队流程分析.sz",
+   "dir": false
+  },
+  {
+   "name": "1.8组队任务队员混队代码实现.sz",
+   "dir": false
+  },
+  {
+   "name": "1.9组队任务队长匹配实现方案附作业.sz",
+   "dir": false
+  },
+  {
+   "name": "2.0升级人物技能实现.sz",
+   "dir": false
+  },
+  {
+   "name": "2.1帮派技能自定义处理附作业.sz",
+   "dir": false
+  },
+  {
+   "name": "2.2人物加点实现方案.sz",
+   "dir": false
+  },
+  {
+   "name": "2.3福利领取流程分析与代码实现.sz",
+   "dir": false
+  },
+  {
+   "name": "2.4整理包裹处理方案与流程详解.sz",
+   "dir": false
+  },
+  {
+   "name": "2.5摆摊上架自定义价格处理.sz",
+   "dir": false
+  },
+  {
+   "name": "2.6任务流程总结与自动登录介绍.sz",
+   "dir": false
+  },
+  {
+   "name": "2.7启动游戏与等待界面.sz",
+   "dir": false
+  },
+  {
+   "name": "2.8默认登录账号.sz",
+   "dir": false
+  },
+  {
+   "name": "2.9选择大区与服务器实现.sz",
+   "dir": false
+  },
+  {
+   "name": "3.0创建角色实现.sz",
+   "dir": false
+  },
+  {
+   "name": "3.1默认角色处理以及默认账号登录.sz",
+   "dir": false
+  },
+  {
+   "name": "3.2完结.sz",
+   "dir": false
+  }
+ ]
+}

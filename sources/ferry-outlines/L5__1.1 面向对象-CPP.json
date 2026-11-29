@@ -1,0 +1,646 @@
+{
+ "name": "1.1 面向对象-CPP",
+ "dir": true,
+ "children": [
+  {
+   "name": "01.0 入门-CPP特性.sz",
+   "dir": false
+  },
+  {
+   "name": "01.1 入门-CPP控制台框架解析.sz",
+   "dir": false
+  },
+  {
+   "name": "01.2 入门-iostram.sz",
+   "dir": false
+  },
+  {
+   "name": "01.3 命名-namespace.sz",
+   "dir": false
+  },
+  {
+   "name": "01.4 命名-using.sz",
+   "dir": false
+  },
+  {
+   "name": "01.5 命名-嵌套命名空间.sz",
+   "dir": false
+  },
+  {
+   "name": "01.6 命名-匿名命名空间.sz",
+   "dir": false
+  },
+  {
+   "name": "01.7 命名-别名命名空间.sz",
+   "dir": false
+  },
+  {
+   "name": "01.8 命名-合并命名空间.sz",
+   "dir": false
+  },
+  {
+   "name": "01.9 变量-自动推断与类型回溯.sz",
+   "dir": false
+  },
+  {
+   "name": "02.0 变量-指针与引用.sz",
+   "dir": false
+  },
+  {
+   "name": "02.1 引用-引用基本特性.sz",
+   "dir": false
+  },
+  {
+   "name": "02.2 引用-引用作函数参数.sz",
+   "dir": false
+  },
+  {
+   "name": "02.3 引用-引用作返回值.sz",
+   "dir": false
+  },
+  {
+   "name": "02.4 引用-常量引用特性_1.sz",
+   "dir": false
+  },
+  {
+   "name": "02.5 引用-引用&常量引用&指针.sz",
+   "dir": false
+  },
+  {
+   "name": "02.6 引用-数组引用样式.sz",
+   "dir": false
+  },
+  {
+   "name": "02.7 内存-内存分区.sz",
+   "dir": false
+  },
+  {
+   "name": "02.8 内存-new & delete.sz",
+   "dir": false
+  },
+  {
+   "name": "02.9 内存-内存异常处理.sz",
+   "dir": false
+  },
+  {
+   "name": "03.0 内存-智能指针shared_ptr.sz",
+   "dir": false
+  },
+  {
+   "name": "03.1 内存-智能指针unique_ptr.sz",
+   "dir": false
+  },
+  {
+   "name": "03.2 函数-默认参数.sz",
+   "dir": false
+  },
+  {
+   "name": "03.3 函数-重载机制.sz",
+   "dir": false
+  },
+  {
+   "name": "03.4 函数-内联函数.sz",
+   "dir": false
+  },
+  {
+   "name": "03.5 函数-函数模板.sz",
+   "dir": false
+  },
+  {
+   "name": "03.6 函数-递归函数.sz",
+   "dir": false
+  },
+  {
+   "name": "03.7 函数-回调函数.sz",
+   "dir": false
+  },
+  {
+   "name": "03.8 封装-面向对象编程.sz",
+   "dir": false
+  },
+  {
+   "name": "03.9 封装-类与结构体.sz",
+   "dir": false
+  },
+  {
+   "name": "04.0 封装-类的声明与定义.sz",
+   "dir": false
+  },
+  {
+   "name": "04.1 封装-类的访问权限.sz",
+   "dir": false
+  },
+  {
+   "name": "04.2 封装-类的作用域.sz",
+   "dir": false
+  },
+  {
+   "name": "04.3 封装-类的对象模型.sz",
+   "dir": false
+  },
+  {
+   "name": "04.4 封装-默认构造函数.sz",
+   "dir": false
+  },
+  {
+   "name": "04.5 封装-带参构造函数.sz",
+   "dir": false
+  },
+  {
+   "name": "04.6 封装-拷贝构造函数.sz",
+   "dir": false
+  },
+  {
+   "name": "04.7 封装-构造函数重载.sz",
+   "dir": false
+  },
+  {
+   "name": "04.8 封装-委托构造函数.sz",
+   "dir": false
+  },
+  {
+   "name": "04.9 封装-初始数据列表.sz",
+   "dir": false
+  },
+  {
+   "name": "05.0 封装-构造默认参数.sz",
+   "dir": false
+  },
+  {
+   "name": "05.1 封装-构造函数删除.sz",
+   "dir": false
+  },
+  {
+   "name": "05.2 封装-析构函数机制.sz",
+   "dir": false
+  },
+  {
+   "name": "05.3 封装-构造析构顺序.sz",
+   "dir": false
+  },
+  {
+   "name": "05.4 封装-析构出场时机.sz",
+   "dir": false
+  },
+  {
+   "name": "05.5 封装-浅拷贝深拷贝.sz",
+   "dir": false
+  },
+  {
+   "name": "05.6 封装-静态成员变量.sz",
+   "dir": false
+  },
+  {
+   "name": "05.7 封装-静态成员函数.sz",
+   "dir": false
+  },
+  {
+   "name": "05.8 封装-常量成员变量.sz",
+   "dir": false
+  },
+  {
+   "name": "05.9 封装-常量成员函数.sz",
+   "dir": false
+  },
+  {
+   "name": "06.0 封装-常量对象特性.sz",
+   "dir": false
+  },
+  {
+   "name": "06.1 封装-对象调用规则.sz",
+   "dir": false
+  },
+  {
+   "name": "06.2 封装-对象指针本质.sz",
+   "dir": false
+  },
+  {
+   "name": "06.3 封装-对象指针特性.sz",
+   "dir": false
+  },
+  {
+   "name": "06.4 封装-类的友元函数.sz",
+   "dir": false
+  },
+  {
+   "name": "06.5 封装-友元函数与类.sz",
+   "dir": false
+  },
+  {
+   "name": "06.6 封装-运算符号重载.sz",
+   "dir": false
+  },
+  {
+   "name": "06.7 封装-成员函数重载.sz",
+   "dir": false
+  },
+  {
+   "name": "06.8 封装-友元函数重载.sz",
+   "dir": false
+  },
+  {
+   "name": "06.9 封装-算术运算重载.sz",
+   "dir": false
+  },
+  {
+   "name": "07.0 封装-比较运算重载.sz",
+   "dir": false
+  },
+  {
+   "name": "07.1 封装-逻辑运算重载.sz",
+   "dir": false
+  },
+  {
+   "name": "07.2 封装-赋值运算重载.sz",
+   "dir": false
+  },
+  {
+   "name": "07.3 封装-自增运算重载.sz",
+   "dir": false
+  },
+  {
+   "name": "07.4 封装-下标运算重载.sz",
+   "dir": false
+  },
+  {
+   "name": "07.5 封装-输出运算重载.sz",
+   "dir": false
+  },
+  {
+   "name": "07.6 封装-运算重载特性.sz",
+   "dir": false
+  },
+  {
+   "name": "07.7 继承-继承概念引入.sz",
+   "dir": false
+  },
+  {
+   "name": "07.8 继承-继承访问权限.sz",
+   "dir": false
+  },
+  {
+   "name": "07.9 继承-继承构造析构.sz",
+   "dir": false
+  },
+  {
+   "name": "08.0 继承-继承基类调用.sz",
+   "dir": false
+  },
+  {
+   "name": "08.1 继承-继承对象赋值.sz",
+   "dir": false
+  },
+  {
+   "name": "08.2 继承-继承友元关系.sz",
+   "dir": false
+  },
+  {
+   "name": "08.3 继承-继承内存布局.sz",
+   "dir": false
+  },
+  {
+   "name": "08.4 继承-继承权限限制.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.5 继承-单继承多继承.sz",
+   "dir": false
+  },
+  {
+   "name": "08.6 继承-多继承的机制.sz",
+   "dir": false
+  },
+  {
+   "name": "08.7 继承-菱形继承弊端.sz",
+   "dir": false
+  },
+  {
+   "name": "08.8 继承-权限以及布局.sz",
+   "dir": false
+  },
+  {
+   "name": "08.9 多态-多态触发机制.sz",
+   "dir": false
+  },
+  {
+   "name": "09.0 多态-虚函数地址表.sz",
+   "dir": false
+  },
+  {
+   "name": "09.1 多态-虚析构执行体.sz",
+   "dir": false
+  },
+  {
+   "name": "09.2 多态-纯虚函数抽象.sz",
+   "dir": false
+  },
+  {
+   "name": "09.3 多态-虚函数指针表.sz",
+   "dir": false
+  },
+  {
+   "name": "09.4 多态-继承函数地址.sz",
+   "dir": false
+  },
+  {
+   "name": "09.5 多态-多态底层原理.sz",
+   "dir": false
+  },
+  {
+   "name": "09.6 项目-数据信息管理系统.sz",
+   "dir": false
+  },
+  {
+   "name": "09.7 项目-菜单设计(一).sz",
+   "dir": false
+  },
+  {
+   "name": "09.8 项目-菜单设计(二).sz",
+   "dir": false
+  },
+  {
+   "name": "09.9 项目-功能分支流程处理.sz",
+   "dir": false
+  },
+  {
+   "name": "10.0 项目-主框架完善以及退出功能实现.sz",
+   "dir": false
+  },
+  {
+   "name": "10.1 项目-对象设计以及关系构建.sz",
+   "dir": false
+  },
+  {
+   "name": "10.2 项目-数据存储与设计思路.sz",
+   "dir": false
+  },
+  {
+   "name": "10.3 项目-数据添加与过滤封装.sz",
+   "dir": false
+  },
+  {
+   "name": "10.4 项目-逻辑搭建封装.sz",
+   "dir": false
+  },
+  {
+   "name": "10.5 项目-删除容器数据.sz",
+   "dir": false
+  },
+  {
+   "name": "10.6 项目-数据框架优化.sz",
+   "dir": false
+  },
+  {
+   "name": "10.7 项目-模板格式编程.sz",
+   "dir": false
+  },
+  {
+   "name": "10.8 项目-数据归类解析.sz",
+   "dir": false
+  },
+  {
+   "name": "10.9 项目-OVER.sz",
+   "dir": false
+  },
+  {
+   "name": "11.0 模板-泛型编程概念.sz",
+   "dir": false
+  },
+  {
+   "name": "11.1 模板-函数模板实例.sz",
+   "dir": false
+  },
+  {
+   "name": "11.2 模板-模板底层原理.sz",
+   "dir": false
+  },
+  {
+   "name": "11.3 模板-函数模板特化.sz",
+   "dir": false
+  },
+  {
+   "name": "11.4 模板-默认模板参数.sz",
+   "dir": false
+  },
+  {
+   "name": "11.5 模板-多个模板参数.sz",
+   "dir": false
+  },
+  {
+   "name": "11.6 模板-函数模板拓展.sz",
+   "dir": false
+  },
+  {
+   "name": "11.7 模板-模板参数限定.sz",
+   "dir": false
+  },
+  {
+   "name": "11.8 模板-模板调用规则.sz",
+   "dir": false
+  },
+  {
+   "name": "11.9 模板-类模板定义与实例化.sz",
+   "dir": false
+  },
+  {
+   "name": "12.0 模板-类模板成员函数定义.sz",
+   "dir": false
+  },
+  {
+   "name": "12.1 模板-类模板继承中的规则.sz",
+   "dir": false
+  },
+  {
+   "name": "12.2 模板-类模板对象参数传递.sz",
+   "dir": false
+  },
+  {
+   "name": "12.3 模板-类模板友元函数定义.sz",
+   "dir": false
+  },
+  {
+   "name": "12.4 模板-类模板分文件的编写.sz",
+   "dir": false
+  },
+  {
+   "name": "12.5 容器-Standard Template Library.sz",
+   "dir": false
+  },
+  {
+   "name": "12.6 容器-string字符串初始.sz",
+   "dir": false
+  },
+  {
+   "name": "12.7 容器-string字符串数据.sz",
+   "dir": false
+  },
+  {
+   "name": "12.8 容器-string字符串比较.sz",
+   "dir": false
+  },
+  {
+   "name": "12.9 容器-string字符串读取和输入.sz",
+   "dir": false
+  },
+  {
+   "name": "13.0 容器-string字符串访问和修改.sz",
+   "dir": false
+  },
+  {
+   "name": "13.1 容器-string字符串查找和替换.sz",
+   "dir": false
+  },
+  {
+   "name": "13.2 容器-string字符串插入和删除.sz",
+   "dir": false
+  },
+  {
+   "name": "13.3 容器-string字符串的常见操作.sz",
+   "dir": false
+  },
+  {
+   "name": "13.4 容器-vector特性解析.sz",
+   "dir": false
+  },
+  {
+   "name": "13.5 容器-vector对象初始.sz",
+   "dir": false
+  },
+  {
+   "name": "13.6 容器-vector内存布局.sz",
+   "dir": false
+  },
+  {
+   "name": "13.7 容器-vector大小函数.sz",
+   "dir": false
+  },
+  {
+   "name": "13.8 容器-vector元素追加.sz",
+   "dir": false
+  },
+  {
+   "name": "13.9 容器-vector数据插入.sz",
+   "dir": false
+  },
+  {
+   "name": "14.0 容器-vector元素删除.sz",
+   "dir": false
+  },
+  {
+   "name": "14.1 容器-vector修改数据.sz",
+   "dir": false
+  },
+  {
+   "name": "14.2 容器-vector标准查询.sz",
+   "dir": false
+  },
+  {
+   "name": "14.3 容器-deque对象初始.sz",
+   "dir": false
+  },
+  {
+   "name": "14.4 容器-deque内存布局.sz",
+   "dir": false
+  },
+  {
+   "name": "14.5 容器-deque动态增加.sz",
+   "dir": false
+  },
+  {
+   "name": "14.6 容器-deque释放元素.sz",
+   "dir": false
+  },
+  {
+   "name": "14.7 容器-deque修改数据.sz",
+   "dir": false
+  },
+  {
+   "name": "14.8 容器-list对象构造.sz",
+   "dir": false
+  },
+  {
+   "name": "14.9 容器-list内存布局.sz",
+   "dir": false
+  },
+  {
+   "name": "15.0 容器-list结构图解.sz",
+   "dir": false
+  },
+  {
+   "name": "15.1 容器-list构造插入.sz",
+   "dir": false
+  },
+  {
+   "name": "15.2 容器-list元素删除.sz",
+   "dir": false
+  },
+  {
+   "name": "15.3 容器-list查找修改.sz",
+   "dir": false
+  },
+  {
+   "name": "15.3 容器-set存储规则.sz",
+   "dir": false
+  },
+  {
+   "name": "15.4 容器-set大小替换.sz",
+   "dir": false
+  },
+  {
+   "name": "15.5 容器-set重复元素.sz",
+   "dir": false
+  },
+  {
+   "name": "15.6 容器-set查找计数.sz",
+   "dir": false
+  },
+  {
+   "name": "15.7 容器-pair.sz",
+   "dir": false
+  },
+  {
+   "name": "15.8 容器-map对象构造.sz",
+   "dir": false
+  },
+  {
+   "name": "15.9 容器-map对象数据.sz",
+   "dir": false
+  },
+  {
+   "name": "16.0 容器-map增删改查.sz",
+   "dir": false
+  },
+  {
+   "name": "16.1 异常-预定义宏-C.sz",
+   "dir": false
+  },
+  {
+   "name": "16.3 异常-错误规避-C.sz",
+   "dir": false
+  },
+  {
+   "name": "16.4 异常-标准错误-C.sz",
+   "dir": false
+  },
+  {
+   "name": "16.5 异常-抛出异常-CPP.sz",
+   "dir": false
+  },
+  {
+   "name": "16.6 异常-异常传播-CPP.sz",
+   "dir": false
+  },
+  {
+   "name": "16.7 异常-异常规范-CPP.sz",
+   "dir": false
+  },
+  {
+   "name": "16.8 异常-标准异常-CPP.sz",
+   "dir": false
+  },
+  {
+   "name": "16.9 异常-自定异常-CPP.sz",
+   "dir": false
+  }
+ ]
+}

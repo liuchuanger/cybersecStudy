@@ -1,0 +1,138 @@
+{
+ "name": "05. 外挂反外挂-Lua框架逆向",
+ "dir": true,
+ "children": [
+  {
+   "name": "00 Lua语言集成环境下载与配置.sz",
+   "dir": false
+  },
+  {
+   "name": "01 Lua语言的注释与变量定义约定.sz",
+   "dir": false
+  },
+  {
+   "name": "02 Lua语言基本数据类型与C语言的差异.sz",
+   "dir": false
+  },
+  {
+   "name": "03 Lua语言多变量赋值与变量声明周期.sz",
+   "dir": false
+  },
+  {
+   "name": "04 Lua语言算术运算符的应用.sz",
+   "dir": false
+  },
+  {
+   "name": "05 Lua语言流程控制与关系&逻辑运算符.sz",
+   "dir": false
+  },
+  {
+   "name": "06 Lua语言逻辑运算拓展与短路机制.sz",
+   "dir": false
+  },
+  {
+   "name": "07 Lua语言While Repeat与控制语句.sz",
+   "dir": false
+  },
+  {
+   "name": "08 Lua语言变相实现continue功能.sz",
+   "dir": false
+  },
+  {
+   "name": "09 Lua语言for循环的应用与注意事项.sz",
+   "dir": false
+  },
+  {
+   "name": "10 Lua语言字符串的定义与String函数详细应用.sz",
+   "dir": false
+  },
+  {
+   "name": "11 Lua语言的灵魂Table结构的详解.sz",
+   "dir": false
+  },
+  {
+   "name": "12 Lua语言Table多维数组Hash底层实现原理.sz",
+   "dir": false
+  },
+  {
+   "name": "13 Lua语言Table字典与数组混合应用.sz",
+   "dir": false
+  },
+  {
+   "name": "14 Lua语言迭代器pairs与ipairs遍历Table.sz",
+   "dir": false
+  },
+  {
+   "name": "15 Lua函数的定义与调用 .sz",
+   "dir": false
+  },
+  {
+   "name": "16 Lua语言函数的赋值与多返回值.sz",
+   "dir": false
+  },
+  {
+   "name": "17 Lua语言变参函数，函数参数与定义函数的其他方式.sz",
+   "dir": false
+  },
+  {
+   "name": "18 利用包管理器搭建编译lua环境.sz",
+   "dir": false
+  },
+  {
+   "name": "19 创建状态机基本框架与调用Lua函数的两种方式.sz",
+   "dir": false
+  },
+  {
+   "name": "20 理解Lua函数与C标准函数调用的区别 .sz",
+   "dir": false
+  },
+  {
+   "name": "21 Lua底层执行流程与C语言交互的栈解析.sz",
+   "dir": false
+  },
+  {
+   "name": "22 Lua栈压入操作与分析State结构获取lua栈指针.sz",
+   "dir": false
+  },
+  {
+   "name": "23 根据栈索引判断Lua栈中数据类型的两种方式.sz",
+   "dir": false
+  },
+  {
+   "name": "24 根据栈索引获取Lua栈中数据与C语言函数交互.sz",
+   "dir": false
+  },
+  {
+   "name": "25 lua栈弹出操作与分析弹栈运行原理.sz",
+   "dir": false
+  },
+  {
+   "name": "26 运用getglobal交互C语言与Lua变量.sz",
+   "dir": false
+  },
+  {
+   "name": "27 运用 Setglobal 从C语言中为lua变量赋值.sz",
+   "dir": false
+  },
+  {
+   "name": "28 分析执行lua关键函数底层执行原理.sz",
+   "dir": false
+  },
+  {
+   "name": "29 lua文件声明函数C语言手写调用与底层解析.sz",
+   "dir": false
+  },
+  {
+   "name": "30 lua调用C语言多参数多返回值函数.sz",
+   "dir": false
+  },
+  {
+   "name": "lua-5.4.4 .tar.gz",
+   "dir": false
+  },
+  {
+   "name": "LuaForWindows_v5.1.4-46.exe",
+   "dir": false
+  }
+ ]
+}

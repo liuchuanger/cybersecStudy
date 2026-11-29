@@ -1,0 +1,186 @@
+{
+ "name": "工具代码资料",
+ "dir": true,
+ "children": [
+  {
+   "name": "代码分享",
+   "dir": true,
+   "children": [
+    {
+     "name": "capstone-4.0.2-win32.zip",
+     "dir": false
+    },
+    {
+     "name": "capstone-4.0.2-win64.zip",
+     "dir": false
+    },
+    {
+     "name": "hook.zip",
+     "dir": false
+    },
+    {
+     "name": "minhook-master.zip",
+     "dir": false
+    },
+    {
+     "name": "ReflectiveDLLInjection-master.zip",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "开发工具",
+   "dir": true,
+   "children": [
+    {
+     "name": "VC6.0.exe",
+     "dir": false
+    },
+    {
+     "name": "Visual_studio(2019).exe",
+     "dir": false
+    },
+    {
+     "name": "Visual_studio(2022).exe",
+     "dir": false
+    },
+    {
+     "name": "VSCodeUserSetup-x64-1.100.3.exe",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "内核工具",
+   "dir": true,
+   "children": [
+    {
+     "name": "DSigntool.7z",
+     "dir": false
+    },
+    {
+     "name": "OpenArk32.exe",
+     "dir": false
+    },
+    {
+     "name": "OpenArk64.exe",
+     "dir": false
+    },
+    {
+     "name": "PatternGen-master.7z",
+     "dir": false
+    },
+    {
+     "name": "PCHunter32.exe",
+     "dir": false
+    },
+    {
+     "name": "PCHunter64.exe",
+     "dir": false
+    },
+    {
+     "name": "Source Insight.7z",
+     "dir": false
+    },
+    {
+     "name": "VMware.zip",
+     "dir": false
+    },
+    {
+     "name": "Wdk.zip",
+     "dir": false
+    },
+    {
+     "name": "Win7补丁.7z",
+     "dir": false
+    },
+    {
+     "name": "Windbg.zip",
+     "dir": false
+    },
+    {
+     "name": "WinObj.zip",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "逆向工具",
+   "dir": true,
+   "children": [
+    {
+     "name": "CheatEngine75.exe",
+     "dir": false
+    },
+    {
+     "name": "CheatEngine75ch_cn.zip",
+     "dir": false
+    },
+    {
+     "name": "Dbgview.exe",
+     "dir": false
+    },
+    {
+     "name": "IDA 9.0.zip",
+     "dir": false
+    },
+    {
+     "name": "WinHex_v20.3_SR-5_x86_x64.exe",
+     "dir": false
+    },
+    {
+     "name": "x96dbg_2025_3-15.zip",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "书籍资料",
+   "dir": true,
+   "children": [
+    {
+     "name": "Api最全文档.chm",
+     "dir": false
+    },
+    {
+     "name": "Ferry_Game_NamingVer1.0.chm",
+     "dir": false
+    },
+    {
+     "name": "instruct32_hh.chm",
+     "dir": false
+    },
+    {
+     "name": "VC++之MFC类库中文手册.chm",
+     "dir": false
+    },
+    {
+     "name": "x86_x64体系探索及编程.pdf",
+     "dir": false
+    },
+    {
+     "name": "汇编语言 基于x86处理器 第7版 [itjc8.com].pdf",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "系统工具",
+   "dir": true,
+   "children": [
+    {
+     "name": "KMS_激活工具.rar",
+     "dir": false
+    },
+    {
+     "name": "禁止系统更新.zip",
+     "dir": false
+    },
+    {
+     "name": "驱动精灵 v9.2（绿色免安装版）.exe",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

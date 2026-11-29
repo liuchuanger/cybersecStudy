@@ -1,0 +1,94 @@
+{
+ "name": "04. 游戏逆向-函数分析",
+ "dir": true,
+ "children": [
+  {
+   "name": "1. 三大发包函数与CALL检测.sz",
+   "dir": false
+  },
+  {
+   "name": "10. NPC对话call与周围对象ID定位.sz",
+   "dir": false
+  },
+  {
+   "name": "11. 仓库转换存储与取物call.sz",
+   "dir": false
+  },
+  {
+   "name": "12. NPC服务call定位分析.sz",
+   "dir": false
+  },
+  {
+   "name": "13. 隐藏CALL追溯与服务地址分析.sz",
+   "dir": false
+  },
+  {
+   "name": "14. 地面物品对象遍历与拾取call.sz",
+   "dir": false
+  },
+  {
+   "name": "15. 特殊方法回溯任务ID取任务对象CALL.sz",
+   "dir": false
+  },
+  {
+   "name": "16. 无封包定位多种公告CALL方法.sz",
+   "dir": false
+  },
+  {
+   "name": "17. 动态公告call回溯与分析.sz",
+   "dir": false
+  },
+  {
+   "name": "18. 远程线程调用call.sz",
+   "dir": false
+  },
+  {
+   "name": "19. 动态申请内存bug修复.sz",
+   "dir": false
+  },
+  {
+   "name": "2. 封包回溯-有无参数打坐CALL.sz",
+   "dir": false
+  },
+  {
+   "name": "20. 完善异步远程调用call.sz",
+   "dir": false
+  },
+  {
+   "name": "21. 特殊方式分析与调用寻路call.sz",
+   "dir": false
+  },
+  {
+   "name": "3. 堆栈调用-表情动作call.sz",
+   "dir": false
+  },
+  {
+   "name": "4. 人物喊话call与喊话方式回溯.sz",
+   "dir": false
+  },
+  {
+   "name": "5. 内外层使用CALL调用与回溯.sz",
+   "dir": false
+  },
+  {
+   "name": "6. 筛选外平栈整理CALL.sz",
+   "dir": false
+  },
+  {
+   "name": "7. 丢弃call与通配符特征定位call.sz",
+   "dir": false
+  },
+  {
+   "name": "8. 每日、等级、一键领取、签到call 集合回溯.sz",
+   "dir": false
+  },
+  {
+   "name": "9. 穿戴call与脱下call结合.sz",
+   "dir": false
+  },
+  {
+   "name": "补充-清空汇编代码.sz",
+   "dir": false
+  }
+ ]
+}

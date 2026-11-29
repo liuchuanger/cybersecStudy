@@ -1,0 +1,852 @@
+{
+ "name": "Ferry_易语言大漠付费课程",
+ "dir": true,
+ "children": [
+  {
+   "name": "1. 大漠基础",
+   "dir": true,
+   "children": [
+    {
+     "name": "0. 前言.sz",
+     "dir": false
+    },
+    {
+     "name": "1. 什么是类.sz",
+     "dir": false
+    },
+    {
+     "name": "10. 透明图的原理、制作与实战.sz",
+     "dir": false
+    },
+    {
+     "name": "11. PicCache缓存机制.sz",
+     "dir": false
+    },
+    {
+     "name": "12. 内存数据构造与内存找图.sz",
+     "dir": false
+    },
+    {
+     "name": "13. Color-复杂画面取人物血量.sz",
+     "dir": false
+    },
+    {
+     "name": "14. FindMultiColor原理与实战.sz",
+     "dir": false
+    },
+    {
+     "name": "15. SetDict与FindStr【浅解】.sz",
+     "dir": false
+    },
+    {
+     "name": "16. 渐变字查找的两种方式.sz",
+     "dir": false
+    },
+    {
+     "name": "17. 字的原理与点阵排列.sz",
+     "dir": false
+    },
+    {
+     "name": "18. FindStrFast与特征组合.sz",
+     "dir": false
+    },
+    {
+     "name": "19. 偏色计算工具的使用.sz",
+     "dir": false
+    },
+    {
+     "name": "2. dm插件下载与封装.sz",
+     "dir": false
+    },
+    {
+     "name": "20. Ocr识别与思路梳理.sz",
+     "dir": false
+    },
+    {
+     "name": "21. 文字图片的加解密与字库的切换.sz",
+     "dir": false
+    },
+    {
+     "name": "22. MoveWindow与敏感API..sz",
+     "dir": false
+    },
+    {
+     "name": "23. 取重名窗口的句柄与高级延时.sz",
+     "dir": false
+    },
+    {
+     "name": "24. 窗口句柄枚举与分割提取.sz",
+     "dir": false
+    },
+    {
+     "name": "25. 普通与特殊游戏窗口尺寸检测与设置.sz",
+     "dir": false
+    },
+    {
+     "name": "26. 窗口属性的获取与修改.sz",
+     "dir": false
+    },
+    {
+     "name": "27. SendString喊话封装.sz",
+     "dir": false
+    },
+    {
+     "name": "28. 鼠标移动点击随机化.sz",
+     "dir": false
+    },
+    {
+     "name": "29. 封装模拟人工鼠标点击.sz",
+     "dir": false
+    },
+    {
+     "name": "3. dm调用的方法与流程.sz",
+     "dir": false
+    },
+    {
+     "name": "30 .鼠标移动弧度模拟人工.sz",
+     "dir": false
+    },
+    {
+     "name": "31. 驱动键鼠的加载与注意事项.sz",
+     "dir": false
+    },
+    {
+     "name": "32. 封装键盘按键.sz",
+     "dir": false
+    },
+    {
+     "name": "33. 详细键盘相关操作与检测输入法.sz",
+     "dir": false
+    },
+    {
+     "name": "34. 组合键封装与密码大小写切换输入.sz",
+     "dir": false
+    },
+    {
+     "name": "35 .过Wegame密码输入保护.sz",
+     "dir": false
+    },
+    {
+     "name": "36. 硬件键鼠VID PID对接.sz",
+     "dir": false
+    },
+    {
+     "name": "37. 硬件键鼠对接与命令详解.sz",
+     "dir": false
+    },
+    {
+     "name": "38. 硬件键鼠加密验证.sz",
+     "dir": false
+    },
+    {
+     "name": "39. 窗口检测-窗口反截图.sz",
+     "dir": false
+    },
+    {
+     "name": "4. SetDllPath封装.sz",
+     "dir": false
+    },
+    {
+     "name": "40. 进程检测-进程保护.sz",
+     "dir": false
+    },
+    {
+     "name": "41. 模块检测-隐藏dm模块与防止非法模块注入.sz",
+     "dir": false
+    },
+    {
+     "name": "42. BindWindows-前台绑定与大漠测试工具.sz",
+     "dir": false
+    },
+    {
+     "name": "43. 后台绑定与绑定技巧.sz",
+     "dir": false
+    },
+    {
+     "name": "44. BindWindowEX代码测试.sz",
+     "dir": false
+    },
+    {
+     "name": "45. Public 公共属性的灵活运用.sz",
+     "dir": false
+    },
+    {
+     "name": "46. 绑定常见问题与GetLastError的运用.sz",
+     "dir": false
+    },
+    {
+     "name": "5.dm识别原理科普.sz",
+     "dir": false
+    },
+    {
+     "name": "6. 找图命令与影响找图的因素.sz",
+     "dir": false
+    },
+    {
+     "name": "7. 针对移植性问题的方案.sz",
+     "dir": false
+    },
+    {
+     "name": "8. Setpath 与 错误处理.sz",
+     "dir": false
+    },
+    {
+     "name": "9. FindPic-E-Ex-ExS.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "2. 大漠自制工具",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0大漠自制工具介绍.sz",
+     "dir": false
+    },
+    {
+     "name": "0.1页面布局.sz",
+     "dir": false
+    },
+    {
+     "name": "0.2遍历进程实现.sz",
+     "dir": false
+    },
+    {
+     "name": "0.3完善多控件联动.sz",
+     "dir": false
+    },
+    {
+     "name": "0.4大漠初始化以及绑定.sz",
+     "dir": false
+    },
+    {
+     "name": "0.5图色识别.sz",
+     "dir": false
+    },
+    {
+     "name": "0.6文字识别.sz",
+     "dir": false
+    },
+    {
+     "name": "0.7鼠标操作.sz",
+     "dir": false
+    },
+    {
+     "name": "0.8键盘操作.sz",
+     "dir": false
+    },
+    {
+     "name": "0.9绘制操作.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "3. 雷电模拟器",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0雷电模拟器安装与配置.sz",
+     "dir": false
+    },
+    {
+     "name": "0.1获取模拟器数据.sz",
+     "dir": false
+    },
+    {
+     "name": "0.2启动关闭模拟器.sz",
+     "dir": false
+    },
+    {
+     "name": "0.3检查卡死.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "4. 多线程中控台",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0前言介绍.sz",
+     "dir": false
+    },
+    {
+     "name": "0.1启动软件窗口联动.sz",
+     "dir": false
+    },
+    {
+     "name": "0.2界面设计.sz",
+     "dir": false
+    },
+    {
+     "name": "0.3导入账号.sz",
+     "dir": false
+    },
+    {
+     "name": "0.4导出账号.sz",
+     "dir": false
+    },
+    {
+     "name": "0.5保存配置.sz",
+     "dir": false
+    },
+    {
+     "name": "0.6读取配置.sz",
+     "dir": false
+    },
+    {
+     "name": "0.7任务添加与删除.sz",
+     "dir": false
+    },
+    {
+     "name": "0.8完善配置读取.sz",
+     "dir": false
+    },
+    {
+     "name": "0.9多线程准备事项.sz",
+     "dir": false
+    },
+    {
+     "name": "1.0主线程循环框架.sz",
+     "dir": false
+    },
+    {
+     "name": "1.1线程控制处理.sz",
+     "dir": false
+    },
+    {
+     "name": "1.2重置框架实现.sz",
+     "dir": false
+    },
+    {
+     "name": "1.3初始化线程大漠对象.sz",
+     "dir": false
+    },
+    {
+     "name": "1.4初始化用户设置.sz",
+     "dir": false
+    },
+    {
+     "name": "1.5初始化进程.sz",
+     "dir": false
+    },
+    {
+     "name": "1.6任务获取与执行逻辑.sz",
+     "dir": false
+    },
+    {
+     "name": "1.7窗口显示与隐藏处理.sz",
+     "dir": false
+    },
+    {
+     "name": "1.8排列有效窗口.sz",
+     "dir": false
+    },
+    {
+     "name": "1.9结束全部进程.sz",
+     "dir": false
+    },
+    {
+     "name": "2.0卡点截图处理.sz",
+     "dir": false
+    },
+    {
+     "name": "2.1完善菜单功能.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "5. 手游实战",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0封装自用测试.sz",
+     "dir": false
+    },
+    {
+     "name": "0.1封装自用找字.sz",
+     "dir": false
+    },
+    {
+     "name": "0.2封装自用找图.sz",
+     "dir": false
+    },
+    {
+     "name": "0.3封装常用鼠标操作.sz",
+     "dir": false
+    },
+    {
+     "name": "0.4执行任务框架一.sz",
+     "dir": false
+    },
+    {
+     "name": "0.5任务执行框架二.sz",
+     "dir": false
+    },
+    {
+     "name": "0.6完善主线任务框架.sz",
+     "dir": false
+    },
+    {
+     "name": "0.7支线任务处理思路.sz",
+     "dir": false
+    },
+    {
+     "name": "0.8基于框架处理师门任务.sz",
+     "dir": false
+    },
+    {
+     "name": "0.9完善框架处理宝图任务.sz",
+     "dir": false
+    },
+    {
+     "name": "1.0挖宝处理封装查找物品框架.sz",
+     "dir": false
+    },
+    {
+     "name": "1.1套用框架处理帮派任务.sz",
+     "dir": false
+    },
+    {
+     "name": "1.2完善查找任务逻辑.sz",
+     "dir": false
+    },
+    {
+     "name": "1.3秘境降妖任务处理.sz",
+     "dir": false
+    },
+    {
+     "name": "1.4运镖任务针对次数处理.sz",
+     "dir": false
+    },
+    {
+     "name": "1.5三界奇缘代码实现.sz",
+     "dir": false
+    },
+    {
+     "name": "1.6科举乡试流程分析.sz",
+     "dir": false
+    },
+    {
+     "name": "1.7组队任务队员混队流程分析.sz",
+     "dir": false
+    },
+    {
+     "name": "1.8组队任务队员混队代码实现.sz",
+     "dir": false
+    },
+    {
+     "name": "1.9组队任务队长匹配实现方案附作业.sz",
+     "dir": false
+    },
+    {
+     "name": "2.0升级人物技能实现.sz",
+     "dir": false
+    },
+    {
+     "name": "2.1帮派技能自定义处理附作业.sz",
+     "dir": false
+    },
+    {
+     "name": "2.2人物加点实现方案.sz",
+     "dir": false
+    },
+    {
+     "name": "2.3福利领取流程分析与代码实现.sz",
+     "dir": false
+    },
+    {
+     "name": "2.4整理包裹处理方案与流程详解.sz",
+     "dir": false
+    },
+    {
+     "name": "2.5摆摊上架自定义价格处理.sz",
+     "dir": false
+    },
+    {
+     "name": "2.6任务流程总结与自动登录介绍.sz",
+     "dir": false
+    },
+    {
+     "name": "2.7启动游戏与等待界面.sz",
+     "dir": false
+    },
+    {
+     "name": "2.8默认登录账号.sz",
+     "dir": false
+    },
+    {
+     "name": "2.9选择大区与服务器实现.sz",
+     "dir": false
+    },
+    {
+     "name": "3.0创建角色实现.sz",
+     "dir": false
+    },
+    {
+     "name": "3.1默认角色处理以及默认账号登录.sz",
+     "dir": false
+    },
+    {
+     "name": "3.2完结.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "6. 线程基础",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0进程与线程概念.sz",
+     "dir": false
+    },
+    {
+     "name": "0.1创建线程.sz",
+     "dir": false
+    },
+    {
+     "name": "0.2线程暂停与恢复.sz",
+     "dir": false
+    },
+    {
+     "name": "0.3结束线程.sz",
+     "dir": false
+    },
+    {
+     "name": "0.4多个线程操作全局对象处理方案.sz",
+     "dir": false
+    },
+    {
+     "name": "0.5线程参数传递.sz",
+     "dir": false
+    },
+    {
+     "name": "0.6线程内创建新的线程.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "7. 端游实战",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0端游实战思路简介.sz",
+     "dir": false
+    },
+    {
+     "name": "0.1封装基本框架.sz",
+     "dir": false
+    },
+    {
+     "name": "0.2同步游戏窗口.sz",
+     "dir": false
+    },
+    {
+     "name": "0.3启动指定窗口流程.sz",
+     "dir": false
+    },
+    {
+     "name": "0.4单个启动框架处理.sz",
+     "dir": false
+    },
+    {
+     "name": "0.5封装线程控制框架.sz",
+     "dir": false
+    },
+    {
+     "name": "0.6绑定方式和异常处理.sz",
+     "dir": false
+    },
+    {
+     "name": "0.7键鼠操作封装及注意事项.sz",
+     "dir": false
+    },
+    {
+     "name": "0.8任务处理思路分析.sz",
+     "dir": false
+    },
+    {
+     "name": "0.9封装任务框架一.sz",
+     "dir": false
+    },
+    {
+     "name": "1.0监控角色移动状态.sz",
+     "dir": false
+    },
+    {
+     "name": "1.1封装任务框架二.sz",
+     "dir": false
+    },
+    {
+     "name": "1.2完善任务框架.sz",
+     "dir": false
+    },
+    {
+     "name": "1.3支线任务处理思路.sz",
+     "dir": false
+    },
+    {
+     "name": "1.4控件操作与领取任务框架搭建.sz",
+     "dir": false
+    },
+    {
+     "name": "1.5寻路NPC以及随机坐标处理.sz",
+     "dir": false
+    },
+    {
+     "name": "1.6完善支线任务领取执行框架.sz",
+     "dir": false
+    },
+    {
+     "name": "1.7自动打怪思路分析.sz",
+     "dir": false
+    },
+    {
+     "name": "1.8自动打怪代码实现与测试.sz",
+     "dir": false
+    },
+    {
+     "name": "1.9动态图片与文字处理思路.sz",
+     "dir": false
+    },
+    {
+     "name": "2.0代码实现查找动态素材.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "8. 寻路专题",
+   "dir": true,
+   "children": [
+    {
+     "name": "端游寻路",
+     "dir": true,
+     "children": [
+      {
+       "name": "A星算法源码",
+       "dir": true,
+       "children": [
+        {
+         "name": "模拟A星算法 自动寻路纯源码.e",
+         "dir": false
+        }
+       ]
+      },
+      {
+       "name": "Dict",
+       "dir": true,
+       "children": [
+        {
+         "name": "zk.txt",
+         "dir": false
+        }
+       ]
+      },
+      {
+       "name": "Map",
+       "dir": true,
+       "children": [
+        {
+         "name": "无量山PS - 副本.bmp",
+         "dir": false
+        },
+        {
+         "name": "无量山乐玩 - 副本.bmp",
+         "dir": false
+        }
+       ]
+      },
+      {
+       "name": "地图测绘工具",
+       "dir": true,
+       "children": [
+        {
+         "name": "E模块反编译工具v3.0.1.0(功能可靠但自行查毒)",
+         "dir": true,
+         "children": [
+          {
+           "name": "E模块反编译工具v3.0.1.0.exe",
+           "dir": false
+          },
+          {
+           "name": "Newtonsoft.Json.dll",
+           "dir": false
+          }
+         ]
+        },
+        {
+         "name": "Astart.dll",
+         "dir": false
+        },
+        {
+         "name": "config.ini",
+         "dir": false
+        },
+        {
+         "name": "dm.dll",
+         "dir": false
+        },
+        {
+         "name": "PS.txt",
+         "dir": false
+        },
+        {
+         "name": "zk.txt",
+         "dir": false
+        },
+        {
+         "name": "地图测绘工具.bak",
+         "dir": false
+        },
+        {
+         "name": "地图测绘工具.e",
+         "dir": false
+        },
+        {
+         "name": "辅助作坊模块.e",
+         "dir": false
+        },
+        {
+         "name": "辅助作坊模块.ec",
+         "dir": false
+        }
+       ]
+      },
+      {
+       "name": "自用寻路",
+       "dir": true,
+       "children": [
+        {
+         "name": "Dict",
+         "dir": true,
+         "children": []
+        },
+        {
+         "name": "Pic",
+         "dir": true,
+         "children": []
+        },
+        {
+         "name": "Astart.dll",
+         "dir": false
+        },
+        {
+         "name": "dm.dll",
+         "dir": false
+        },
+        {
+         "name": "DmReg.dll",
+         "dir": false
+        },
+        {
+         "name": "zk.txt",
+         "dir": false
+        },
+        {
+         "name": "自用寻路.e",
+         "dir": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "0.0寻路原理.sz",
+     "dir": false
+    },
+    {
+     "name": "0.1分析寻路流程.sz",
+     "dir": false
+    },
+    {
+     "name": "0.2游戏地图制作方法.sz",
+     "dir": false
+    },
+    {
+     "name": "0.3转换地图.sz",
+     "dir": false
+    },
+    {
+     "name": "0.4识别当前坐标.sz",
+     "dir": false
+    },
+    {
+     "name": "0.5屏幕坐标与移动坐标.sz",
+     "dir": false
+    },
+    {
+     "name": "0.6坐标系转换.sz",
+     "dir": false
+    },
+    {
+     "name": "0.7移动思路构建.sz",
+     "dir": false
+    },
+    {
+     "name": "0.8步长处理.sz",
+     "dir": false
+    },
+    {
+     "name": "0.9寻路执行流程.sz",
+     "dir": false
+    },
+    {
+     "name": "1.0寻路效果演示.sz",
+     "dir": false
+    },
+    {
+     "name": "1.1封装自用寻路模块.sz",
+     "dir": false
+    },
+    {
+     "name": "1.2测试完善自用寻路.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "9.商业验证",
+   "dir": true,
+   "children": [
+    {
+     "name": "VMP3.5.0加壳工具.rar",
+     "dir": false
+    },
+    {
+     "name": "反调试模块.e",
+     "dir": false
+    },
+    {
+     "name": "课程源码.e",
+     "dir": false
+    },
+    {
+     "name": "验证-1.平台介绍、嫁接与初始化.sz",
+     "dir": false
+    },
+    {
+     "name": "验证-2.卡密验证与换绑对接.sz",
+     "dir": false
+    },
+    {
+     "name": "验证-3.反调试与加壳技巧.sz",
+     "dir": false
+    },
+    {
+     "name": "验证-4.加壳问题修复.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "Ferry 学院图色工具包.rar",
+   "dir": false
+  }
+ ]
+}

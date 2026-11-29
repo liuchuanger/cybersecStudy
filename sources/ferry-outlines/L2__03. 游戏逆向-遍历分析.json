@@ -1,0 +1,58 @@
+{
+ "name": "03. 游戏逆向-遍历分析",
+ "dir": true,
+ "children": [
+  {
+   "name": "1. 数组结构底层存储原理.sz",
+   "dir": false
+  },
+  {
+   "name": "10. 周围对象结构遍历与条件断点法.sz",
+   "dir": false
+  },
+  {
+   "name": "11. 怪物与NPC名称、血量、坐标遍历.sz",
+   "dir": false
+  },
+  {
+   "name": "12. 代码封装怪物与NPC遍历.sz",
+   "dir": false
+  },
+  {
+   "name": "13. 特殊手段遍历周围对象结构.sz",
+   "dir": false
+  },
+  {
+   "name": "2. 数组嵌套背包结构分析.sz",
+   "dir": false
+  },
+  {
+   "name": "3. 游戏背包存储原理深入分析.sz",
+   "dir": false
+  },
+  {
+   "name": "4. 背包遍历代码封装（新）.sz",
+   "dir": false
+  },
+  {
+   "name": "5. 仓库结构追溯与背包结构比较.sz",
+   "dir": false
+  },
+  {
+   "name": "6. 游戏标志位的详解与应用.sz",
+   "dir": false
+  },
+  {
+   "name": "7. 技能CD标志位回溯与快捷栏遍历.sz",
+   "dir": false
+  },
+  {
+   "name": "8. 技能冷却时间与已学技能遍历.sz",
+   "dir": false
+  },
+  {
+   "name": "9. 金币基址找寻与金币转换算法.sz",
+   "dir": false
+  }
+ ]
+}

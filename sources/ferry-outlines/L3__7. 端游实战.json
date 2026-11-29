@@ -1,0 +1,90 @@
+{
+ "name": "7. 端游实战",
+ "dir": true,
+ "children": [
+  {
+   "name": "0.0端游实战思路简介.sz",
+   "dir": false
+  },
+  {
+   "name": "0.1封装基本框架.sz",
+   "dir": false
+  },
+  {
+   "name": "0.2同步游戏窗口.sz",
+   "dir": false
+  },
+  {
+   "name": "0.3启动指定窗口流程.sz",
+   "dir": false
+  },
+  {
+   "name": "0.4单个启动框架处理.sz",
+   "dir": false
+  },
+  {
+   "name": "0.5封装线程控制框架.sz",
+   "dir": false
+  },
+  {
+   "name": "0.6绑定方式和异常处理.sz",
+   "dir": false
+  },
+  {
+   "name": "0.7键鼠操作封装及注意事项.sz",
+   "dir": false
+  },
+  {
+   "name": "0.8任务处理思路分析.sz",
+   "dir": false
+  },
+  {
+   "name": "0.9封装任务框架一.sz",
+   "dir": false
+  },
+  {
+   "name": "1.0监控角色移动状态.sz",
+   "dir": false
+  },
+  {
+   "name": "1.1封装任务框架二.sz",
+   "dir": false
+  },
+  {
+   "name": "1.2完善任务框架.sz",
+   "dir": false
+  },
+  {
+   "name": "1.3支线任务处理思路.sz",
+   "dir": false
+  },
+  {
+   "name": "1.4控件操作与领取任务框架搭建.sz",
+   "dir": false
+  },
+  {
+   "name": "1.5寻路NPC以及随机坐标处理.sz",
+   "dir": false
+  },
+  {
+   "name": "1.6完善支线任务领取执行框架.sz",
+   "dir": false
+  },
+  {
+   "name": "1.7自动打怪思路分析.sz",
+   "dir": false
+  },
+  {
+   "name": "1.8自动打怪代码实现与测试.sz",
+   "dir": false
+  },
+  {
+   "name": "1.9动态图片与文字处理思路.sz",
+   "dir": false
+  },
+  {
+   "name": "2.0代码实现查找动态素材.sz",
+   "dir": false
+  }
+ ]
+}

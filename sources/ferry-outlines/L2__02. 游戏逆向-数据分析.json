@@ -1,0 +1,66 @@
+{
+ "name": "02. 游戏逆向-数据分析",
+ "dir": true,
+ "children": [
+  {
+   "name": "1. 过游戏反调试与追溯数据原理.sz",
+   "dir": false
+  },
+  {
+   "name": "10. 人物信息代码封装.sz",
+   "dir": false
+  },
+  {
+   "name": "11. 信息显示代码优化.sz",
+   "dir": false
+  },
+  {
+   "name": "12. 动态加载信息获取与代码封装.sz",
+   "dir": false
+  },
+  {
+   "name": "13. 内存特征定位原理与方法.mp4",
+   "dir": false
+  },
+  {
+   "name": "14. 手写嵌套跳转特征定位工具.mp4",
+   "dir": false
+  },
+  {
+   "name": "15. 特征码定位实战与对比.mp4",
+   "dir": false
+  },
+  {
+   "name": "2. 手写结构体逆向分析基地址与偏移本质.sz",
+   "dir": false
+  },
+  {
+   "name": "3. 基地址与偏移追溯原理.sz",
+   "dir": false
+  },
+  {
+   "name": "4. UI访问追人物结构基址.sz",
+   "dir": false
+  },
+  {
+   "name": "5. 面板访问追人物结构基址与EAX回溯.sz",
+   "dir": false
+  },
+  {
+   "name": "6. 人物指针属性偏移遍历.sz",
+   "dir": false
+  },
+  {
+   "name": "7. 人物坐标获取的3种思路.sz",
+   "dir": false
+  },
+  {
+   "name": "8. 人物坐标基址定位与CALL嵌套追溯.sz",
+   "dir": false
+  },
+  {
+   "name": "9. 人物名字搜索方式与基址定位.sz",
+   "dir": false
+  }
+ ]
+}

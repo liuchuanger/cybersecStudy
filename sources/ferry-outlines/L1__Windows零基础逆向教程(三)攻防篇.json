@@ -1,0 +1,646 @@
+{
+ "name": "Windows零基础逆向教程(三)攻防篇",
+ "dir": true,
+ "children": [
+  {
+   "name": "01.0_前言-Windows逆向攻防篇前置要求_1.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.1_前言-Windows逆向攻防篇前置要求_2.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.2_注入原理-Windows平台应用层注入基本概念.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.3_注入原理-注入框架思路及PE加载修复流程.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.4_注入框架-注入系统控制台版本开发思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.5_注入框架-控制台程序属性初始化 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "01.6_注入框架-控制台程序输出标题润色封装 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "01.7_注入框架-控制台程序模拟进度加载过程 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "01.8_注入框架-用户交互及输入信息流程构建.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.9_注入框架-业务功能统一显示模板.mp4",
+   "dir": false
+  },
+  {
+   "name": "02.0_远程线程注入-远程线程注入思路 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.1_远程线程注入-通用代码框架封装 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.2_远程线程注入-远程线程注入实现 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.3_远程线程注入-跨进程调试及执行数据分析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.4_劫持线程注入-劫持线程注入思路 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.5_劫持线程注入-线程上下文环境修改与shellcode搭.mp4",
+   "dir": false
+  },
+  {
+   "name": "02.6_劫持线程注入-劫持线程注入执行流程.mp4",
+   "dir": false
+  },
+  {
+   "name": "02.7_异步调用注入-APC调用触发机制.mp4",
+   "dir": false
+  },
+  {
+   "name": "02.8_异步调用注入-添加用户层APC队列完成注入.mp4",
+   "dir": false
+  },
+  {
+   "name": "02.9_异步调用注入-基于线程简易注入汇总 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "03.0_进程早鸟注入-进程挂起执行及对应安全检测.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.1_进程早鸟注入-早鸟执行实现原理与流程.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.2_全局注册注入-AppInit_DLLs [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "03.3_全局注册注入-注册表操作与REG文件定义.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.4_全局注册注入-键值写入与命令行验证方法使用.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.5_全局钩子注入-Windowshook挂钩监听消息.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.6_全局钩子注入-跨进程钩子注入消息映射回调原理.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.7_全局钩子注入-主线程与窗口句柄获取及消息队列.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.8_全局钩子注入-注入触发回调及释放全过程 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "03.9_内存映射注入-共享内存映射完成跨进程注入思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.0_内存映射注入-ShellCode构建.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.1_内存映射注入-ShellCode压缩.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.2_内存映射注入-ShellCode修正.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.3_内存映射注入-Shellcode通用执行方式思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.4_内存映射注入-代码无申请附加注入执行方案.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.5_系统调用-API执行调用路线及高级调用.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.6_系统调用-过滤系统调用通用思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.7_系统调用-ntdll跳板过滤应用层系统调用彻底脱钩 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "04.8_系统调用-用户APC强制唤醒触发调度思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.9_系统调用-session会话隔离突破 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "05.0_系统调用-进程访问令牌与权限提升 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "05.1_系统调用-高级远程线程注入 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "05.2_shellcode-x64shellcode通用C语言.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.3_shellcode-x64汇编定位模块特征及数据比对.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.4_shellcode-x64汇编解析PE结构及数据关联.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.5_shellcode-x64汇编字符串匹配通用模板.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.6_shellcode-x64汇编框架远程执行测试.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.7_shellcode-通用shellcode框架搭建及项 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "05.8_shellcode-双版本兼容开发实例与特征混淆.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.9_shellcode-字符串哈希处理及快速匹配 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "06.0_shellcode-封装后的提取思路与编译器生成顺序.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.1_shellcode-编译器与语法强制平坦化及双版本模式.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.2_shellcode-搭建shellcode生成提取注入 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "06.3_shellcode-完善哈希生成框架 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "06.4_shellcode-硬编码数据转储提取并转换数组使用.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.5_shellcode-编译器优化策略对代码布局影响 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "06.6_shellcode-二进制数据提取与对接语言数组 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "06.7_shellcode-本地部署执行环境用户对接.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.8_shellcode-本地执行内置shellcode封装 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "06.9_shellcode-本地执行文件shellcode测试 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "07.0_shellcode-远程注入shellcode用户对接 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "07.1_shellcode-远程部署文件与数据提取及执行注入.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.2_shellcode-项目完结及常见攻防思路样式 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "07.3_进程伪装隐藏-Process_Hollowing.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.4_进程伪装隐藏-NT函数导出调用及文件属性获取封装.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.5_进程伪装隐藏-(内核初探)函数执行流程分析与数据写回返.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.6_进程伪装隐藏-狸猫换太子 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "07.7_进程伪装隐藏-文件对象属性回溯极火绒剑测试伪装效果.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.8_进程伪装隐藏-免杀基础及过滤思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.9_进程伪装隐藏-免杀通用框架搭建.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.0_进程伪装隐藏-文件对象使用.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.1_进程伪装隐藏-文件磁盘数据特征过滤 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "08.2_进程伪装隐藏-节对象数据映射 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "08.3_进程伪装隐藏-PEB信息定位与劫持修改 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "08.4_进程伪装隐藏-数据二次保护策略及杀软测试.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.5_进程伪装隐藏-代码结构优化及双版本兼容实现 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "08.6_反射式注入-ReflectiveDLL.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.7_反射式注入-注入主框架与导出函数执行.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.8_反射式注入-定位执行地址回溯模块头部.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.9_反射式注入-哈希计算与匹配及导出表数据对接.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.0_反射式注入-映像动态拉伸拷贝及导入表数据修复.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.1_反射式注入-重定位修正及入口点执行.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.2_特征码搜索-硬编码数据基本格式及可变动量 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "09.3_特征码搜索-通配符的使用及模糊搜索思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.4_特征码搜索-程序框架设计与数据管理封装 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "09.5_特征码搜索-文件结构扫描解析管理.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.6_特征码搜索-特征码字符串提取转换格式 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "09.7_特征码搜索-pattern匹配数组封装 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "09.8_特征码搜索-扫描模式搭建及回调过滤.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.9_特征码搜索-特征码数据匹配及结果写回 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.0_特征码搜索-结果解析及效率测试.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.1_hook-hook基本概念及分类样式.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.2_hook-iat_hook构建基本思路及PE关联.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.3_hook-iat_hookAPI调用拦截测试及安装卸载.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.4_hook-iat_hook检测手法与思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.5_hook-iat_hook拦截IAT修改事件与双向监听 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.6_hook-inline_hook底层逻辑与实现原理.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.7_hook-inline_hook拦截函数参数及传统钩子.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.8_hook-inline_hook标准模板化钩子框架搭建 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.9_hook-inline_hook转发函数判断与指令完整.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.0_hook-inline_hook指令边界对齐及破坏修复 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.1_hook-inline_hook中转函数万能拦截及通用 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.2_hook-inline_hook任意函数拦截测试及代码 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.3_hook-inline_hook常规API转发API自.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.4_hook-inline_hook框架优化与卸载处理.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.5_hook-x64万能跳转方案及环境保护策略.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.6_hook-x64通用化模板框架搭建.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.7_hook-x64stub环境保存 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.8_hook-x64寄存器参数获取及堆栈定位参数地址.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.9_hook-x64中汇编实现中转函数及拦截与默认返回.mp4",
+   "dir": false
+  },
+  {
+   "name": "[111]--12.0 hook-x64模板化钩子框架完结.mp4",
+   "dir": false
+  },
+  {
+   "name": "[112]--12.1 hook-minhook.mp4",
+   "dir": false
+  },
+  {
+   "name": "[113]--12.2 hook-自旋锁独享操作与多线程兼容处理.mp4",
+   "dir": false
+  },
+  {
+   "name": "[114]--12.3 hook-hde_disasm.mp4",
+   "dir": false
+  },
+  {
+   "name": "[115]--12.4 hook-sib_base_index_scale.mp4",
+   "dir": false
+  },
+  {
+   "name": "[116]--12.5 asm-capstone.mp4",
+   "dir": false
+  },
+  {
+   "name": "[117]--12.6 asm-用户数据交互及输入结构解析.mp4",
+   "dir": false
+  },
+  {
+   "name": "[118]--12.7 asm-数据转换及安全性检查 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[119]--12.8 asm-反汇编数据解析及格式输出 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[120]--12.9 asm-硬编码反汇编转换.mp4",
+   "dir": false
+  },
+  {
+   "name": "[121]--13.0 asm-反汇编引擎双版本兼容性处理.mp4",
+   "dir": false
+  },
+  {
+   "name": "[122]--13.1 asm-XEDParse.mp4",
+   "dir": false
+  },
+  {
+   "name": "[123]--13.2 hook-vtablehook [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[124]--13.3 hook-veh异常注册处理拦截 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[125]--13.4 hook-硬件断点及无痕hook [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[126]--13.5 hook-无痕钩子实现及瞬时执行.mp4",
+   "dir": false
+  },
+  {
+   "name": "[127]--13.6 etw-Event Tracing for Windo [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[128]--13.7 etw-日志信息记录管理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[129]--13.8 etw-主线程交互框架及初始化流程.mp4",
+   "dir": false
+  },
+  {
+   "name": "[130]--13.9 etw-事件跟踪记录初始化.mp4",
+   "dir": false
+  },
+  {
+   "name": "[131]--14.0 etw-管理事件启动与释放资源.mp4",
+   "dir": false
+  },
+  {
+   "name": "[132]--14.1 etw-进程事件监听及回调消息处理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[133]--14.2 etw-监听回调派遣及opcode过滤.mp4",
+   "dir": false
+  },
+  {
+   "name": "[134]--14.3 etw-进程监听及event数据提取 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[135]--14.4 wmi-Windows Management Inst.mp4",
+   "dir": false
+  },
+  {
+   "name": "[136]--14.5 wmi-QueryInterface & Indica [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[137]--14.6 wmi-CoCreateInstance & Conn.mp4",
+   "dir": false
+  },
+  {
+   "name": "[138]--14.7 wmi-InstanceCreationEvent [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[139]--14.8 anti_debug-调试器开发与静态动态反调试思路 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[140]--14.9 anti_debug-调试器附加进程执行分析.mp4",
+   "dir": false
+  },
+  {
+   "name": "[141]--15.0 anti_debug-内核调试对象创建及调试进程句柄写.mp4",
+   "dir": false
+  },
+  {
+   "name": "[142]--15.1 anti_debug-被调试进程与调试对象关联 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[143]--15.2 anti_debug-调试消息封装派遣与调度机制.mp4",
+   "dir": false
+  },
+  {
+   "name": "[144]--15.3 anti_debug-应用层反调试思路及检测方向.mp4",
+   "dir": false
+  },
+  {
+   "name": "[145]--15.4 anti_debug-调试标志位反调试检测_1(bei [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[146]--15.5 anti_debug-调试标志位反调试检测_2(deb [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[147]--15.6 anti_debug-调试标志位反调试检测_3(inv [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[148]--15.7 anti_debug-调试标志位反调试检测_4(wud [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[149]--15.8 anti_debug-调试标志位反调试检测_5(glo [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[150]--15.9 anti_debug-调试标志位反调试检测_6(hea [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[151]--16.0 anti_debug-断点反调试检测_1(hardwa.mp4",
+   "dir": false
+  },
+  {
+   "name": "[152]--16.1 anti_debug-断点反调试检测_2(softwa.mp4",
+   "dir": false
+  },
+  {
+   "name": "[153]--16.2 anti_debug-断点反调试检测_3(memory.mp4",
+   "dir": false
+  },
+  {
+   "name": "[154]--16.3 anti_debug-断点反调试检测_4(动态监测与反.mp4",
+   "dir": false
+  },
+  {
+   "name": "[155]--16.4 anti_debug-异常反调试检测_1(filter [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[156]--16.5 anti_debug-异常反调试检测_2(interr.mp4",
+   "dir": false
+  },
+  {
+   "name": "[157]--16.6 anti_debug-异常反调试检测_3(interr [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[158]--16.7 anti_debug-异常反调试检测_4(trap).mp4",
+   "dir": false
+  },
+  {
+   "name": "[159]--16.8 anti_debug-异常反调试检测_5(guard) [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "[160]--16.9 anti_debug-对象查询反调试检测_1(dbgp [itjc8.com].mp4",
+   "dir": false
+  }
+ ]
+}

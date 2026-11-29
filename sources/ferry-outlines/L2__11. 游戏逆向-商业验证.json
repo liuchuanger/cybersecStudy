@@ -1,0 +1,34 @@
+{
+ "name": "11. 游戏逆向-商业验证",
+ "dir": true,
+ "children": [
+  {
+   "name": "VMP3.5.0加壳工具.rar",
+   "dir": false
+  },
+  {
+   "name": "反调试模块.e",
+   "dir": false
+  },
+  {
+   "name": "课程源码.e",
+   "dir": false
+  },
+  {
+   "name": "验证-1.平台介绍、嫁接与初始化.sz",
+   "dir": false
+  },
+  {
+   "name": "验证-2.卡密验证与换绑对接.sz",
+   "dir": false
+  },
+  {
+   "name": "验证-3.反调试与加壳技巧.sz",
+   "dir": false
+  },
+  {
+   "name": "验证-4.加壳问题修复.sz",
+   "dir": false
+  }
+ ]
+}

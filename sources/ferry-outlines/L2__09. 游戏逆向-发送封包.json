@@ -1,0 +1,18 @@
+{
+ "name": "09. 游戏逆向-发送封包",
+ "dir": true,
+ "children": [
+  {
+   "name": "发送封包-1. 构造加密call问题.sz",
+   "dir": false
+  },
+  {
+   "name": "发送封包-2. 解析完美异步封包.sz",
+   "dir": false
+  },
+  {
+   "name": "发送封包-3. 分析多send发包.sz",
+   "dir": false
+  }
+ ]
+}

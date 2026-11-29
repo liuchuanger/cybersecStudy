@@ -1,0 +1,22 @@
+{
+ "name": "3. 雷电模拟器",
+ "dir": true,
+ "children": [
+  {
+   "name": "0.0雷电模拟器安装与配置.sz",
+   "dir": false
+  },
+  {
+   "name": "0.1获取模拟器数据.sz",
+   "dir": false
+  },
+  {
+   "name": "0.2启动关闭模拟器.sz",
+   "dir": false
+  },
+  {
+   "name": "0.3检查卡死.sz",
+   "dir": false
+  }
+ ]
+}

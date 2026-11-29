@@ -1,0 +1,194 @@
+{
+ "name": "1. 大漠基础",
+ "dir": true,
+ "children": [
+  {
+   "name": "0. 前言.sz",
+   "dir": false
+  },
+  {
+   "name": "1. 什么是类.sz",
+   "dir": false
+  },
+  {
+   "name": "10. 透明图的原理、制作与实战.sz",
+   "dir": false
+  },
+  {
+   "name": "11. PicCache缓存机制.sz",
+   "dir": false
+  },
+  {
+   "name": "12. 内存数据构造与内存找图.sz",
+   "dir": false
+  },
+  {
+   "name": "13. Color-复杂画面取人物血量.sz",
+   "dir": false
+  },
+  {
+   "name": "14. FindMultiColor原理与实战.sz",
+   "dir": false
+  },
+  {
+   "name": "15. SetDict与FindStr【浅解】.sz",
+   "dir": false
+  },
+  {
+   "name": "16. 渐变字查找的两种方式.sz",
+   "dir": false
+  },
+  {
+   "name": "17. 字的原理与点阵排列.sz",
+   "dir": false
+  },
+  {
+   "name": "18. FindStrFast与特征组合.sz",
+   "dir": false
+  },
+  {
+   "name": "19. 偏色计算工具的使用.sz",
+   "dir": false
+  },
+  {
+   "name": "2. dm插件下载与封装.sz",
+   "dir": false
+  },
+  {
+   "name": "20. Ocr识别与思路梳理.sz",
+   "dir": false
+  },
+  {
+   "name": "21. 文字图片的加解密与字库的切换.sz",
+   "dir": false
+  },
+  {
+   "name": "22. MoveWindow与敏感API..sz",
+   "dir": false
+  },
+  {
+   "name": "23. 取重名窗口的句柄与高级延时.sz",
+   "dir": false
+  },
+  {
+   "name": "24. 窗口句柄枚举与分割提取.sz",
+   "dir": false
+  },
+  {
+   "name": "25. 普通与特殊游戏窗口尺寸检测与设置.sz",
+   "dir": false
+  },
+  {
+   "name": "26. 窗口属性的获取与修改.sz",
+   "dir": false
+  },
+  {
+   "name": "27. SendString喊话封装.sz",
+   "dir": false
+  },
+  {
+   "name": "28. 鼠标移动点击随机化.sz",
+   "dir": false
+  },
+  {
+   "name": "29. 封装模拟人工鼠标点击.sz",
+   "dir": false
+  },
+  {
+   "name": "3. dm调用的方法与流程.sz",
+   "dir": false
+  },
+  {
+   "name": "30 .鼠标移动弧度模拟人工.sz",
+   "dir": false
+  },
+  {
+   "name": "31. 驱动键鼠的加载与注意事项.sz",
+   "dir": false
+  },
+  {
+   "name": "32. 封装键盘按键.sz",
+   "dir": false
+  },
+  {
+   "name": "33. 详细键盘相关操作与检测输入法.sz",
+   "dir": false
+  },
+  {
+   "name": "34. 组合键封装与密码大小写切换输入.sz",
+   "dir": false
+  },
+  {
+   "name": "35 .过Wegame密码输入保护.sz",
+   "dir": false
+  },
+  {
+   "name": "36. 硬件键鼠VID PID对接.sz",
+   "dir": false
+  },
+  {
+   "name": "37. 硬件键鼠对接与命令详解.sz",
+   "dir": false
+  },
+  {
+   "name": "38. 硬件键鼠加密验证.sz",
+   "dir": false
+  },
+  {
+   "name": "39. 窗口检测-窗口反截图.sz",
+   "dir": false
+  },
+  {
+   "name": "4. SetDllPath封装.sz",
+   "dir": false
+  },
+  {
+   "name": "40. 进程检测-进程保护.sz",
+   "dir": false
+  },
+  {
+   "name": "41. 模块检测-隐藏dm模块与防止非法模块注入.sz",
+   "dir": false
+  },
+  {
+   "name": "42. BindWindows-前台绑定与大漠测试工具.sz",
+   "dir": false
+  },
+  {
+   "name": "43. 后台绑定与绑定技巧.sz",
+   "dir": false
+  },
+  {
+   "name": "44. BindWindowEX代码测试.sz",
+   "dir": false
+  },
+  {
+   "name": "45. Public 公共属性的灵活运用.sz",
+   "dir": false
+  },
+  {
+   "name": "46. 绑定常见问题与GetLastError的运用.sz",
+   "dir": false
+  },
+  {
+   "name": "5.dm识别原理科普.sz",
+   "dir": false
+  },
+  {
+   "name": "6. 找图命令与影响找图的因素.sz",
+   "dir": false
+  },
+  {
+   "name": "7. 针对移植性问题的方案.sz",
+   "dir": false
+  },
+  {
+   "name": "8. Setpath 与 错误处理.sz",
+   "dir": false
+  },
+  {
+   "name": "9. FindPic-E-Ex-ExS.sz",
+   "dir": false
+  }
+ ]
+}

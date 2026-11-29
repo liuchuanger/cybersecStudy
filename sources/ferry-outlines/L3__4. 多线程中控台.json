@@ -1,0 +1,94 @@
+{
+ "name": "4. 多线程中控台",
+ "dir": true,
+ "children": [
+  {
+   "name": "0.0前言介绍.sz",
+   "dir": false
+  },
+  {
+   "name": "0.1启动软件窗口联动.sz",
+   "dir": false
+  },
+  {
+   "name": "0.2界面设计.sz",
+   "dir": false
+  },
+  {
+   "name": "0.3导入账号.sz",
+   "dir": false
+  },
+  {
+   "name": "0.4导出账号.sz",
+   "dir": false
+  },
+  {
+   "name": "0.5保存配置.sz",
+   "dir": false
+  },
+  {
+   "name": "0.6读取配置.sz",
+   "dir": false
+  },
+  {
+   "name": "0.7任务添加与删除.sz",
+   "dir": false
+  },
+  {
+   "name": "0.8完善配置读取.sz",
+   "dir": false
+  },
+  {
+   "name": "0.9多线程准备事项.sz",
+   "dir": false
+  },
+  {
+   "name": "1.0主线程循环框架.sz",
+   "dir": false
+  },
+  {
+   "name": "1.1线程控制处理.sz",
+   "dir": false
+  },
+  {
+   "name": "1.2重置框架实现.sz",
+   "dir": false
+  },
+  {
+   "name": "1.3初始化线程大漠对象.sz",
+   "dir": false
+  },
+  {
+   "name": "1.4初始化用户设置.sz",
+   "dir": false
+  },
+  {
+   "name": "1.5初始化进程.sz",
+   "dir": false
+  },
+  {
+   "name": "1.6任务获取与执行逻辑.sz",
+   "dir": false
+  },
+  {
+   "name": "1.7窗口显示与隐藏处理.sz",
+   "dir": false
+  },
+  {
+   "name": "1.8排列有效窗口.sz",
+   "dir": false
+  },
+  {
+   "name": "1.9结束全部进程.sz",
+   "dir": false
+  },
+  {
+   "name": "2.0卡点截图处理.sz",
+   "dir": false
+  },
+  {
+   "name": "2.1完善菜单功能.sz",
+   "dir": false
+  }
+ ]
+}

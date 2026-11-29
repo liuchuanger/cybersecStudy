@@ -1,0 +1,38 @@
+{
+ "name": "07. 游戏逆向-HOOK分析",
+ "dir": true,
+ "children": [
+  {
+   "name": "HOOK-0. Hook的由来与原理.sz",
+   "dir": false
+  },
+  {
+   "name": "HOOK-1. 函数头构造hook写法.sz",
+   "dir": false
+  },
+  {
+   "name": "HOOK-2.万能构造HOOK模板.sz",
+   "dir": false
+  },
+  {
+   "name": "HOOK-3.HOOK call&jmp.sz",
+   "dir": false
+  },
+  {
+   "name": "HOOK-4.代码封装hook_jmp.sz",
+   "dir": false
+  },
+  {
+   "name": "Hook-5.代码封装parameter拦截.sz",
+   "dir": false
+  },
+  {
+   "name": "HOOK-6.代码封包HOOK异步与HOOK_call.sz",
+   "dir": false
+  },
+  {
+   "name": "Hook-7.代码封装【完全同步】显示封包长度与数据.sz",
+   "dir": false
+  }
+ ]
+}

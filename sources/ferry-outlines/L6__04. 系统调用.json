@@ -1,0 +1,98 @@
+{
+ "name": "04. 系统调用",
+ "dir": true,
+ "children": [
+  {
+   "name": "1.0 系统调用-Windows-API .sz",
+   "dir": false
+  },
+  {
+   "name": "1.1 系统调用-API执行流程分析 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.2 系统调用-API功能逆向分析 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.3 系统调用-KUSER_SHARED_DATA .sz",
+   "dir": false
+  },
+  {
+   "name": "1.4 系统调用-SystemCall .sz",
+   "dir": false
+  },
+  {
+   "name": "1.5 系统调用-KiIntSystemCall .sz",
+   "dir": false
+  },
+  {
+   "name": "1.6 系统调用-KiFastSystemCall .sz",
+   "dir": false
+  },
+  {
+   "name": "1.7 系统调用-KTRAP_FRAME .sz",
+   "dir": false
+  },
+  {
+   "name": "1.8 系统调用-KPCR KPRCB .sz",
+   "dir": false
+  },
+  {
+   "name": "1.9 系统调用-KiSystemService保存数据 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.0 系统调用-KiSystemService环境设置 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.1 系统调用-KiFastCallEntry .sz",
+   "dir": false
+  },
+  {
+   "name": "2.2 系统调用-SystemServiceTable .sz",
+   "dir": false
+  },
+  {
+   "name": "2.3 系统调用-API调用全过程逆向分析 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.4 安全攻防-全局系统调用监控 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.5 安全攻防-过滤应用层钩子_1 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.6 安全攻防-过滤应用层钩子_2 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.7 安全攻防-过滤应用层钩子_3 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.8 安全攻防-全局内核钩子 .sz",
+   "dir": false
+  },
+  {
+   "name": "2.9 安全攻防-模块内存映射 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.0 安全攻防-重载导出编号 .sz",
+   "dir": false
+  },
+  {
+   "name": "3.1 安全攻防-SSDT_HOOK .sz",
+   "dir": false
+  },
+  {
+   "name": "3.2 安全攻防-保护进程 .sz",
+   "dir": false
+  }
+ ]
+}

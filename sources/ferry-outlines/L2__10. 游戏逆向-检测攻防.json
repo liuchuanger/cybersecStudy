@@ -1,0 +1,30 @@
+{
+ "name": "10. 游戏逆向-检测攻防",
+ "dir": true,
+ "children": [
+  {
+   "name": "R0-1. 驱动读写原理科普.sz",
+   "dir": false
+  },
+  {
+   "name": "R0-2. 驱动保护对接应用.sz",
+   "dir": false
+  },
+  {
+   "name": "R0-3. 驱动读写对接应用.sz",
+   "dir": false
+  },
+  {
+   "name": "R3-4. ApiHook检测.sz",
+   "dir": false
+  },
+  {
+   "name": "R3-5.CRC校验检测原理与攻防.sz",
+   "dir": false
+  },
+  {
+   "name": "R3-6.堆栈&注入检测.sz",
+   "dir": false
+  }
+ ]
+}

@@ -1,0 +1,2926 @@
+{
+ "name": "01. 游戏安全-攻防入门",
+ "dir": true,
+ "children": [
+  {
+   "name": "1. C语言基础",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0环境搭建-Visual下载 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1环境搭建-Visual配置 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2C语言基础-第一个C语言程序 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3C语言基础-控制台程序框架解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4C语言基础-注释 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5C语言基础-变量定义及使用 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6C语言基础-常量定义及注意事项 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7番外篇-突破常量限制 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8C语言基础-关键字 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9C语言基础-转义字符 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0C语言基础-格式化输出 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1C语言基础-数据的输入 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2C语言基础-代码调试 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3数据类型-整数类型概念 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4数据类型-整型变量输出 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5数据类型-有符号与无符号数 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6番外篇-数字越界与溢出 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7数据类型-浮点型(实型) .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8数据类型-字符型 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9数据类型-布尔类型 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0数据类型-sizeof .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1数据类型-类型转换 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.2算数运算符-1 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.3算数运算符-2 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.4算数运算符-前置与后置递增 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.5算数运算符-前置与后置递减 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.6番外篇-反汇编角度理解前置与后置递增 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.7赋值运算符 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.8比较运算符 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.9逻辑运算符 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.0运算优先级 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.1选择结构-单行if语句 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.2选择结构-多行if语句 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.3选择结构-多条件if语句 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.4选择结构-嵌套if语句 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.5选择结构-三目运算符 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.6选择结构-switch语句 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.7番外篇-if与switch执行效率分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.8循环结构-while循环 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.9循环结构-循环案例猜数字 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.0循环结构-do...while循环 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.1循环结构-for循环 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.2循环结构-for循环变形 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.3循环结构-嵌套循环 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.4跳转语句-break跳转 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.5跳转语句-continue .sz",
+     "dir": false
+    },
+    {
+     "name": "4.6跳转语句-goto .sz",
+     "dir": false
+    },
+    {
+     "name": "4.7番外篇_for循环反汇编分分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.8数组-数组概念 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.9数组-一维数组定义方式与区别 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.0数组-数组拓展 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.1数组-数组最值 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.2数组-数组元素逆置 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.3数组-冒泡排序思路 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.4数组-冒泡排序实现 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.5数组-二维数组 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.6数组-二位数组定义方式与区别 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.7数组-二维数组拓展 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.8数组-二维数组案例 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.9字符串-什么是字符串？ .sz",
+     "dir": false
+    },
+    {
+     "name": "6.0字符串-字符串的本质 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.1字符串-字符与字符串区别 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.2字符串-字符串处理函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.3字符串-字符串与字符数组 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.4番外篇-数组越界_缓冲区溢出 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.5函数-函数的概念 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.6函数-函数框架详解 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.7函数-函数常见样式 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.8函数-函数声明 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.9函数-函数值传递 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.0函数-函数份文件编写 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.1番外篇-反汇编分析函数执行流程 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.2指针-指针 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.3指针-指针操作内存 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.4指针-指针大小 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.5指针-空指针与野指针 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.6结构体-结构体定义 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.7结构体-结构体初始化 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.8结构体-结构体指针 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.9结构体-结构体数组 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.0结构体-结构体嵌套结构体 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.1基础项目-卡密验证管理系统介绍 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.2基础项目-菜单功能实现以及system .sz",
+     "dir": false
+    },
+    {
+     "name": "8.3基础项目-框架搭建以及退出处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.4基础项目-设计验证管理系统结构 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.5基础项目-添加用户数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.6基础项目-显示用户数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.7基础项目-搜索指定数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.8基础项目-删除用户数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.9基础项目-修改用户数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "9.0基础项目-查找用户数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "9.1基础项目-清除管理系统数据 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "10. HOOK",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0 HOOK本质内容 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 INLINEHOOK_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 INLINEHOOK_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 IATHOOK_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 IATHOOK_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 VirtualTableHook_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 VirtualTableHook_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 VEH_HOOK_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 VEH_HOOK_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 VEH_HOOK_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 无痕HOOK_CONTEXT .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 无痕HOOK_DEBUG_REGISTER .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 无痕HOOK_Hijack .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 无痕HOOK_多点无痕 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "11. x64Asm",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0 x64-扩展通用寄存器 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 x64-内存布局与线性地址 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 x64-通用寄存器规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 x64-内存寻址 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 x64-指针宽度 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 x64-调用约定_FastCall .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 x64-常规堆栈图 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 x64-变型堆栈图 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 x64-内联汇编 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 x64-asm_cpp混合编程 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 x64-HOOK_指令中转 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 x64-HOOK_堆栈逃逸 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 x64-HOOK_暴力跳转 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 x64-HOOK_框架搭建 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 x64-HOOK_劫持数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "x64.xlsx",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "12. 数据结构",
+   "dir": true,
+   "children": [
+    {
+     "name": "00. 数据结构-数据在内存中的分布形式.sz",
+     "dir": false
+    },
+    {
+     "name": "02. 数据结构-Vector模板设计思路.sz",
+     "dir": false
+    },
+    {
+     "name": "03. 数据结构-Vector容器有无参构造与析构实现.sz",
+     "dir": false
+    },
+    {
+     "name": "04. 数据结构-Vector-push_back实现.sz",
+     "dir": false
+    },
+    {
+     "name": "05. 数据结构-Vector-expand增容.sz",
+     "dir": false
+    },
+    {
+     "name": "06. 数据结构-Vector-pop_back与capacity.sz",
+     "dir": false
+    },
+    {
+     "name": "07. 数据结构-Vector-at-索引成员数据.sz",
+     "dir": false
+    },
+    {
+     "name": "08. 数据结构-Vector-Insert.sz",
+     "dir": false
+    },
+    {
+     "name": "09. 数据结构-Vector-Erase.sz",
+     "dir": false
+    },
+    {
+     "name": "10. 数据结构-Vector-Clean&Show.sz",
+     "dir": false
+    },
+    {
+     "name": "11. 数据结构-Vector结构逆向与联合游戏实例化分析.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "13. Lua框架分析",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 Lua语言集成环境下载与配置.sz",
+     "dir": false
+    },
+    {
+     "name": "01 Lua语言的注释与变量定义约定.sz",
+     "dir": false
+    },
+    {
+     "name": "02 Lua语言基本数据类型与C语言的差异.sz",
+     "dir": false
+    },
+    {
+     "name": "03 Lua语言多变量赋值与变量声明周期.sz",
+     "dir": false
+    },
+    {
+     "name": "04 Lua语言算术运算符的应用.sz",
+     "dir": false
+    },
+    {
+     "name": "05 Lua语言流程控制与关系&逻辑运算符.sz",
+     "dir": false
+    },
+    {
+     "name": "06 Lua语言逻辑运算拓展与短路机制.sz",
+     "dir": false
+    },
+    {
+     "name": "07 Lua语言While Repeat与控制语句.sz",
+     "dir": false
+    },
+    {
+     "name": "08 Lua语言变相实现continue功能.sz",
+     "dir": false
+    },
+    {
+     "name": "09 Lua语言for循环的应用与注意事项.sz",
+     "dir": false
+    },
+    {
+     "name": "10 Lua语言字符串的定义与String函数详细应用.sz",
+     "dir": false
+    },
+    {
+     "name": "11 Lua语言的灵魂Table结构的详解.sz",
+     "dir": false
+    },
+    {
+     "name": "12 Lua语言Table多维数组Hash底层实现原理.sz",
+     "dir": false
+    },
+    {
+     "name": "13 Lua语言Table字典与数组混合应用.sz",
+     "dir": false
+    },
+    {
+     "name": "14 Lua语言迭代器pairs与ipairs遍历Table.sz",
+     "dir": false
+    },
+    {
+     "name": "15 Lua函数的定义与调用 .sz",
+     "dir": false
+    },
+    {
+     "name": "16 Lua语言函数的赋值与多返回值.sz",
+     "dir": false
+    },
+    {
+     "name": "17 Lua语言变参函数，函数参数与定义函数的其他方式.sz",
+     "dir": false
+    },
+    {
+     "name": "18 利用包管理器搭建编译lua环境.sz",
+     "dir": false
+    },
+    {
+     "name": "19 创建状态机基本框架与调用Lua函数的两种方式.sz",
+     "dir": false
+    },
+    {
+     "name": "20 理解Lua函数与C标准函数调用的区别 .sz",
+     "dir": false
+    },
+    {
+     "name": "21 Lua底层执行流程与C语言交互的栈解析.sz",
+     "dir": false
+    },
+    {
+     "name": "22 Lua栈压入操作与分析State结构获取lua栈指针.sz",
+     "dir": false
+    },
+    {
+     "name": "23 根据栈索引判断Lua栈中数据类型的两种方式.sz",
+     "dir": false
+    },
+    {
+     "name": "24 根据栈索引获取Lua栈中数据与C语言函数交互.sz",
+     "dir": false
+    },
+    {
+     "name": "25 lua栈弹出操作与分析弹栈运行原理.sz",
+     "dir": false
+    },
+    {
+     "name": "26 运用getglobal交互C语言与Lua变量.sz",
+     "dir": false
+    },
+    {
+     "name": "27 运用 Setglobal 从C语言中为lua变量赋值.sz",
+     "dir": false
+    },
+    {
+     "name": "28 分析执行lua关键函数底层执行原理.sz",
+     "dir": false
+    },
+    {
+     "name": "29 lua文件声明函数C语言手写调用与底层解析.sz",
+     "dir": false
+    },
+    {
+     "name": "30 lua调用C语言多参数多返回值函数.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "14. 逆向工具",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 Cheat Engine 下载与安装.sz",
+     "dir": false
+    },
+    {
+     "name": "01 Cheat Engine 选项设置(DBVM)与搜索详解.sz",
+     "dir": false
+    },
+    {
+     "name": "02 Cheat Engine 热键、群组与搜索拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "03 Cheat Engine 访问改写调试定位基址.sz",
+     "dir": false
+    },
+    {
+     "name": "04 Cheat Engine 反汇编窗口调试分析代码流程.sz",
+     "dir": false
+    },
+    {
+     "name": "05 Cheat Engine 代码注入模板HOOK代码流程.sz",
+     "dir": false
+    },
+    {
+     "name": "06 Cheat Engine AOB自动汇编脚本实现无视游戏重启HOOK.sz",
+     "dir": false
+    },
+    {
+     "name": "07 Cheat Engine 汇编内存线程等视图详解.sz",
+     "dir": false
+    },
+    {
+     "name": "08 Cheat Engine 自带教程关卡1-6关.sz",
+     "dir": false
+    },
+    {
+     "name": "09 Cheat Engine 自带教程关卡7-9关 拓展结构分析与对象访问器.sz",
+     "dir": false
+    },
+    {
+     "name": "10 Dbg-下载安装与设置.sz",
+     "dir": false
+    },
+    {
+     "name": "11 Dbg-窗口视图与异常过滤.sz",
+     "dir": false
+    },
+    {
+     "name": "12 Dbg-视图分类与视图功能.sz",
+     "dir": false
+    },
+    {
+     "name": "13 Dbg-反汇编窗口显示与操作详解.sz",
+     "dir": false
+    },
+    {
+     "name": "14 Dbg-内存窗口显示与操作详解.sz",
+     "dir": false
+    },
+    {
+     "name": "15 Dbg-断点种类与断点使用技巧.sz",
+     "dir": false
+    },
+    {
+     "name": "16 Dbg-调试与跟踪回溯技巧.sz",
+     "dir": false
+    },
+    {
+     "name": "17 Dbg-数据库的使用与备份.sz",
+     "dir": false
+    },
+    {
+     "name": "18 Dbg-Scylla dump内存.sz",
+     "dir": false
+    },
+    {
+     "name": "19 Dbg-ScyllaHide详解.sz",
+     "dir": false
+    },
+    {
+     "name": "20 IDA-介绍与载入的基本使用.sz",
+     "dir": false
+    },
+    {
+     "name": "21 IDA-界面介绍与函数跳转.sz",
+     "dir": false
+    },
+    {
+     "name": "22 IDA-窗口分类介绍与多种注释（F5一键源码）.sz",
+     "dir": false
+    },
+    {
+     "name": "23 IDA-交叉引用与模糊搜索.sz",
+     "dir": false
+    },
+    {
+     "name": "24 IDA-分析转换与数据库应用.sz",
+     "dir": false
+    },
+    {
+     "name": "25 IDA-实战手撕某游戏反调试保护.sz",
+     "dir": false
+    },
+    {
+     "name": "26 Reclass-编辑结构生成C++代码.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "15. 图形绘制",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 内部外部绘制原理介绍.sz",
+     "dir": false
+    },
+    {
+     "name": "01 GDI-图像窗口初始化创建.sz",
+     "dir": false
+    },
+    {
+     "name": "02 GDI-动态绘制的两种方式及原理.sz",
+     "dir": false
+    },
+    {
+     "name": "03 GDI-利用窗口重绘动态绘制矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "04 GDI-利用画布刷新动态绘制矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "05 GDI-利用笔与笔刷结合绘制花式线条与矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "06 GDI-自定义字体样式与颜色绘制动态文本.sz",
+     "dir": false
+    },
+    {
+     "name": "07 GDI-绘制透明窗口附带穿透属性并隐藏窗口任务栏.sz",
+     "dir": false
+    },
+    {
+     "name": "08 DirectX 系列通用应用介绍与环境配置.sz",
+     "dir": false
+    },
+    {
+     "name": "09 DirectX9 框架与设备初始化.sz",
+     "dir": false
+    },
+    {
+     "name": "10 DirectX9 绘制线条与清空画布.sz",
+     "dir": false
+    },
+    {
+     "name": "11 DirectX9 向量的含义与绘制矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "12 DirectX9 创建字体与绘制样式文本.sz",
+     "dir": false
+    },
+    {
+     "name": "13 DirectX11 交换链设备初始化与释放.sz",
+     "dir": false
+    },
+    {
+     "name": "14 DirectX11 初始化D2D1工厂与深层管道设备.sz",
+     "dir": false
+    },
+    {
+     "name": "15 DirectX11 创建动态文本绘制设备与清空画布.sz",
+     "dir": false
+    },
+    {
+     "name": "16 DirectX11 动态绘制线条与矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "17.  Dear IMGUI 使用介绍.sz",
+     "dir": false
+    },
+    {
+     "name": "18.  Dear IMGUI 环境搭建.sz",
+     "dir": false
+    },
+    {
+     "name": "19.  Dear IMGUI 桌面程序自绘窗口.sz",
+     "dir": false
+    },
+    {
+     "name": "20.  Dear IMGUI 动态链接库自绘窗口.sz",
+     "dir": false
+    },
+    {
+     "name": "21.  Dear IMGUI Demo流程代码详解.sz",
+     "dir": false
+    },
+    {
+     "name": "22.  Dear IMGUI 窗口创建与窗口属性.sz",
+     "dir": false
+    },
+    {
+     "name": "23.  Dear IMGUI 多任务窗口与窗口属性拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "24.  Dear IMGUI 初涉控件创建与调用.sz",
+     "dir": false
+    },
+    {
+     "name": "25. Dear IMGUI 全局字体自定义加载与显示中文.sz",
+     "dir": false
+    },
+    {
+     "name": "26.  Dear IMGUI 字体拓展与内存加载字体.sz",
+     "dir": false
+    },
+    {
+     "name": "27.  Dear IMGUI 多字库内存加载与单控件字体切换.sz",
+     "dir": false
+    },
+    {
+     "name": "28.  Dear IMGUI 探索所有控件全局颜色更改详解.sz",
+     "dir": false
+    },
+    {
+     "name": "29.  Dear IMGUI 单独自定义控件颜色与位置.sz",
+     "dir": false
+    },
+    {
+     "name": "30.  Dear IMGUI 控件详解-Button.sz",
+     "dir": false
+    },
+    {
+     "name": "31.  Dear IMGUI 控件详解-CheckBox.sz",
+     "dir": false
+    },
+    {
+     "name": "32.  Dear IMGUI 控件详解-RadioButton.sz",
+     "dir": false
+    },
+    {
+     "name": "33.  Dear IMGUI 控件详解-Text拓展与HelpMarker.sz",
+     "dir": false
+    },
+    {
+     "name": "34.  Dear IMGUI 控件详解-InPutText拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "35.  Dear IMGUI 控件详解-InPutInt&Flaot拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "36.  Dear IMGUI 利用官方库联动InPutText与String.sz",
+     "dir": false
+    },
+    {
+     "name": "37.  Dear IMGUI 控件详解-SliderInt&Float.sz",
+     "dir": false
+    },
+    {
+     "name": "38.  Dear IMGUI 控件详解-Combo联动自定义设置主题.sz",
+     "dir": false
+    },
+    {
+     "name": "39.  Dear IMGUI 控件详解-Separator&CollapsingHeader管控视图.sz",
+     "dir": false
+    },
+    {
+     "name": "40.  Dear IMGUI 控件详解-TreeNod联合CollapsingHeader.sz",
+     "dir": false
+    },
+    {
+     "name": "41.  Dear IMGUI 控件详解-BeginTabBar窗口拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "42.  Dear IMGUI 控件详解-BginTable表格嵌套.sz",
+     "dir": false
+    },
+    {
+     "name": "43.  Dear IMGUI 源码学习技巧与其他开源库自主学习经验.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "16. 游戏实战-笑傲江湖",
+   "dir": true,
+   "children": [
+    {
+     "name": "0. 调试器详细使用说明.mp4",
+     "dir": false
+    },
+    {
+     "name": "0. 课程前言-游戏安全岗位.xajh",
+     "dir": false
+    },
+    {
+     "name": "0. 笑傲调试问题.mp4",
+     "dir": false
+    },
+    {
+     "name": "1. 技术前言-游戏逆向需要掌握什么技术如何学习.xajh",
+     "dir": false
+    },
+    {
+     "name": "10. DLL注入器-MENU映射远程线程注入.xajh",
+     "dir": false
+    },
+    {
+     "name": "100. 封包工具-封包拦截工具代码框架编写.xajh",
+     "dir": false
+    },
+    {
+     "name": "101. 封包工具-HookBack.xajh",
+     "dir": false
+    },
+    {
+     "name": "102. 封包工具-LoadHook 编写.xajh",
+     "dir": false
+    },
+    {
+     "name": "103. 封包工具-UnLoadHook 编写.xajh",
+     "dir": false
+    },
+    {
+     "name": "104. 封包工具-MFC启用线程发送消息更新UI.xajh",
+     "dir": false
+    },
+    {
+     "name": "105. 封包工具-完善停止拦截与清空封包内容.xajh",
+     "dir": false
+    },
+    {
+     "name": "106. 封包工具-拦截内容自动添加至待发送框.xajh",
+     "dir": false
+    },
+    {
+     "name": "107. 封包工具-待发送内容字符到16进制字节转换算法.xajh",
+     "dir": false
+    },
+    {
+     "name": "108. 封包工具-编写发送封包代码实现工具全自动发送封包.xajh",
+     "dir": false
+    },
+    {
+     "name": "109. 封包工具-遍历结构获取加密calll对象.xajh",
+     "dir": false
+    },
+    {
+     "name": "11. 逆向揭秘-基地址就不会发生变化么.xajh",
+     "dir": false
+    },
+    {
+     "name": "12. 代码封装-信息显示人物血蓝.xajh",
+     "dir": false
+    },
+    {
+     "name": "13. 数据逆向-字符串追溯技巧【人物名称】.xajh",
+     "dir": false
+    },
+    {
+     "name": "14. 代码封装-信息显示人物名称.xajh",
+     "dir": false
+    },
+    {
+     "name": "15. 数据逆向-其他人物结构逆向与内存对齐.xajh",
+     "dir": false
+    },
+    {
+     "name": "16. 基址更新-特征码定位原理.xajh",
+     "dir": false
+    },
+    {
+     "name": "17. 基址更新-获取模块代码段Base&Size.xajh",
+     "dir": false
+    },
+    {
+     "name": "18. 基址更新-基地址ShellCode匹配.xajh",
+     "dir": false
+    },
+    {
+     "name": "19. 数据逆向-背包数据遍历完整分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "2. 逆向前言-游戏结构宏观分析与调试.xajh",
+     "dir": false
+    },
+    {
+     "name": "20. 数据逆向-分析代码获得取物品名方法.xajh",
+     "dir": false
+    },
+    {
+     "name": "21. 代码封装-信息显示背包信息.xajh",
+     "dir": false
+    },
+    {
+     "name": "22. 代码封装-函数调用获取物品信息.xajh",
+     "dir": false
+    },
+    {
+     "name": "23. 函数定位-发包与功能函数的联系.xajh",
+     "dir": false
+    },
+    {
+     "name": "24. 函数定位-封包回溯物品使用call.xajh",
+     "dir": false
+    },
+    {
+     "name": "25. 函数定位-多态虚表定位使用物品call.xajh",
+     "dir": false
+    },
+    {
+     "name": "26. 代码封装-函数调用使用特定物品.xajh",
+     "dir": false
+    },
+    {
+     "name": "27. 函数分析-手动回溯背包整理call.xajh",
+     "dir": false
+    },
+    {
+     "name": "28. 数据逆向-仓库遍历还原正向代码.xajh",
+     "dir": false
+    },
+    {
+     "name": "29. 数据逆向-物品对象转换追溯遍历.xajh",
+     "dir": false
+    },
+    {
+     "name": "3. 数据逆向-人物数据分析与基址追溯CE&Dbg.xajh",
+     "dir": false
+    },
+    {
+     "name": "30. 正向探索-游戏存取函数正向代码还原.xajh",
+     "dir": false
+    },
+    {
+     "name": "31. 函数分析-存放call之拖动存放call.xajh",
+     "dir": false
+    },
+    {
+     "name": "32. 函数分析-存放call之自定义数量存放call.xajh",
+     "dir": false
+    },
+    {
+     "name": "33. 函数分析-存放call之右键智能存放call.xajh",
+     "dir": false
+    },
+    {
+     "name": "34. 数据分析-金钱数量找法解析.xajh",
+     "dir": false
+    },
+    {
+     "name": "35. 代码封装-函数调用自动存储物品.xajh",
+     "dir": false
+    },
+    {
+     "name": "36. 正向剖析-游戏正向仓库流程引出周围遍历突破点.xajh",
+     "dir": false
+    },
+    {
+     "name": "37. 调试技巧-利用VS远程动态调试游戏.xajh",
+     "dir": false
+    },
+    {
+     "name": "38. 数据分析-周围对象遍历循环分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "39. 代码分析-手逆取有效周围对象函数.xajh",
+     "dir": false
+    },
+    {
+     "name": "4. 数据逆向-数据遍历的三种方式.xajh",
+     "dir": false
+    },
+    {
+     "name": "40. 逆向解析-周围遍历追溯流程详细分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "41. 数据分析-所有遍历合集首地址循环分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "42. 代码封装-遍历通用框架之周围遍历封装.xajh",
+     "dir": false
+    },
+    {
+     "name": "43. 函数分析-周围目标选中call追溯调用.xajh",
+     "dir": false
+    },
+    {
+     "name": "44. 函数分析-NPC谈话call追溯调用.xajh",
+     "dir": false
+    },
+    {
+     "name": "45. 函数分析-从窗口类分析NPC服务call.xajh",
+     "dir": false
+    },
+    {
+     "name": "46. 代码封装-自动化NPC谈话选择服务.xajh",
+     "dir": false
+    },
+    {
+     "name": "47. 函数分析-自动寻路CALL原理与找法总结.xajh",
+     "dir": false
+    },
+    {
+     "name": "48. 数据分析-人物与周围对象坐标数据分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "49. 代码封装-信息显示周围对象坐标.xajh",
+     "dir": false
+    },
+    {
+     "name": "5. 代码封装-MFC注入框架.xajh",
+     "dir": false
+    },
+    {
+     "name": "50. 函数分析-坐标定位万能自动寻路call.xajh",
+     "dir": false
+    },
+    {
+     "name": "51. 函数分析-虚表定位万能自动寻路call.xajh",
+     "dir": false
+    },
+    {
+     "name": "52. 函数分析-普攻技能释放call分析定位.xajh",
+     "dir": false
+    },
+    {
+     "name": "53. 函数分析-虚表定位普攻技能释放call.xajh",
+     "dir": false
+    },
+    {
+     "name": "54. 函数分析-组合武学释放与自动攻击.xajh",
+     "dir": false
+    },
+    {
+     "name": "55. 遍历分析-快捷栏与绑定技能遍历.xajh",
+     "dir": false
+    },
+    {
+     "name": "56. 遍历分析-快捷栏遍历内存结构与基址分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "57. 数据分析-从逻辑分析技能CD.xajh",
+     "dir": false
+    },
+    {
+     "name": "58. 数据分析-从逻辑遍历技能释放所有失败情况.xajh",
+     "dir": false
+    },
+    {
+     "name": "59. 数据分析-通过函数返回与堆栈追溯判断技能CD.xajh",
+     "dir": false
+    },
+    {
+     "name": "6. DLL注入器-项目介绍.xajh",
+     "dir": false
+    },
+    {
+     "name": "60. 数据分析-通过技能计数器判断技能CD.xajh",
+     "dir": false
+    },
+    {
+     "name": "61. 遍历分析-技能计数器深入迭代遍历分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "62. 遍历分析-通过HashKey获取对应技能当前冷却时间.xajh",
+     "dir": false
+    },
+    {
+     "name": "63. 数据分析-技能ID回溯获取技能名称.xajh",
+     "dir": false
+    },
+    {
+     "name": "64. 数据分析-周围对象血量分析技巧.xajh",
+     "dir": false
+    },
+    {
+     "name": "65. 数据分析-周围对象阵营区分回溯原理刨析.xajh",
+     "dir": false
+    },
+    {
+     "name": "66. 遍历分析-地面物品对象分析联想.xajh",
+     "dir": false
+    },
+    {
+     "name": "67. 遍历分析-地面物品追溯鼠标基址.xajh",
+     "dir": false
+    },
+    {
+     "name": "68. 遍历分析-哈希回溯地面物品对象遍历.xajh",
+     "dir": false
+    },
+    {
+     "name": "69. 遍历分析-鼠标基址回溯遍历地面与周围对象.xajh",
+     "dir": false
+    },
+    {
+     "name": "7. DLL注入器-界面设计与映射函数绑定.xajh",
+     "dir": false
+    },
+    {
+     "name": "70. 遍历分析-周围对象思路拓展遍历面物品对象.xajh",
+     "dir": false
+    },
+    {
+     "name": "71. 数据分析-地面物品详细信息总结.xajh",
+     "dir": false
+    },
+    {
+     "name": "72. 遍历分析-当前任务结构分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "73. 遍历分析-公有代码回调跳回已接任务流程.xajh",
+     "dir": false
+    },
+    {
+     "name": "74. 遍历分析-取巧获取已接任务数组遍历.xajh",
+     "dir": false
+    },
+    {
+     "name": "75. 遍历分析-根据临时数据追溯任务ID遍历.xajh",
+     "dir": false
+    },
+    {
+     "name": "76. 遍历分析-循环链表遍历已接任务结构.xajh",
+     "dir": false
+    },
+    {
+     "name": "77. 数据分析-任务详情之任务奖励分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "78. 数据分析-任务详情之完成NPC分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "79. 数据分析-任务详情之ID2获取NPC详情.xajh",
+     "dir": false
+    },
+    {
+     "name": "8. DLL注入器-MENU映射进程遍历.xajh",
+     "dir": false
+    },
+    {
+     "name": "80. 数据分析-任务详情之任务目标.xajh",
+     "dir": false
+    },
+    {
+     "name": "81. 数据分析-任务详情之特殊手段遍历所有任务所有详细信息.xajh",
+     "dir": false
+    },
+    {
+     "name": "82. 函数分析-多方向定位回溯任务完成call.xajh",
+     "dir": false
+    },
+    {
+     "name": "83. 遍历分析-可接任务临时数组遍历分析.xajh",
+     "dir": false
+    },
+    {
+     "name": "84. 遍历分析-Hook拦截可接任务遍历与毕业作业布置.xajh",
+     "dir": false
+    },
+    {
+     "name": "85. 遍历分析-调用可接任务填充call完成可接任务遍历.xajh",
+     "dir": false
+    },
+    {
+     "name": "86. 函数分析-完成call联想定位接受call.xajh",
+     "dir": false
+    },
+    {
+     "name": "87. 框架梳理-不同游戏任务模板框架流程梳理.xajh",
+     "dir": false
+    },
+    {
+     "name": "88. 封包分析-游戏封包与协议原理介绍.xajh",
+     "dir": false
+    },
+    {
+     "name": "89. 封包分析-线程发包的种类与判断方法.xajh",
+     "dir": false
+    },
+    {
+     "name": "9. DLL注入器-DBLCLK映射进程模块遍历.xajh",
+     "dir": false
+    },
+    {
+     "name": "90. 封包分析-判断封包是否加密与过滤心跳包.xajh",
+     "dir": false
+    },
+    {
+     "name": "91. 封包分析-解析线程发包流程定位明文封包与加密call.xajh",
+     "dir": false
+    },
+    {
+     "name": "92. 封包分析-线程发包break回溯功能函数.xajh",
+     "dir": false
+    },
+    {
+     "name": "93. 封包分析-封包协议解密分析实现特定功能.xajh",
+     "dir": false
+    },
+    {
+     "name": "94. 封包分析-外部调用加密call对自组封包加密.xajh",
+     "dir": false
+    },
+    {
+     "name": "95. 封包分析-深度分析封包与动态加密key关系.xajh",
+     "dir": false
+    },
+    {
+     "name": "96. 封包分析-分析发包流程主动发包实现功能.xajh",
+     "dir": false
+    },
+    {
+     "name": "97. 封包分析-解析完美封包合法化封包发送实现特定功能.xajh",
+     "dir": false
+    },
+    {
+     "name": "98. 封包工具-梳理封包拦截工具HOOK位置与流程梳理.xajh",
+     "dir": false
+    },
+    {
+     "name": "99. 封包工具-封包拦截工具界面框架编写与功能分析.xajh",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "2. x86Asm",
+   "dir": true,
+   "children": [
+    {
+     "name": "课件",
+     "dir": true,
+     "children": [
+      {
+       "name": "0.1Ferry.exe",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "0.1x86汇编-基本概念 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2进制-进制定义 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3进制-进制运算 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4进制-进制对应关系 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5进制-进制转换(修改) .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6数据-数据宽度 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7数据-有符号数与无符号数 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8数据-整数编码规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9数据-位运算 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0x86汇编-常用工具 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1寄存器-32位寄存器 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2寄存器-16位寄存器 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3寄存器-8位寄存器 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4内存-内存概念 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5内存-内存寻址 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6内存-存储端序 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7指令-汇编指令样式 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8指令-LEA .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9指令-ADD .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0指令-SUB .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1寄存器-标志寄存器 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.2标志位-CF .sz",
+     "dir": false
+    },
+    {
+     "name": "2.3标志位-PF .sz",
+     "dir": false
+    },
+    {
+     "name": "2.4标志位-AF .sz",
+     "dir": false
+    },
+    {
+     "name": "2.5标志位-ZF .sz",
+     "dir": false
+    },
+    {
+     "name": "2.6标志位-SF .sz",
+     "dir": false
+    },
+    {
+     "name": "2.7标志位-OF .sz",
+     "dir": false
+    },
+    {
+     "name": "2.8寄存器-指令指针寄存器 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.9条件比较-CMP_TEST .sz",
+     "dir": false
+    },
+    {
+     "name": "3.0条件跳转-JCC .sz",
+     "dir": false
+    },
+    {
+     "name": "3.1指令-STOSB_STOSW_STOSD .sz",
+     "dir": false
+    },
+    {
+     "name": "3.2指令-MOVSB_MOVSW_MOVSD .sz",
+     "dir": false
+    },
+    {
+     "name": "3.3指令-REP .sz",
+     "dir": false
+    },
+    {
+     "name": "3.4堆栈-堆栈结构 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.5堆栈-PUSH_POP .sz",
+     "dir": false
+    },
+    {
+     "name": "3.6堆栈-CALL_RET .sz",
+     "dir": false
+    },
+    {
+     "name": "3.7汇编-总结 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "3. C语言逆向",
+   "dir": true,
+   "children": [
+    {
+     "name": "课件",
+     "dir": true,
+     "children": [
+      {
+       "name": "0.1C语言逆向课件.exe",
+       "dir": false
+      },
+      {
+       "name": "0.9C嵌套调用课件.exe",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "0.0 基础-课程体系介绍与学习路线 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 函数-汇编眼中的函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 函数-裸函数(无参无返空实现) .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 函数-局部变量的体现 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 函数-裸函数(局部变量定义) .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 函数-返回值如何传递 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 函数-裸函数(接收返回值) .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 函数-分析参数的传递 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 函数-裸函数(读写参数) .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 函数-嵌套调用分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 函数-调用约定(__cdecl) .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 函数-调用约定(__stdcall) .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 函数-调用约定(__fastcall) .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 函数-函数堆栈结构总结 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 函数-堆栈回溯(EBP) .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 函数-堆栈回溯(ESP) .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 变量-局部变量特性 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 变量-全局变量特性(反汇编识别_定位) .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 变量-CE中的体现 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 常量-宏常量(替换规则) .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 常量-const常量(局部与全局常量突破编译器限制) .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1 整型-存储规则_数据宽度 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.2 浮点数-编码规则(IEEE) .sz",
+     "dir": false
+    },
+    {
+     "name": "2.3 浮点数-不精准的浮点数 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.4 浮点数-浮点寄存器_常见指令 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.5 浮点数-浮点数作为参数(参数压栈规则) .sz",
+     "dir": false
+    },
+    {
+     "name": "2.6 浮点数-浮点数作为返回值(ST寄存器结构) .sz",
+     "dir": false
+    },
+    {
+     "name": "2.7 浮点数-CE中查找方案 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.8 字符-ASCII编码规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.9 字符-Unicode编码规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.0 布尔-判断规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.1 类型转换(无符号数) .sz",
+     "dir": false
+    },
+    {
+     "name": "3.2 类型转换(有符号数) .sz",
+     "dir": false
+    },
+    {
+     "name": "3.3 位运算(AND_OR_XOR_NOT) .sz",
+     "dir": false
+    },
+    {
+     "name": "3.4 位运算(SHL_SHR_SAL_SAR) .sz",
+     "dir": false
+    },
+    {
+     "name": "3.5 算术运算(ADD_SUB_INC_DEC_ADC) .sz",
+     "dir": false
+    },
+    {
+     "name": "3.6 算数运算(IMUL_IDIV) .sz",
+     "dir": false
+    },
+    {
+     "name": "3.7 算数运算(前置与后置递增分析) .sz",
+     "dir": false
+    },
+    {
+     "name": "3.8 选择结构-IF-单行IF格式反汇编分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.9 选择结构-IF-多行IF格式反汇编分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.0 选择结构-IF-多条件IF格式反汇编分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.1 选择结构-三目运算符-反汇编分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.2 选择结构-switch(3case反汇编表现) .sz",
+     "dir": false
+    },
+    {
+     "name": "4.3 选择结构-switch(跳转表机制) .sz",
+     "dir": false
+    },
+    {
+     "name": "4.4 选择结构-switch(大小表_索引表) .sz",
+     "dir": false
+    },
+    {
+     "name": "4.5 循环结构-while(流程分析) .sz",
+     "dir": false
+    },
+    {
+     "name": "4.6 循环结构-do...while(流程对比) .sz",
+     "dir": false
+    },
+    {
+     "name": "4.7 循环结构-for(结构体现) .sz",
+     "dir": false
+    },
+    {
+     "name": "4.8 循环结构-Break_continue_goto .sz",
+     "dir": false
+    },
+    {
+     "name": "4.9 数组-数组存储规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.0 数组-数组下标寻址 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.1 数组-数组参数传递 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.2 数组-多维数组内存体现 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.3 数组-多维数组寻址规律 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.4 数组-缓冲区溢出_数组越界 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.5 数组-字符_字符串区别及初始化 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.6 结构体-内存布局_内存对齐 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.7 结构体-结构体数组布局与寻址 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.8 结构体-结构体参数传递规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.9 结构体-typedef .sz",
+     "dir": false
+    },
+    {
+     "name": "6.0 结构体-union存储规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.1 结构体-enum .sz",
+     "dir": false
+    },
+    {
+     "name": "6.2 指针-指针的本质 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.3 指针-多级指针特性 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.4 指针-运算规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.5 指针-数组与指针对应关系 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.6 指针-值传递与地址传递 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.7 指针-结构体指针 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.8 指针-指针数组 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.9 指针-指针函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.0 指针-函数指针 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.1 内存-内存分配_释放 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.2 内存-内存初始化_拷贝 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "4. C++",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0 基础-C++控制台程序 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 基础-C++特效初探 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 基础-标准输入输出流 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 基础-基本数据类型_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 基础-基本数据类型_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 基础-自定义数据类型 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 基础-auto&typeid .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 基础-隐式转换与显示转换 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 基础-ascii_unicode_utf_16_utf_32 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 基础-enum&class .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 基础-namespace .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 基础-using .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 基础-变量作用域 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 基础-string_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 基础-string_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 基础-string_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 基础_string_4 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 运算_算术&赋值运算 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 判断-比较运算符&IF .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 判断-逻辑运算&三目运算 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 判断-switch .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1 判断-c++17特性探究 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.2 循环-for .sz",
+     "dir": false
+    },
+    {
+     "name": "2.3 循环-while&dowhile .sz",
+     "dir": false
+    },
+    {
+     "name": "2.4 数组-c++特性探究 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.5 数组-array .sz",
+     "dir": false
+    },
+    {
+     "name": "2.6 数组-vector .sz",
+     "dir": false
+    },
+    {
+     "name": "2.7 指针-指针特性_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.8 指针-指针特性_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.9 指针-指针特性_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.0 引用-引用特性 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.1 内存-内存管理_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.2 内存-内存管理_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.3 内存-内存管理_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.4 函数-函数特性 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.5 函数-宏函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.6 函数-内联函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.7 函数-函数指针与指针函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.8 函数-回调函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.9 函数-值传递&地址传递 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.0 函数-数组参数传递 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.1 函数-引用参数本质 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.2 函数-函数默认参数 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.3 函数-不定量参数_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.4 函数-不定量参数_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.5 函数-函数重载 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.6 函数-函数模板 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.7 函数-函数总结(学习思路) .sz",
+     "dir": false
+    },
+    {
+     "name": "4.8 进阶-预处理指令 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.9 进阶-预定义宏 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.0 class-面向对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.1 class-权限控制 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.2 class-构造函数&析构函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.3 class-默认&有参&拷贝构造函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.4 class-拷贝构造函数触发机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.5 class-默认构造析构拷贝机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.6 class-深拷贝与浅拷贝 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.7 class-初始化列表 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.8 class-嵌套类对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "5.9 class-静态成员变量 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.0 class-静态成员函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.1 class-内存布局 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.2 class-this指针 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.3 class-class&const .sz",
+     "dir": false
+    },
+    {
+     "name": "6.4 class-友元_全局函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.5 class-友元_类 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.6 class-友元_类成员函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.7 class-运算符重载_类成员函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.8 class-运算符重载_全局函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "6.9 class-运算符重载_左移 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.0 class-运算符重载_递增 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.1 class-运算符重载_赋值 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.2 class-运算符重载_比较 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.3 class-继承特性 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.4 class-继承方式 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.5 class-继承内存布局 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.6 class-继承构造析构机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.7 class-多层继承 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.8 class-多重继承 .sz",
+     "dir": false
+    },
+    {
+     "name": "7.9 class-继承同名处理_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.0 class-继承同名处理_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.1 class-多态触发机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.2 class-多态底层原理 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.3 class-抽象类&纯虚函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.4 class-虚析构函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.5 class-纯虚析构函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.6 文件-文件概念 .sz",
+     "dir": false
+    },
+    {
+     "name": "8.7 文件-文件打开与关闭_C .sz",
+     "dir": false
+    },
+    {
+     "name": "8.8 文件-文件读取与写入_C .sz",
+     "dir": false
+    },
+    {
+     "name": "8.9 文件-文件操作_C++ .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "5. C++逆向",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0 class-类对象内存布局 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 class-类成员内存对齐 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 class-静态成员 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 class-成员寻址 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 class-thiscall调用约定 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 class-thiscall变形体现 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 class-类对象参数分析 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 class-类对象作返回值 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 class-构造函数执行机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 class-析构函数执行机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 class-继承构造析构机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 class-继承内存布局与初始化 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 class-多层继承本质 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 class-多重继承本质 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 class-虚函数地址表 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 class-虚函数初始化 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 class-直接调用与间接调用 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 class-多态实现原理 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 class-函数指针与虚函数 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 class-虚表存储规则 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 class-多重继承下的虚函数机制 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "6. PE",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0 PE-什么是PE文件 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 PE-Pe文件结构 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 HEADER-IMAGE_DOS_HEADER .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 HEADER-文件读入与写出 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 HEADER-DOS_练习 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 HEADER-结构体指针练习 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 HEADER-IMAGE_NT_HEADERS .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 HEADER-IMAGE_FILE_HEADER .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 HEADER-IMAGE_OPTIONAL_HEADER .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 HEADER-IMAGE_SECTION_HEADER .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 BUFFER-FileBufferToImageBuffer_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 BUFFER-FileBufferToImageBuffer_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 BUFFER-FileBufferToImageBuffer_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 BUFFER-代码实现缓存转换_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 BUFFER-代码实现缓存转换_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 RVA-FOA转换_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 RVA-FOA转换_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 IMAGE_DATA_DIRECTORY .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 EXPORT-LIB .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 EXPORT-DLL_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 EXPORT-DLL_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1 EXPORT-DLL_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.2 EXPORT-IMAGE_EXPORT_DIRECTORY_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.3 EXPORT-IMAGE_EXPORT_DIRECTORY_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.4 EXPORT-IMAGE_EXPORT_DIRECTORY_3 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.5 EXPORT-GetExportFunAddByName .sz",
+     "dir": false
+    },
+    {
+     "name": "2.6 EXPORT-GetExportFunAddByOrdinal .sz",
+     "dir": false
+    },
+    {
+     "name": "2.7 IMPORT-IMAGE_IMPORT_DESCRIPTOR .sz",
+     "dir": false
+    },
+    {
+     "name": "2.8 IMPORT-FileBuffer_IAT_INT .sz",
+     "dir": false
+    },
+    {
+     "name": "2.9 IMPORT-ImageBuffer_IAT_INT .sz",
+     "dir": false
+    },
+    {
+     "name": "3.0 IMPORT-GetImportData .sz",
+     "dir": false
+    },
+    {
+     "name": "3.1 RELOCATION .sz",
+     "dir": false
+    },
+    {
+     "name": "3.2 RELOCATION-IMAGE_BASE_RELOCATION .sz",
+     "dir": false
+    },
+    {
+     "name": "3.3 RELOCATION-RepairRelocation .sz",
+     "dir": false
+    },
+    {
+     "name": "3.4 RELOCATION-GetRelEntryData .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "7. Win32",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0 Win32-基本概念及数据类型 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 Win32-API使用及错误处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 Win32-API编码处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 进程-进程的两种状态 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 进程-创建进程 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 进程-结束进程 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 进程-内核层面下的内核对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 进程-遍历进程 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 进程-父进程与子进程 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 进程-进程挂起与恢复 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 进程-跨进程内存读写_1 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 进程-跨进程内存读写_2 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 进程-进程通信_共享内存 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 进程-进程通信_命名管道 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 进程-进程通信_匿名管道 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 进程-进程通信_邮槽 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 对象-内核对象引用计数 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 线程-线程基本概念 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 线程-创建线程 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 线程-线程状态 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 线程-结束线程 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1 线程-线程控制 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.2 线程-遍历线程 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.3 线程-等待对象 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.4 线程控制-CriticalSection .sz",
+     "dir": false
+    },
+    {
+     "name": "2.5 线程控制-Event .sz",
+     "dir": false
+    },
+    {
+     "name": "2.6 线程控制-Semaphore .sz",
+     "dir": false
+    },
+    {
+     "name": "2.7 线程控制-Mutex .sz",
+     "dir": false
+    },
+    {
+     "name": "2.8 线程控制-Mutex拓展 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.9 文件操作-IO设备 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.0 文件操作-打开文件 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.1 文件操作-文件读写 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.2 文件操作-文件遍历 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.3 文件操作-文件目录常规操作 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.4 内存-内存信息 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.5 内存-虚拟内存管理 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.6 内存-内存属性 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.7 内存-修改内存属性 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.8 内存-跨进程内存管理 .sz",
+     "dir": false
+    },
+    {
+     "name": "3.9 内存-内核下的物理地址 .sz",
+     "dir": false
+    },
+    {
+     "name": "4.0 内存-共享内存与写拷贝 .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "8. MFC",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0 窗口-应用程序 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 窗口-消息机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 窗口-WinMain .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 窗口-创建窗口 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 窗口-消息处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 窗口-创建控件 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 窗口-控件消息 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 Dialog-应用程序 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 Dialog-消息回调 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 Dialog-控件处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 窗口控制-遍历窗口&控件 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 窗口控制-查找句柄&进程回调 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 窗口控制-通用操作 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 MFC-框架搭建 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 MFC-消息处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 MFC-框架解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 MFC-绘制窗口 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 MFC-窗口模式 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 MFC-默认退出 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 MFC-字符处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 MFC-文件操作 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1 MFC-文件处理 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.2 MFC-Button .sz",
+     "dir": false
+    },
+    {
+     "name": "2.3 MFC-Radio Button .sz",
+     "dir": false
+    },
+    {
+     "name": "2.4 MFC-Check Box .sz",
+     "dir": false
+    },
+    {
+     "name": "2.5 MFC-Static Text .sz",
+     "dir": false
+    },
+    {
+     "name": "2.6 MFC-Edit Control .sz",
+     "dir": false
+    },
+    {
+     "name": "2.7 MFC-List Control .sz",
+     "dir": false
+    },
+    {
+     "name": "2.8 MFC-Combo Box .sz",
+     "dir": false
+    },
+    {
+     "name": "2.9 MFC-Tab Control .sz",
+     "dir": false
+    },
+    {
+     "name": "3.0 MFC-Menu .sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "9. INJECT",
+   "dir": true,
+   "children": [
+    {
+     "name": "0.0 注入-动态链接库 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.1 注入-注入的本质 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.2 注入-模块映射机制 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.3 注入-远程线程注入模板 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.4 注入-通用释放框架 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.5 注入-远程线程释放实例 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.6 注入-劫持进程注入原理 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.7 注入-构建劫持进程注入 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.8 注入-消息钩子注入原理 .sz",
+     "dir": false
+    },
+    {
+     "name": "0.9 注入-完善消息钩子注入 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.0 注入-UserApc注入原理 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.1 注入-UserApc注入代码 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.2 模块隐藏-LoadLibrary实现原理 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.3 模块隐藏-加载二进制数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.4 模块隐藏-拉伸二进制数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.5 模块隐藏-修复重定位数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.6 模块隐藏-修复导入表数据 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.7 模块隐藏-重载导出表地址 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.8 模块隐藏-抹除特征码信息 .sz",
+     "dir": false
+    },
+    {
+     "name": "1.9 模块隐藏-SegmentRegister .sz",
+     "dir": false
+    },
+    {
+     "name": "2.0 模块隐藏-TEB_PEB_LDR .sz",
+     "dir": false
+    },
+    {
+     "name": "2.1 模块隐藏-RmoveList .sz",
+     "dir": false
+    },
+    {
+     "name": "2.2 注入-劫持线程注入解析 .sz",
+     "dir": false
+    },
+    {
+     "name": "2.3 注入-劫持线程注入框架 .sz",
+     "dir": false
+    },
+    {
+     "name": "Inject.xlsx",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

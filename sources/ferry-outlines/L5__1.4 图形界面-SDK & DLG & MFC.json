@@ -1,0 +1,378 @@
+{
+ "name": "1.4 图形界面-SDK & DLG & MFC",
+ "dir": true,
+ "children": [
+  {
+   "name": "01.0 窗口-图形界面SDK.sz",
+   "dir": false
+  },
+  {
+   "name": "01.1 窗口-应用程序入口函数.sz",
+   "dir": false
+  },
+  {
+   "name": "01.2 窗口-注册窗口类.sz",
+   "dir": false
+  },
+  {
+   "name": "01.3 窗口-创建显示更新窗口.sz",
+   "dir": false
+  },
+  {
+   "name": "01.4 窗口-消息循环与窗口过程.sz",
+   "dir": false
+  },
+  {
+   "name": "01.5 窗口-消息处理机制以及解析.sz",
+   "dir": false
+  },
+  {
+   "name": "01.6 控件-控件类型与消息通知.sz",
+   "dir": false
+  },
+  {
+   "name": "01.7 控件-控件创建以及拦截消息.sz",
+   "dir": false
+  },
+  {
+   "name": "01.8 控件-按钮三种样式以及初始状态.sz",
+   "dir": false
+  },
+  {
+   "name": "01.9 控件-获取并设置检查框状态.sz",
+   "dir": false
+  },
+  {
+   "name": "02.0 控件-单选框特性.sz",
+   "dir": false
+  },
+  {
+   "name": "02.1 控件-位图背景设置.sz",
+   "dir": false
+  },
+  {
+   "name": "02.2 控件-动态调整控件风格.sz",
+   "dir": false
+  },
+  {
+   "name": "02.3 控件-编辑框的常见风格样式.sz",
+   "dir": false
+  },
+  {
+   "name": "02.4 控件-文本内存读写.sz",
+   "dir": false
+  },
+  {
+   "name": "02.5 控件-编辑框消息通知处理.sz",
+   "dir": false
+  },
+  {
+   "name": "02.6 控件-组合框样式区别以及初始控件.sz",
+   "dir": false
+  },
+  {
+   "name": "02.7 控件-表项内容获取与下拉消息.sz",
+   "dir": false
+  },
+  {
+   "name": "02.8 控件-列表框初始以及表项选中状态.sz",
+   "dir": false
+  },
+  {
+   "name": "02.9 窗口-图形界面SDK开发框架.sz",
+   "dir": false
+  },
+  {
+   "name": "03.0 拓展-窗口类注册和管理.sz",
+   "dir": false
+  },
+  {
+   "name": "03.1 拓展-窗口的创建与销毁.sz",
+   "dir": false
+  },
+  {
+   "name": "03.2 拓展-窗口的显示及更新.sz",
+   "dir": false
+  },
+  {
+   "name": "03.3 拓展-窗口属性与文本获取设置.sz",
+   "dir": false
+  },
+  {
+   "name": "03.4 拓展-窗口层次结构与遍历句柄.sz",
+   "dir": false
+  },
+  {
+   "name": "03.5 拓展-窗口状态探测.sz",
+   "dir": false
+  },
+  {
+   "name": "03.6 窗口-WindowsGUI-SDK-DLG.sz",
+   "dir": false
+  },
+  {
+   "name": "03.7 窗口-基于资源文件创建对话框.sz",
+   "dir": false
+  },
+  {
+   "name": "03.8 窗口-模态与非模态对话框特征与实现.sz",
+   "dir": false
+  },
+  {
+   "name": "03.9 窗口-窗口控件属性行为外观设置.sz",
+   "dir": false
+  },
+  {
+   "name": "04.0 控件-按钮(Button).sz",
+   "dir": false
+  },
+  {
+   "name": "04.1 控件-编辑框(Edit).sz",
+   "dir": false
+  },
+  {
+   "name": "04.2 控件-列表框(ListBox).sz",
+   "dir": false
+  },
+  {
+   "name": "04.3 控件-组合框(ComboBox).sz",
+   "dir": false
+  },
+  {
+   "name": "04.4 控件-列表视图(ListView).sz",
+   "dir": false
+  },
+  {
+   "name": "04.5 控件-树形视图(TreeView).sz",
+   "dir": false
+  },
+  {
+   "name": "04.6 控件-通知消息(WM_NOTIFY).sz",
+   "dir": false
+  },
+  {
+   "name": "04.7 控件-进度条(ProgressBar).sz",
+   "dir": false
+  },
+  {
+   "name": "04.8 控件-滑动条(TrackBar).sz",
+   "dir": false
+  },
+  {
+   "name": "04.9 控件-工具栏(ToolBar).sz",
+   "dir": false
+  },
+  {
+   "name": "05.0 控件-文件操作(FileCtrl).sz",
+   "dir": false
+  },
+  {
+   "name": "05.1 控件-状态条(StatusBar).sz",
+   "dir": false
+  },
+  {
+   "name": "05.2 控件-日期时间(DateTimePicker).sz",
+   "dir": false
+  },
+  {
+   "name": "05.3 控件-月历控件(MonthCalendar).sz",
+   "dir": false
+  },
+  {
+   "name": "05.4 控件-IP地址(IPAddress).sz",
+   "dir": false
+  },
+  {
+   "name": "05.5 窗口-动态调整控件大小.sz",
+   "dir": false
+  },
+  {
+   "name": "05.6 窗口-SDK-DLG-MFC.sz",
+   "dir": false
+  },
+  {
+   "name": "06.0 框架-MFC工程项目.sz",
+   "dir": false
+  },
+  {
+   "name": "06.1 框架-MFC搭建环境以及基本框架实现.sz",
+   "dir": false
+  },
+  {
+   "name": "06.2 框架-MFC程序入口-框架解析-代码结构.sz",
+   "dir": false
+  },
+  {
+   "name": "06.3 框架-MFC消息映射处理机制.sz",
+   "dir": false
+  },
+  {
+   "name": "06.4 框架-MDC设备上下文.sz",
+   "dir": false
+  },
+  {
+   "name": "06.5 练习-游戏框架设计.sz",
+   "dir": false
+  },
+  {
+   "name": "06.6 练习-项目结构搭建.sz",
+   "dir": false
+  },
+  {
+   "name": "06.7 练习-游戏窗口载入.sz",
+   "dir": false
+  },
+  {
+   "name": "06.8 练习-游戏主体绘制.sz",
+   "dir": false
+  },
+  {
+   "name": "06.9 练习-窗口修正以及矩阵设计.sz",
+   "dir": false
+  },
+  {
+   "name": "07.0 练习-玩家交互业务处理.sz",
+   "dir": false
+  },
+  {
+   "name": "07.1 练习-内容绘制以及完善游戏功能.sz",
+   "dir": false
+  },
+  {
+   "name": "07.2 练习-胜利校验与平局检测.sz",
+   "dir": false
+  },
+  {
+   "name": "07.3 键鼠-非客户区鼠标消息处理.sz",
+   "dir": false
+  },
+  {
+   "name": "07.4 键鼠-拦截锁定消息.sz",
+   "dir": false
+  },
+  {
+   "name": "07.5 键鼠-捕获鼠标移动焦点.sz",
+   "dir": false
+  },
+  {
+   "name": "07.6 键鼠-键值处理与击键状态.sz",
+   "dir": false
+  },
+  {
+   "name": "07.7 菜单-顶层菜单与弹出子菜单关联.sz",
+   "dir": false
+  },
+  {
+   "name": "07.8 菜单-资源文件设置菜单子项.sz",
+   "dir": false
+  },
+  {
+   "name": "07.9 菜单-弹出式菜单处理.sz",
+   "dir": false
+  },
+  {
+   "name": "08.0 菜单-子项消息处理回调程序.sz",
+   "dir": false
+  },
+  {
+   "name": "08.1 窗口-对话框样式与控件处理.sz",
+   "dir": false
+  },
+  {
+   "name": "08.2 窗口-创建对话框并设置其属性.sz",
+   "dir": false
+  },
+  {
+   "name": "08.3 窗口-配置对话框手写MFC框架.sz",
+   "dir": false
+  },
+  {
+   "name": "08.4 窗口-劫持窗口信息过滤默认结束状态.sz",
+   "dir": false
+  },
+  {
+   "name": "08.5 窗口-控件编辑与设置属性.sz",
+   "dir": false
+  },
+  {
+   "name": "08.6 窗口-控件变量与控件事件.sz",
+   "dir": false
+  },
+  {
+   "name": "08.7 窗口-控件焦点顺序.sz",
+   "dir": false
+  },
+  {
+   "name": "08.8 窗口-模态与非模态对话框初始化.sz",
+   "dir": false
+  },
+  {
+   "name": "08.9 窗口-消息对话框及用户决策处理.sz",
+   "dir": false
+  },
+  {
+   "name": "09.0 窗口-文件对话框及打开保存文件.sz",
+   "dir": false
+  },
+  {
+   "name": "09.1 窗口-字体对话框及设置字体属性.sz",
+   "dir": false
+  },
+  {
+   "name": "09.2 窗口-颜色对话框及获取指定颜色.sz",
+   "dir": false
+  },
+  {
+   "name": "09.3 窗口-属性对话框及向导属性设置.sz",
+   "dir": false
+  },
+  {
+   "name": "09.4 控件-MFC控件通用处理方式.sz",
+   "dir": false
+  },
+  {
+   "name": "09.5 控件-静态文本Static.sz",
+   "dir": false
+  },
+  {
+   "name": "09.6 控件-编辑框EditControl.sz",
+   "dir": false
+  },
+  {
+   "name": "09.7 控件-按钮Button CheckBox RadioBox.sz",
+   "dir": false
+  },
+  {
+   "name": "09.8 控件-列表框ListBox.sz",
+   "dir": false
+  },
+  {
+   "name": "09.9 控件-组合框ComboBox.sz",
+   "dir": false
+  },
+  {
+   "name": "10.0 控件-图片框Picture Control.sz",
+   "dir": false
+  },
+  {
+   "name": "10.1 控件-滑动条Slider Control.sz",
+   "dir": false
+  },
+  {
+   "name": "10.2 控件-进度条Progress Control.sz",
+   "dir": false
+  },
+  {
+   "name": "10.3 控件-列表视图ListView.sz",
+   "dir": false
+  },
+  {
+   "name": "10.4 控件-树形视图TreeView.sz",
+   "dir": false
+  },
+  {
+   "name": "10.5 控件-标签页面TabCtrl.sz",
+   "dir": false
+  }
+ ]
+}

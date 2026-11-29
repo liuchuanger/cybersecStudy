@@ -1,0 +1,575 @@
+{
+ "name": "09. 外挂反外挂-检测解密分析_实战Dxf（更新中）",
+ "dir": true,
+ "children": [
+  {
+   "name": "07. 外挂反外挂-引擎逆向 Unreal Engine",
+   "dir": true,
+   "children": [
+    {
+     "name": "1. Unreal Engine 引擎逆向",
+     "dir": true,
+     "children": [
+      {
+       "name": "00. Unreal Engine 课程前言.mp4",
+       "dir": false
+      },
+      {
+       "name": "01. Unreal Engine 虚幻源代码下载.mp4",
+       "dir": false
+      },
+      {
+       "name": "02. Unreal Engine VsCode下载与安装.mp4",
+       "dir": false
+      },
+      {
+       "name": "03. Unreal Engine 实战项目规划与剥离EAC保护.mp4",
+       "dir": false
+      },
+      {
+       "name": "04. Unreal Engine IDA静态分析游戏调试保护.mp4",
+       "dir": false
+      },
+      {
+       "name": "05. Unreal Engine Imgui绘制过反调试工具框架.mp4",
+       "dir": false
+      },
+      {
+       "name": "06. Unreal Engine 匹配游戏进程信息.mp4",
+       "dir": false
+      },
+      {
+       "name": "07. Unreal Engine 动态获取游戏模块加载基址.mp4",
+       "dir": false
+      },
+      {
+       "name": "08. Unreal Engine 置入ShellCode自动过游戏反调试.mp4",
+       "dir": false
+      },
+      {
+       "name": "09. Unreal Engine 核心类之AActor.mp4",
+       "dir": false
+      },
+      {
+       "name": "10. Unreal Engine 核心数据结构之TArray.mp4",
+       "dir": false
+      },
+      {
+       "name": "11. Unreal Engine 根据数据内存定位Actors.sz",
+       "dir": false
+      },
+      {
+       "name": "12. Unreal Engine 动态分析Actors特性及基址.sz",
+       "dir": false
+      },
+      {
+       "name": "13. Unreal Engine 基于UWorld类定位Actors结构.sz",
+       "dir": false
+      },
+      {
+       "name": "14. Unreal Engine 核心类之Uworld与定位Gworld通用特征.sz",
+       "dir": false
+      },
+      {
+       "name": "15. Unreal Engine 类实例化字符串特征自主定位.sz",
+       "dir": false
+      },
+      {
+       "name": "16. Unreal Engine 多特征定位 SCUM Actors.sz",
+       "dir": false
+      },
+      {
+       "name": "17. Unreal Engine 核心类之Ulevel深入理解.sz",
+       "dir": false
+      },
+      {
+       "name": "18. Unreal Engine 核心类之UObject与反射的关系.sz",
+       "dir": false
+      },
+      {
+       "name": "19. Unreal Engine 虚幻反射原理与虚幻游戏通杀机制.sz",
+       "dir": false
+      },
+      {
+       "name": "20. Unreal Engine UObjectBase结构详解.sz",
+       "dir": false
+      },
+      {
+       "name": "20.1 (补) Unreal Engine UObjectArray相关结构详解.sz",
+       "dir": false
+      },
+      {
+       "name": "21. Unreal Engine UObjectArray特征定位.sz",
+       "dir": false
+      },
+      {
+       "name": "22. Unreal Engine UObjectArray特征魔改分析.sz",
+       "dir": false
+      },
+      {
+       "name": "23. Unreal Engine Global Name Table与FName 详解与分析.sz",
+       "dir": false
+      },
+      {
+       "name": "24. Unreal Engine GName基址 静动态定位.sz",
+       "dir": false
+      },
+      {
+       "name": "25. Unreal Engine GName算法函数定位.sz",
+       "dir": false
+      },
+      {
+       "name": "26. Unreal Engine GName涉及所有结构详解.sz",
+       "dir": false
+      },
+      {
+       "name": "27. Unreal Engine 位字段算法解析取字符串长度.sz",
+       "dir": false
+      },
+      {
+       "name": "28. Unreal Engine GName算法完整解析与验证.sz",
+       "dir": false
+      },
+      {
+       "name": "29. Unreal Engine 类名解析器-Process框架封装.sz",
+       "dir": false
+      },
+      {
+       "name": "30. Unreal Engine 类名解析器-读写与虚幻结构框架封装.sz",
+       "dir": false
+      },
+      {
+       "name": "31. Unreal Engine 类名解析器-GetName算法封装.sz",
+       "dir": false
+      },
+      {
+       "name": "32. Unreal Engine 类名解析器-GetSampleStructs 类样本解析遍历.sz",
+       "dir": false
+      },
+      {
+       "name": "33. Unreal Engine dumper 使用与介绍.sz",
+       "dir": false
+      },
+      {
+       "name": "34. Unreal Engine dumper 工具源码解析 Dump SCUM SDK.sz",
+       "dir": false
+      },
+      {
+       "name": "35. Unreal Engine dumper 解析特征匹配库 Dump 蜀山-初章 SDK.sz",
+       "dir": false
+      },
+      {
+       "name": "36. Unreal Engine 三大角色类的区分与继承链解析.sz",
+       "dir": false
+      },
+      {
+       "name": "37. Unreal Engine 揭秘-周围普通实体对象坐标方法.sz",
+       "dir": false
+      },
+      {
+       "name": "38. Unreal Engine 揭秘-移动对象与实体对象坐标定位区别.sz",
+       "dir": false
+      },
+      {
+       "name": "39. Unreal Engine 揭秘-操控角色指针数组定位与本人坐标分析.sz",
+       "dir": false
+      },
+      {
+       "name": "40. Unreal Engine 揭秘-自写角色类定位与僵尸血量分析.sz",
+       "dir": false
+      },
+      {
+       "name": "41. Unreal Engine 揭秘-周围与本身对象真实名称定位分析.sz",
+       "dir": false
+      },
+      {
+       "name": "42. Unreal Engine 变态功能-针对AActor(包含本人)实现超级加速.sz",
+       "dir": false
+      },
+      {
+       "name": "43 .Unreal Engine 变态功能-针对AActor(包含本人)HOOK校验实现高跳飞天.sz",
+       "dir": false
+      },
+      {
+       "name": "44 .Unreal Engine 碰撞、忽略、重叠属性与事件总结.sz",
+       "dir": false
+      },
+      {
+       "name": "45 .Unreal Engine 变态功能-针对AActor（包含本人）实现穿墙漂移.sz",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "2. Unreal Engine 引擎 FPS游戏 人渣实战",
+     "dir": true,
+     "children": [
+      {
+       "name": "46. 内部绘制-D3D11 HOOK 原理解释与流程详细梳理.sz",
+       "dir": false
+      },
+      {
+       "name": "47. 内部绘制-D3D11 HOOK 环境搭建配置流程.sz",
+       "dir": false
+      },
+      {
+       "name": "48. 内部绘制-创建IDXGISwapChain定位Persent函数地址.sz",
+       "dir": false
+      },
+      {
+       "name": "49. 内部绘制-利用DetoursHookPersent 劫持游戏绘制.sz",
+       "dir": false
+      },
+      {
+       "name": "50. 内部绘制-D3D11 HOOK 跳板挂载IMGUI绘制操作界面.sz",
+       "dir": false
+      },
+      {
+       "name": "51. 内部绘制-HOOK游戏窗口过程函数处理消息并禁用后台鼠标显示.sz",
+       "dir": false
+      },
+      {
+       "name": "52. 内部绘制-HOOK后缓冲区更改函数同步游戏分辨率.sz",
+       "dir": false
+      },
+      {
+       "name": "53. Unreal Engine 基础类数据填充与结构封装.sz",
+       "dir": false
+      },
+      {
+       "name": "54. Unreal Engine 周围对象坐标填充与结构封装.sz",
+       "dir": false
+      },
+      {
+       "name": "55. Unreal Engine 方框绘制流程原理详细解析.sz",
+       "dir": false
+      },
+      {
+       "name": "56. Unreal Engine 利用虚幻引擎内置函数定位矩阵基址.sz",
+       "dir": false
+      },
+      {
+       "name": "57. Unreal Engine 通过矩阵特性定位矩阵特征码通杀所有虚幻游戏矩阵基址.sz",
+       "dir": false
+      },
+      {
+       "name": "58 .Unreal Engine 通过世界坐标转屏幕坐标算法配合矩阵缩放绘制动态方框.sz",
+       "dir": false
+      },
+      {
+       "name": "59. Unreal Engine 构建本人信息结构解析完全适配方框绘制.sz",
+       "dir": false
+      },
+      {
+       "name": "60. Unreal Engine FName 检索全局名称表涉及所有结构封装.sz",
+       "dir": false
+      },
+      {
+       "name": "61. Unreal Engine 封装GName算法绘制敌人文本信息.sz",
+       "dir": false
+      },
+      {
+       "name": "62. Unreal Engine 完善方框绘制并利用欧几里得公式绘制敌人距离.sz",
+       "dir": false
+      },
+      {
+       "name": "63. Unreal Engine SDK分析敌人对象解析关键数据绘制敌人血量.sz",
+       "dir": false
+      },
+      {
+       "name": "64. Unreal Engine 拓展Level 遍历地图中真正的所有对象.sz",
+       "dir": false
+      },
+      {
+       "name": "65. Unreal Engine 利用引擎自带接口函数计算世界转屏幕坐标.sz",
+       "dir": false
+      },
+      {
+       "name": "66. Unreal Engine 分析游戏SDK 定位类型标志位 区分 敌人_僵尸_动物_车辆_武器_物资.sz",
+       "dir": false
+      },
+      {
+       "name": "67. Unreal Engine 源码SDK混合分析修复完整骨骼结构.sz",
+       "dir": false
+      },
+      {
+       "name": "68. Unreal Engine 遍历本人与周围对象骨骼解析骨骼名称.sz",
+       "dir": false
+      },
+      {
+       "name": "69. Unreal Engine 拓展AActor坐标数据与重构坐标相关类.sz",
+       "dir": false
+      },
+      {
+       "name": "70. Unreal Engine 结合源码与动态分析定位骨骼双重矩阵.sz",
+       "dir": false
+      },
+      {
+       "name": "71. Unreal Engine 结合源码与 SDK 分析定位骨骼矩阵转换算法.sz",
+       "dir": false
+      },
+      {
+       "name": "72. Unreal Engine 封装骨骼索引到屏幕坐标函数绘制骨骼下标.sz",
+       "dir": false
+      },
+      {
+       "name": "73. Unreal Engine 根据人物模型骨骼网络绘制人物完整骨骼.sz",
+       "dir": false
+      },
+      {
+       "name": "74. Unreal Engine 修复骨骼拉线问题根据骨骼坐标绘制全适应方框.sz",
+       "dir": false
+      },
+      {
+       "name": "75. Unreal Engine 根据骨骼绘制自适应天线连接方框.sz",
+       "dir": false
+      },
+      {
+       "name": "76. Unreal Engine 根据骨骼绘制自适应动态变色血条.sz",
+       "dir": false
+      },
+      {
+       "name": "77. Unreal Engine SDK与IDA联合定位射线检测函数并详细分析函数参数.sz",
+       "dir": false
+      },
+      {
+       "name": "78. Unreal Engine 根据射线检测函数判断骨骼具体部分是否可视实现漏打.sz",
+       "dir": false
+      },
+      {
+       "name": "79. Unreal Engine 利用SDK定位分析骨骼矩阵获取函数替换自写函数.sz",
+       "dir": false
+      },
+      {
+       "name": "80. Unreal Engine 多种办法修复骨骼闪烁问题.sz",
+       "dir": false
+      },
+      {
+       "name": "81. Unreal Engine 利用SDK转换骨骼相对坐标到世界坐标.sz",
+       "dir": false
+      },
+      {
+       "name": "82. Unreal Engine 自建骨骼数组优化骨骼流程体系.sz",
+       "dir": false
+      },
+      {
+       "name": "83. Unreal Engine 根据自建骨骼数组优化骨骼绘制代码流程解决所有绘制问题.sz",
+       "dir": false
+      },
+      {
+       "name": "84. Unreal Engine 雷达显示与旋转角度算法原理.sz",
+       "dir": false
+      },
+      {
+       "name": "85. Unreal Engine 详解雷达全适应绘制代码流程.sz",
+       "dir": false
+      },
+      {
+       "name": "86. Unreal Engine 内存自瞄原理详解与两种自瞄方式.sz",
+       "dir": false
+      },
+      {
+       "name": "87. Unreal Engine 内存自瞄多段筛选确定自瞄对象.sz",
+       "dir": false
+      },
+      {
+       "name": "88. Unreal Engine 内存自瞄算法代码流程实现.sz",
+       "dir": false
+      },
+      {
+       "name": "89. Unreal Engine 内存自瞄基于内存定位旋转数据修复自瞄.sz",
+       "dir": false
+      },
+      {
+       "name": "90. Unreal Engine 补充无参照定位游戏准星旋转.sz",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "3. Unreal Engine 引擎 FPS游戏 框架实战",
+     "dir": true,
+     "children": [
+      {
+       "name": "01. FPS框架实战-搭建环境与构建FPS项目模板.sz",
+       "dir": false
+      },
+      {
+       "name": "02. FPS框架实战-D3DHOOK与IMGUI初始化.sz",
+       "dir": false
+      },
+      {
+       "name": "03. FPS框架实战-修改窗口回调添加快捷键控制界面显示或隐藏.sz",
+       "dir": false
+      },
+      {
+       "name": "04. FPS框架实战-构建零散结构与Sdk封装数据初始化函数.sz",
+       "dir": false
+      },
+      {
+       "name": "05. FPS框架实战-封装引擎常用接口编写游戏主流程框架.sz",
+       "dir": false
+      },
+      {
+       "name": "06. FPS框架实战-构造主导类初始化构造函数填充骨骼数据.sz",
+       "dir": false
+      },
+      {
+       "name": "07. FPS框架实战-实现核心算法自建筛选列表体系.sz",
+       "dir": false
+      },
+      {
+       "name": "08. FPS框架实战-封装骨骼绘制与绘制距离控制接口.sz",
+       "dir": false
+      },
+      {
+       "name": "09. FPS框架实战-封装菜单界面联合Tab拓展组件显示.sz",
+       "dir": false
+      },
+      {
+       "name": "10. FPS框架实战-构建颜色类配合控件实现用户自定义绘制颜色.sz",
+       "dir": false
+      },
+      {
+       "name": "11. FPS框架实战-设计通用成员函数巧妙绘制敌人方框.sz",
+       "dir": false
+      },
+      {
+       "name": "12. FPS框架实战-集合封装血条信息雷达天线绘制.sz",
+       "dir": false
+      },
+      {
+       "name": "13. FPS框架实战-设计自瞄类编写自瞄对象筛选器.sz",
+       "dir": false
+      },
+      {
+       "name": "14. FPS框架实战-封装内存自瞄函数实现内存自瞄.sz",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "4. Unreal Engine 引擎 FPS游戏 卡拉比丘 实战",
+     "dir": true,
+     "children": [
+      {
+       "name": "【实战拓展】卡拉彼丘- 01. SDKdumper.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 02. 过游戏ACE反作弊保护.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 03. 内存镜像转储注意事项.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 04. Uworld魔改定位与验证.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 05. Gworld基址动态定位追溯.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 06. Gname基址定位与Gwolrd特征定位（科普Gname加密形式）.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 07. 自瞄骨骼偏移问题与其他注意事项避坑.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 08. 舍弃Level基于玩家数组精准遍历对战玩家对象.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 09. 通过SDK定位数据区分敌我阵营标志位.sz",
+       "dir": false
+      },
+      {
+       "name": "【实战拓展】卡拉彼丘- 10. 通过内存追溯与SDK对比定位人物属性集.sz",
+       "dir": false
+      }
+     ]
+    },
+    {
+     "name": "5. Unreal Engine 引擎 FPS游戏 PUBG 实战",
+     "dir": true,
+     "children": []
+    },
+    {
+     "name": "6. Unreal Engine 引擎 FPS游戏 无畏先锋 实战",
+     "dir": true,
+     "children": []
+    },
+    {
+     "name": "7. Unreal Engine 引擎 FPS游戏 最终决战 实战",
+     "dir": true,
+     "children": []
+    },
+    {
+     "name": "UE Dumper 修正.zip",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "01. DNF国服新版-定位人物基址与分析人物变态血蓝.sz",
+   "dir": false
+  },
+  {
+   "name": "02. DNF国服新版-分析人物对象丢失问题利用其他方式获取人物对象.sz",
+   "dir": false
+  },
+  {
+   "name": "03. DNF国服新版-定位人物等级基址.sz",
+   "dir": false
+  },
+  {
+   "name": "04. DNF国服新版-定位人物副本坐标结构与城镇坐标数据.sz",
+   "dir": false
+  },
+  {
+   "name": "05. DNF国服新版-定位人物名称与职业基址.sz",
+   "dir": false
+  },
+  {
+   "name": "06. DNF国服新版-定位疲劳基址分析验证疲劳计算方式.sz",
+   "dir": false
+  },
+  {
+   "name": "07. DNF国服新版-定位完美3S评分基址与偏移.sz",
+   "dir": false
+  },
+  {
+   "name": "08. DNF国服新版-定位人物所处全局状态.sz",
+   "dir": false
+  },
+  {
+   "name": "09. DNF国服新版-多种方式定位更新基址偏移特征码.sz",
+   "dir": false
+  },
+  {
+   "name": "10. DNF国服新版-利用特征码定位关联其他相关数据.sz",
+   "dir": false
+  },
+  {
+   "name": "11. DNF国服新版-利用其他方式定位人物名称关联基础职业&高级职业&所处区域&所处大区.sz",
+   "dir": false
+  },
+  {
+   "name": "12. DNF国服新版-方法one初探地图遍历与分析怪物血量偏移.sz",
+   "dir": false
+  },
+  {
+   "name": "13. DNF国服新版-方法three三探地图遍历与分析怪物坐标偏移.sz",
+   "dir": false
+  },
+  {
+   "name": "14. DNF国服新版-方法two再探地图遍历与分析怪物名称偏移.sz",
+   "dir": false
+  }
+ ]
+}

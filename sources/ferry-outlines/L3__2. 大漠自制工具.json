@@ -1,0 +1,46 @@
+{
+ "name": "2. 大漠自制工具",
+ "dir": true,
+ "children": [
+  {
+   "name": "0.0大漠自制工具介绍.sz",
+   "dir": false
+  },
+  {
+   "name": "0.1页面布局.sz",
+   "dir": false
+  },
+  {
+   "name": "0.2遍历进程实现.sz",
+   "dir": false
+  },
+  {
+   "name": "0.3完善多控件联动.sz",
+   "dir": false
+  },
+  {
+   "name": "0.4大漠初始化以及绑定.sz",
+   "dir": false
+  },
+  {
+   "name": "0.5图色识别.sz",
+   "dir": false
+  },
+  {
+   "name": "0.6文字识别.sz",
+   "dir": false
+  },
+  {
+   "name": "0.7鼠标操作.sz",
+   "dir": false
+  },
+  {
+   "name": "0.8键盘操作.sz",
+   "dir": false
+  },
+  {
+   "name": "0.9绘制操作.sz",
+   "dir": false
+  }
+ ]
+}

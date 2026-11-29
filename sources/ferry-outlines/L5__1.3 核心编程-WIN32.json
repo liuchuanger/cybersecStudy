@@ -1,0 +1,342 @@
+{
+ "name": "1.3 核心编程-WIN32",
+ "dir": true,
+ "children": [
+  {
+   "name": "01.0 前言-WIN32核心编程.sz",
+   "dir": false
+  },
+  {
+   "name": "01.1 前言-WIN32开发介绍.sz",
+   "dir": false
+  },
+  {
+   "name": "01.2 前言-WIN32数据类型.sz",
+   "dir": false
+  },
+  {
+   "name": "01.3 前言-WIN32错误处理.sz",
+   "dir": false
+  },
+  {
+   "name": "01.4 前言-WIN32错误信息.sz",
+   "dir": false
+  },
+  {
+   "name": "01.5 前言-WIN32字符处理.sz",
+   "dir": false
+  },
+  {
+   "name": "01.6 前言-WIN32编码规则.sz",
+   "dir": false
+  },
+  {
+   "name": "01.7 前言-WIN32字符转换.sz",
+   "dir": false
+  },
+  {
+   "name": "01.8 进程-进程与程序的概念.sz",
+   "dir": false
+  },
+  {
+   "name": "01.9 进程-内存布局运行环境.sz",
+   "dir": false
+  },
+  {
+   "name": "02.0 进程-创建运行执行文件.sz",
+   "dir": false
+  },
+  {
+   "name": "02.1 进程-进程启动命令参数.sz",
+   "dir": false
+  },
+  {
+   "name": "02.2 进程-进程创建执行流程.sz",
+   "dir": false
+  },
+  {
+   "name": "02.3 进程-进程结束生命周期.sz",
+   "dir": false
+  },
+  {
+   "name": "02.4 进程-内核对象进程句柄.sz",
+   "dir": false
+  },
+  {
+   "name": "02.5 进程-句柄关联内核对象.sz",
+   "dir": false
+  },
+  {
+   "name": "02.6 进程-句柄定位内核对象.sz",
+   "dir": false
+  },
+  {
+   "name": "02.7 进程-获取自身进程信息.sz",
+   "dir": false
+  },
+  {
+   "name": "02.8 进程-进程快照遍历数据.sz",
+   "dir": false
+  },
+  {
+   "name": "02.9 进程-枚举运行进程信息.sz",
+   "dir": false
+  },
+  {
+   "name": "03.0 进程-进程访问令牌权限.sz",
+   "dir": false
+  },
+  {
+   "name": "03.1 进程-查询系统进程信息.sz",
+   "dir": false
+  },
+  {
+   "name": "03.2 进程-剪切板的复制粘贴.sz",
+   "dir": false
+  },
+  {
+   "name": "03.3 进程-文件映射共享内存.sz",
+   "dir": false
+  },
+  {
+   "name": "03.4 进程-文件映射共享内存.sz",
+   "dir": false
+  },
+  {
+   "name": "03.5 进程-服务进程命名管道.sz",
+   "dir": false
+  },
+  {
+   "name": "03.6 进程-客户进程连接管道.sz",
+   "dir": false
+  },
+  {
+   "name": "03.7 进程-邮槽完成进程通信.sz",
+   "dir": false
+  },
+  {
+   "name": "03.8 内存-跨进程内存修改.sz",
+   "dir": false
+  },
+  {
+   "name": "03.9 内存-进程内存管理.sz",
+   "dir": false
+  },
+  {
+   "name": "04.0 内存-远程内存管理.sz",
+   "dir": false
+  },
+  {
+   "name": "04.1 内存-虚拟内存页面.sz",
+   "dir": false
+  },
+  {
+   "name": "04.2 内存-内存信息查询.sz",
+   "dir": false
+  },
+  {
+   "name": "04.3 内存-进程内存查询.sz",
+   "dir": false
+  },
+  {
+   "name": "04.4 内存-内存属性修改.sz",
+   "dir": false
+  },
+  {
+   "name": "04.5 内存-内存权限校验.sz",
+   "dir": false
+  },
+  {
+   "name": "04.6 内存-堆区内存管理.sz",
+   "dir": false
+  },
+  {
+   "name": "04.7 内存-进程堆区内存.sz",
+   "dir": false
+  },
+  {
+   "name": "04.8 内存-堆区信息管理.sz",
+   "dir": false
+  },
+  {
+   "name": "04.9 内存-遍历堆块内容.sz",
+   "dir": false
+  },
+  {
+   "name": "05.0 线程-线程基本概念.sz",
+   "dir": false
+  },
+  {
+   "name": "05.1 线程-线程与进程的关系.sz",
+   "dir": false
+  },
+  {
+   "name": "05.2 线程-EPROCESS.sz",
+   "dir": false
+  },
+  {
+   "name": "05.3 线程-ETHREAD.sz",
+   "dir": false
+  },
+  {
+   "name": "05.4 线程-线程创建执行.sz",
+   "dir": false
+  },
+  {
+   "name": "05.5 线程-捕获线程状态.sz",
+   "dir": false
+  },
+  {
+   "name": "05.6 线程-等待就绪线程.sz",
+   "dir": false
+  },
+  {
+   "name": "05.7 线程-控制挂起恢复.sz",
+   "dir": false
+  },
+  {
+   "name": "05.8 线程-销毁终止释放.sz",
+   "dir": false
+  },
+  {
+   "name": "05.9 线程-远程线程调用.sz",
+   "dir": false
+  },
+  {
+   "name": "06.0 线程-线程上下文环境.sz",
+   "dir": false
+  },
+  {
+   "name": "06.1 线程-简易进程线程信息.sz",
+   "dir": false
+  },
+  {
+   "name": "06.2 线程-线程的竞态条件.sz",
+   "dir": false
+  },
+  {
+   "name": "06.3 线程-临界区同步执行.sz",
+   "dir": false
+  },
+  {
+   "name": "06.4 线程-互斥体所属权限.sz",
+   "dir": false
+  },
+  {
+   "name": "06.5 线程-临界区与互斥体区别以及死锁处理.sz",
+   "dir": false
+  },
+  {
+   "name": "06.6 线程-死锁环境模拟.sz",
+   "dir": false
+  },
+  {
+   "name": "06.7 线程-死锁权限交接.sz",
+   "dir": false
+  },
+  {
+   "name": "06.8 线程-内核对象跨进程互斥.sz",
+   "dir": false
+  },
+  {
+   "name": "06.9 线程-信号量的计数器机制以及并发特性.sz",
+   "dir": false
+  },
+  {
+   "name": "07.0 线程-多线程并发执行.sz",
+   "dir": false
+  },
+  {
+   "name": "07.1 线程-手动自动重置对象.sz",
+   "dir": false
+  },
+  {
+   "name": "07.2 线程-std-thread.sz",
+   "dir": false
+  },
+  {
+   "name": "07.3 线程-线程优先级调度以及时间碎片.sz",
+   "dir": false
+  },
+  {
+   "name": "07.4 线程-生产者与消费者设计模式.sz",
+   "dir": false
+  },
+  {
+   "name": "07.5 线程-生成与消费框架搭建.sz",
+   "dir": false
+  },
+  {
+   "name": "07.6 线程-生产与消费业务实现.sz",
+   "dir": false
+  },
+  {
+   "name": "07.7 线程-多生成与单消费模式设计.sz",
+   "dir": false
+  },
+  {
+   "name": "07.8 线程-生产者与消费者设计思路.sz",
+   "dir": false
+  },
+  {
+   "name": "07.9 线程-线程池工作集使用.sz",
+   "dir": false
+  },
+  {
+   "name": "08.0 文件-文件目录系统概念.sz",
+   "dir": false
+  },
+  {
+   "name": "08.1 文件-文件创建打开以及读写操作.sz",
+   "dir": false
+  },
+  {
+   "name": "08.2 文件-文件的时间戳以及属性.sz",
+   "dir": false
+  },
+  {
+   "name": "08.3 文件-文件的递归遍历.sz",
+   "dir": false
+  },
+  {
+   "name": "08.4 文件-文件大小-文件类型-完整路径-时间比对.sz",
+   "dir": false
+  },
+  {
+   "name": "08.5 文件-定位文件路径.sz",
+   "dir": false
+  },
+  {
+   "name": "08.6 文件-目录常规操作.sz",
+   "dir": false
+  },
+  {
+   "name": "08.7 文件-绝对路径与相对路径.sz",
+   "dir": false
+  },
+  {
+   "name": "08.8 模块-动态链接库特性.sz",
+   "dir": false
+  },
+  {
+   "name": "08.9 模块-导出未文档化函数使用.sz",
+   "dir": false
+  },
+  {
+   "name": "09.0 模块-动态库的环境配置.sz",
+   "dir": false
+  },
+  {
+   "name": "09.1 模块-数据导出的样式以及错误处理.sz",
+   "dir": false
+  },
+  {
+   "name": "09.2 模块-导入表对接导出数据.sz",
+   "dir": false
+  },
+  {
+   "name": "09.3 模块-模块名称与遍历模块.sz",
+   "dir": false
+  }
+ ]
+}

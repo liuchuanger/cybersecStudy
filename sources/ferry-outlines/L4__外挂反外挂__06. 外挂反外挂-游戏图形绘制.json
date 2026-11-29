@@ -1,0 +1,214 @@
+{
+ "name": "06. 外挂反外挂-游戏图形绘制",
+ "dir": true,
+ "children": [
+  {
+   "name": "01. 图形绘制-GDI",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 内部外部绘制原理介绍.sz",
+     "dir": false
+    },
+    {
+     "name": "01 GDI-图像窗口初始化创建.sz",
+     "dir": false
+    },
+    {
+     "name": "02 GDI-动态绘制的两种方式及原理.sz",
+     "dir": false
+    },
+    {
+     "name": "03 GDI-利用窗口重绘动态绘制矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "04 GDI-利用画布刷新动态绘制矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "05 GDI-利用笔与笔刷结合绘制花式线条与矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "06 GDI-自定义字体样式与颜色绘制动态文本.sz",
+     "dir": false
+    },
+    {
+     "name": "07 GDI-绘制透明窗口附带穿透属性并隐藏窗口任务栏.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "02. 图形绘制-DirectX9",
+   "dir": true,
+   "children": [
+    {
+     "name": "01 DirectX9-框架与设备初始化.sz",
+     "dir": false
+    },
+    {
+     "name": "02 DirectX9-绘制线条与清空画布.sz",
+     "dir": false
+    },
+    {
+     "name": "03 DirectX9-向量的含义与绘制矩形.sz",
+     "dir": false
+    },
+    {
+     "name": "04 DirectX9 创建字体与绘制样式文本.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "03. 图形绘制-DirectX11",
+   "dir": true,
+   "children": [
+    {
+     "name": "00 DirectX 系列通用应用介绍与环境配置.sz",
+     "dir": false
+    },
+    {
+     "name": "01 DirectX11-交换链设备初始化与释放.sz",
+     "dir": false
+    },
+    {
+     "name": "02 DirectX11-初始化D2D1工厂与深层管道设备.sz",
+     "dir": false
+    },
+    {
+     "name": "03 DirectX11 -创建动态文本绘制设备与清空画布.sz",
+     "dir": false
+    },
+    {
+     "name": "04 DirectX11 动态绘制线条与矩形.sz",
+     "dir": false
+    }
+   ]
+  },
+  {
+   "name": "04. 图形绘制-Dear Imgui",
+   "dir": true,
+   "children": [
+    {
+     "name": "00.  Dear IMGUI 使用介绍.sz",
+     "dir": false
+    },
+    {
+     "name": "01.  Dear IMGUI 环境搭建.sz",
+     "dir": false
+    },
+    {
+     "name": "02.  Dear IMGUI 桌面程序自绘窗口.sz",
+     "dir": false
+    },
+    {
+     "name": "03.  Dear IMGUI 动态链接库自绘窗口.sz",
+     "dir": false
+    },
+    {
+     "name": "04.  Dear IMGUI Demo流程代码详解.sz",
+     "dir": false
+    },
+    {
+     "name": "05.  Dear IMGUI 窗口创建与窗口属性.sz",
+     "dir": false
+    },
+    {
+     "name": "06.  Dear IMGUI 多任务窗口与窗口属性拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "07.  Dear IMGUI 初涉控件创建与调用.sz",
+     "dir": false
+    },
+    {
+     "name": "08.  Dear IMGUI 全局字体自定义加载与显示中文.sz",
+     "dir": false
+    },
+    {
+     "name": "09.  Dear IMGUI 字体拓展与内存加载字体.sz",
+     "dir": false
+    },
+    {
+     "name": "10.  Dear IMGUI 多字库内存加载与单控件字体切换.sz",
+     "dir": false
+    },
+    {
+     "name": "11.  Dear IMGUI 探索所有控件全局颜色更改详解.sz",
+     "dir": false
+    },
+    {
+     "name": "12.  Dear IMGUI 单独自定义控件颜色与位置.sz",
+     "dir": false
+    },
+    {
+     "name": "13.  Dear IMGUI 控件详解-Button.sz",
+     "dir": false
+    },
+    {
+     "name": "14.  Dear IMGUI 控件详解-CheckBox.sz",
+     "dir": false
+    },
+    {
+     "name": "15.  Dear IMGUI 控件详解-RadioButton.sz",
+     "dir": false
+    },
+    {
+     "name": "16.  Dear IMGUI 控件详解-Text拓展与HelpMarker.sz",
+     "dir": false
+    },
+    {
+     "name": "17.  Dear IMGUI 控件详解-InPutText拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "18.  Dear IMGUI 控件详解-InPutInt&Flaot拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "19.  Dear IMGUI 利用官方库联动InPutText与String.sz",
+     "dir": false
+    },
+    {
+     "name": "20.  Dear IMGUI 控件详解-SliderInt&Float.sz",
+     "dir": false
+    },
+    {
+     "name": "21.  Dear IMGUI 控件详解-Combo联动自定义设置主题.sz",
+     "dir": false
+    },
+    {
+     "name": "22.  Dear IMGUI 控件详解-Separator&CollapsingHeader管控视图.sz",
+     "dir": false
+    },
+    {
+     "name": "23.  Dear IMGUI 控件详解-TreeNod联合CollapsingHeader.sz",
+     "dir": false
+    },
+    {
+     "name": "24.  Dear IMGUI 控件详解-BeginTabBar窗口拓展.sz",
+     "dir": false
+    },
+    {
+     "name": "25.  Dear IMGUI 控件详解-BginTable表格嵌套.sz",
+     "dir": false
+    },
+    {
+     "name": "26.  Dear IMGUI 源码学习技巧与其他开源库自主学习经验.sz",
+     "dir": false
+    },
+    {
+     "name": "imgui-docking.zip",
+     "dir": false
+    },
+    {
+     "name": "imgui-Flags.txt",
+     "dir": false
+    }
+   ]
+  }
+ ]
+}

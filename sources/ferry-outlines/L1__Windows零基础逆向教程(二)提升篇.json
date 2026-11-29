@@ -1,0 +1,1038 @@
+{
+ "name": "Windows零基础逆向教程(二)提升篇",
+ "dir": true,
+ "children": [
+  {
+   "name": "01.0_前言-逆向工程提升篇前置知识.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.1_前言-逆向工程提升篇学习路线_1.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.2_前言-逆向工程提升篇学习路线_2.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.3_前言-PE文件结构与工具解析使用 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "01.4_前言-十六进制数据分析工具开发.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.5_格式-PE文件结构文件与内存状态 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "01.6_格式-PE文件二进制对比工具_1.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.7_格式-PE文件二进制对比工具_2 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "01.8_格式-PE文件二进制对比工具_3.mp4",
+   "dir": false
+  },
+  {
+   "name": "01.9_格式-PE文件头和节表结构.mp4",
+   "dir": false
+  },
+  {
+   "name": "02.0_格式-PE文件加载修复过程 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.1_DOS-DOS_HEADER成员解析内存布局及DOS [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.2_DOS-PE程序启动校验测试及非核心成员字段覆盖探测 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.3_NT-IMAGE_NT_HEADER定位与成员组成 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.4_NT-IMAGE_FILE_HEADER成员解析与字段 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.5_解析框架-PE解析工具控制台初始化.mp4",
+   "dir": false
+  },
+  {
+   "name": "02.6_解析框架-用户指令格式化处理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.7_解析框架-数据交互回调执行框架.mp4",
+   "dir": false
+  },
+  {
+   "name": "02.8_解析框架-文件二进制数据写入 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "02.9_解析框架-DOS&NT头代码定位与计算校验 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "03.0_解析框架-节区定位以及健壮性测试 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "03.1_解析框架-DOS头成员数据信息展示.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.2_NT-NT_FILE头成员字段属性探测 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "03.3_NT-MAGIC_LINKERVER_SIZE_FOR [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "03.4_NT-IMAGEBASE_RVA_VA_FOA_OEP.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.5_NT-ALIGNMENT.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.6_NT-SIZEOFIMAGE_&_HEADER.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.7_NT-CheckSum计算方式代码实现与API校验.mp4",
+   "dir": false
+  },
+  {
+   "name": "03.8_NT-SubSystem_FileAttribute [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "03.9_NT-DataDirectory.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.0_NT-FILE头解析与数据拓展 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "04.1_NT-数据位集合判断.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.2_NT-OPTIONAL头定位与解析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "04.3_NT-OPTIONAL数据拓展与值判断 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "04.4_NT-PE头盲写图解内存布局 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "04.5_SECTION-数据定位与成员解析.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.6_SECTION-二进制数据分析与节区对齐的影响.mp4",
+   "dir": false
+  },
+  {
+   "name": "04.7_SECTION-全局数据文件状态二进制定位与修改 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "04.8_SECTION-RVA_TO_FOA_内存未对齐情况下 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "04.9_SECTION-RVA_TO_FOA_代码转换实现.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.0_SECTION-RVA_TO_FOA_用户交互策略.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.1_SECTION-进程转换与核心成员关联.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.2_SECTION-SECTION节区属性遍历与属性获取.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.3_SECTION-SECTION节区内存保护探测 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "05.4_SECTION-PE文件二进制存储布局与空间对齐.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.5_SECTION-PE文件状态缓存转换对比拉伸过程 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "05.6_EXPORT-自身函数库函数三方函数反汇编调用区别.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.7_EXPORT-动态链接库的开发与导出方式 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "05.8_EXPORT-模块加载本质及导出函数使用.mp4",
+   "dir": false
+  },
+  {
+   "name": "05.9_EXPORT-导出表数据文件二进制定位.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.0_EXPORT-导出表数据字段初探.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.1_EXPORT-导出函数地址表特征与遍历.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.2_EXPORT-导出函数名称表二层转换以及RVA测试 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "06.3_EXPORT-函数地址名称序号表的数据联动.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.4_EXPORT-GetProcAddr实现原理与执行规则.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.5_EXPORT-导出表结构代码定位与解析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "06.6_EXPORT-地址表函数名称序号表顺序关联输出.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.7_EXPORT-函数名称序号回溯函数执行地址.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.8_EXPORT-导出数据用户交互框架完善.mp4",
+   "dir": false
+  },
+  {
+   "name": "06.9_EXPORT-导出表数据移动替换思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.0_EXPORT-导出表安全攻防常见实例 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "07.1_IMPORT-API执行地址表文件转储定位拆解 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "07.2_IMPORT-导入表文件定位与数据特征探测.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.3_IMPORT-导入名称地址表特性与使用场景.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.4_IMPORT-IAT_INT表文件数据关联以及序号名称 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "07.5_IMPORT-IAT_INT内存状态下的数据关联.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.6_IMPORT-导入地址表内存修复过程及导出表联系.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.7_IMPORT-导入表数据代码定位遍历解析.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.8_RELOCATION-PE文件加载修复导入地址过程.mp4",
+   "dir": false
+  },
+  {
+   "name": "07.9_RELOCATION-全局数据赋值反汇编指令特性.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.0_RELOCATION-全局数据操作二进制数据动态修复 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "08.1_RELOCATION-重定位数据文件内存差值计算公式.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.2_RELOCATION-重定位表文件数据特征描述.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.3_RELOCATION-重定位块的步长以及待修复元素个数.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.4_RELOCATION-待修复数据文件与内存对比及修复原.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.5_RELOCATION-模拟重定位项目内存修复过程及计算.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.6_RELOCATION-代码定位遍历重定位块及项目数据内.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.7_无模块加载-无模块实现思路及加载修复过程.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.8_无模块加载-文件缓存转换为内存缓存.mp4",
+   "dir": false
+  },
+  {
+   "name": "08.9_无模块加载-内存映像写会文件状态并修正大小.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.0_无模块加载-内存状态转储写回文件数据.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.1_无模块加载-无模块用户交互与框架搭建.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.2_无模块加载-模块自加载流程构建梳理.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.3_无模块加载-导入表定位及INT丢失情况处理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "09.4_无模块加载-导入地址表动态加载修复实现 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "09.5_无模块加载-待修复重定项数据定位及修正匹配.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.6_无模块加载-导出函数名称序号定位内存地址.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.7_无模块加载-无模块加载数据初始测试.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.8_无模块加载-无模块导出函数用户交互实现.mp4",
+   "dir": false
+  },
+  {
+   "name": "09.9_无模块加载-无模块框架流程测试与函数隐藏调用.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.0_无模块加载-无模块自身内存加载动态链接库框架完结.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.1_模块隐藏-反射式注入动态链接库模块思路 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.2_模块隐藏-系统核心DLL内存属性探测.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.3_模块隐藏-私有映射映像内存申请与属性 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.4_模块隐藏-线性地址与物理地址转换及值写回判定 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.5_模块隐藏-共享内存本质及系统DLL页共享写拷贝.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.6_模块隐藏-核心动态链接库共享与写拷贝保护基址.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.7_模块隐藏-模块反射注入交互框架构建 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "10.8_模块隐藏-注入目标进程遍历定位.mp4",
+   "dir": false
+  },
+  {
+   "name": "10.9_模块隐藏-PE结构与转储数据封装 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.0_模块隐藏-simple映像转换 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.1_模块隐藏-跨进程二进制数据交互操作 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.2_模块隐藏-远程读写修正RelocationEntry.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.3_模块隐藏-远程线程执行规则与地址限制.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.4_模块隐藏-跨进程内存交互与线程执行体准备 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.5_模块隐藏-远程SHELLCODE定位模块基址数据 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.6_模块隐藏-导入表修正远程框架搭建 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.7_模块隐藏-远程线程多参传递原理与数据定位 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "11.8_模块隐藏-动态获取跨进程目标IMP数据.mp4",
+   "dir": false
+  },
+  {
+   "name": "11.9_模块隐藏-导入地址表数据实时获取并修正写入.mp4",
+   "dir": false
+  },
+  {
+   "name": "12.0_模块隐藏-DllMain函数执行与参数解析.mp4",
+   "dir": false
+  },
+  {
+   "name": "12.1_模块隐藏-远程执行入口点与案例完结 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "12.2_RESOURCE-DirDesc成员及对应学习路线.mp4",
+   "dir": false
+  },
+  {
+   "name": "12.3_RESOURCE-GUISdk编写及特征对比.mp4",
+   "dir": false
+  },
+  {
+   "name": "12.4_RESOURCE-资源文件的使用和二进制数据比对.mp4",
+   "dir": false
+  },
+  {
+   "name": "12.5_RESOURCE-资源数据存储格式与数据管理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "12.6_RESOURCE-资源结构层级内存布局与嵌套对应关系.mp4",
+   "dir": false
+  },
+  {
+   "name": "12.7_RESOURCE-资源数据项目文件定位流程与层级架构对.mp4",
+   "dir": false
+  },
+  {
+   "name": "12.8_RESOURCE-资源数据目录管理图解内存布局 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "12.9_RESOURCE-资源数据代码解析_1.mp4",
+   "dir": false
+  },
+  {
+   "name": "13.0_RESOURCE-资源数据代码解析_2 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "13.1_RESOURCE-递归遍历资源目录ID项目内容.mp4",
+   "dir": false
+  },
+  {
+   "name": "13.2_RESOURCE-资源数据项目文件内存定位.mp4",
+   "dir": false
+  },
+  {
+   "name": "13.3_RESOURCE-ICO图标数据存储与结构组成 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "13.4_图标数据-应用程序图标资源提取PE方式思路 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "13.5_图标数据-图标数据与图标组关联及图标文件存储格式.mp4",
+   "dir": false
+  },
+  {
+   "name": "13.6_图标数据-项目工程数据管理框架搭建.mp4",
+   "dir": false
+  },
+  {
+   "name": "13.7_图标数据-图标组定位流程及函数流程 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "13.8_图标数据-RT_GROUP_ICON图标组数据ID提取.mp4",
+   "dir": false
+  },
+  {
+   "name": "13.9_图标数据-图标组数据与图标属性对应联系 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "14.0_图标数据-资源类型控件ID动态查找相关数据.mp4",
+   "dir": false
+  },
+  {
+   "name": "14.1_图标数据-图标组结构_&_图标数据与文件关联 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "14.2_图标数据-图标文件转储数据结构规化 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "14.3_图标数据-数据提取与格式输出 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "14.4_图标数据-PE程序图标资源提取完结.mp4",
+   "dir": false
+  },
+  {
+   "name": "14.5_EXCEPTION-异常触发与不同架构下处理机制 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "14.6_EXCEPTION-SEH_STACK_RUNTIME [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "14.7_EXCEPTION-SEH_调用实例与框架实现.mp4",
+   "dir": false
+  },
+  {
+   "name": "14.8_EXCEPTION-SEH_异常过滤表达式拓展及异常处.mp4",
+   "dir": false
+  },
+  {
+   "name": "14.9_EXCEPTION-SEH_异常结构基于堆栈填充论证 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.0_EXCEPTION-TEB_PEB_EXCEPTION [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.1_EXCEPTION-KernelKiDispatchE [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.2_EXCEPTION-SEH_异常链表定位与遍历节点数据 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.3_EXCEPTION-SEH_汇编实现异常链表挂载并拦截.mp4",
+   "dir": false
+  },
+  {
+   "name": "15.4_EXCEPTION-SEH_Node_Handler.mp4",
+   "dir": false
+  },
+  {
+   "name": "15.5_EXCEPTION-SEH_X86_异常tryleve.mp4",
+   "dir": false
+  },
+  {
+   "name": "15.6_EXCEPTION-SEH_X86_异常底层实现派遣原 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.7_EXCEPTION-SEH_X64_异常数据目录项结构 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.8_EXCEPTION-SEH_X64_PE结构拓展变化内 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "15.9_EXCEPTION-SEH_X64_异常结构RUNTI.mp4",
+   "dir": false
+  },
+  {
+   "name": "16.0_EXCEPTION-SEH_X64_UNWIND_IN.mp4",
+   "dir": false
+  },
+  {
+   "name": "16.1_EXCEPTION-SEH_X64_UNWIND_CO [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "16.2_EXCEPTION-SEH_X64_异常数据表全过程解 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "16.3_EXCEPTION-代码定位及数据RUNTIME_FU.mp4",
+   "dir": false
+  },
+  {
+   "name": "16.4_EXCEPTION-UNWIND_INFO数据递进及U.mp4",
+   "dir": false
+  },
+  {
+   "name": "16.5_EXCEPTION-C_SPEC_HANDLER函数定.mp4",
+   "dir": false
+  },
+  {
+   "name": "16.6_SECURITY-安全属性证书及存在含义 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "16.7_SECURITY-特殊的相对地址及存储方式.mp4",
+   "dir": false
+  },
+  {
+   "name": "16.8_SECURITY-模块证书定位及解析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "16.9_DEBUG-调试信息PDB文件基于调试器下的符号展现.mp4",
+   "dir": false
+  },
+  {
+   "name": "17.0_DEBUG-调试信息数据目录结构数组.mp4",
+   "dir": false
+  },
+  {
+   "name": "17.1_DEBUG-二进制数据解析调试目录内容.mp4",
+   "dir": false
+  },
+  {
+   "name": "17.2_DEBUG-调试信息类型检测与指向结构.mp4",
+   "dir": false
+  },
+  {
+   "name": "17.3_DEBUG-代码解析调试目录项目内容 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "17.4_DEBUG-PDB符号文件结构及流目录数据定位.mp4",
+   "dir": false
+  },
+  {
+   "name": "17.5_DEBUG-DIA_SDK项目工程配置.mp4",
+   "dir": false
+  },
+  {
+   "name": "17.6_DEBUG-数据源初始化及符号获取 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "17.7_DEBUG-交互框架及符号解析流程 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "17.8_DEBUG-公共符号数据遍历获取 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "17.9_DEBUG-PDB函数符号信息 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "18.0_DEBUG-变量名称存储位域类型大小解析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "18.1_DEBUG-变量层级递归回溯符号信息 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "18.2_DEBUG-数据类型源码级定义解析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "18.3_DEBUG-枚举类型双重结构定位 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "18.4_DEBUG-类信息符号成员函数变量基类区别.mp4",
+   "dir": false
+  },
+  {
+   "name": "18.5_DEBUG-类成员变量属性符号存储格式 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "18.6_DEBUG-函数基本符号信息获取.mp4",
+   "dir": false
+  },
+  {
+   "name": "18.7_DEBUG-PDB符号静态解析完结..mp4",
+   "dir": false
+  },
+  {
+   "name": "18.8_TLS-线程创建原理及主线程与子线程.mp4",
+   "dir": false
+  },
+  {
+   "name": "18.9_TLS-线程切换调度机制及数据丢失原因.mp4",
+   "dir": false
+  },
+  {
+   "name": "19.0_TLS-线程数据同步互斥及死锁处理释放权限.mp4",
+   "dir": false
+  },
+  {
+   "name": "19.1_TLS-线程局部存储静态实现与TEB定位TLS指针查询.mp4",
+   "dir": false
+  },
+  {
+   "name": "19.2_TLS-动态调用TLS机制及内存管理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "19.3_TLS-TLS_SLOTS_INDEX.mp4",
+   "dir": false
+  },
+  {
+   "name": "19.4_TLS-多线程抢占式框架搭建及数据管理维护系统.mp4",
+   "dir": false
+  },
+  {
+   "name": "19.5_TLS-线程局部存储数据分配及线程启动管理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "19.6_TLS-初始化任务队列及信号释放 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "19.7_TLS-线程内部任务接管与抢占式流程.mp4",
+   "dir": false
+  },
+  {
+   "name": "19.8_TLS-线程局部存储数据初始化及清理.mp4",
+   "dir": false
+  },
+  {
+   "name": "19.9_TLS-线程运行日志对接报告缓存.mp4",
+   "dir": false
+  },
+  {
+   "name": "20.0_TLS-多线程抢占式同步互斥及数据日志信息局部存储管理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "20.1_TLS-TLS动态与静态区别及回调函数原型 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "20.2_TLS-函数地址表与回调注册机制 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "20.3_TLS-线程局部存储代码定位解析及回调过滤 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "20.4_DRAW-PE结构存储结构布局图解及成员关联.mp4",
+   "dir": false
+  },
+  {
+   "name": "20.5_DRAW-导出导出数据关联及结构布局图解 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "20.6_DRAW-数据目录项结构存储样式.mp4",
+   "dir": false
+  },
+  {
+   "name": "20.7_LOAD-PE文件加载基本原理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "20.8_LOAD-加载风险评估与攻击策略 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "20.9_LOAD-自写开源框架解析及项目补丁.mp4",
+   "dir": false
+  },
+  {
+   "name": "21.0_LOAD-风险报告评估方式及检测手法.mp4",
+   "dir": false
+  },
+  {
+   "name": "21.1_LOAD-HEADER&SECTION恶意处理 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "21.2_LOAD-导入数据敏感资源匹配及数据隐藏.mp4",
+   "dir": false
+  },
+  {
+   "name": "21.3_LOAD-导出数据转发与移动手动补丁.mp4",
+   "dir": false
+  },
+  {
+   "name": "21.4_LOAD-数据解析风险记录日志报告汇总 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "21.5_MODIFIER-PE结构动态变形重组技术框架演示.mp4",
+   "dir": false
+  },
+  {
+   "name": "21.6_MODIFIER-基本交互与二进制数据转储框架.mp4",
+   "dir": false
+  },
+  {
+   "name": "21.7_MODIFIER-删除DOS存根并移动头加节表数据.mp4",
+   "dir": false
+  },
+  {
+   "name": "21.8_MODIFIER-新增节图解流程与影响成员字段.mp4",
+   "dir": false
+  },
+  {
+   "name": "21.9_MODIFIER-新增节对应字段修正与计算公式 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "22.0_MODIFIER-合并所有节区隐藏数据区间.mp4",
+   "dir": false
+  },
+  {
+   "name": "22.1_MODIFIER-扩大最后一个节区并修正内存状态 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "22.2_MODIFIER-移动导出表结构及三重表对应二级映射关.mp4",
+   "dir": false
+  },
+  {
+   "name": "22.3_MODIFIER-导出表数据扩容空间计算公式.mp4",
+   "dir": false
+  },
+  {
+   "name": "22.4_MODIFIER-导出数据动态存储内容修正.mp4",
+   "dir": false
+  },
+  {
+   "name": "22.5_MODIFIER-动态调试地址计算与对齐公式判断.mp4",
+   "dir": false
+  },
+  {
+   "name": "22.6_MODIFIER-导入表移动方式及数据计算.mp4",
+   "dir": false
+  },
+  {
+   "name": "22.7_MODIFIER-移动导入地址表全局影响及修复思路.mp4",
+   "dir": false
+  },
+  {
+   "name": "22.8_MODIFIER-导入表数组及导入名称数据计算.mp4",
+   "dir": false
+  },
+  {
+   "name": "22.9_MODIFIER-导入名称表与地址表映射关系及序号名称 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "23.0_MODIFIER-IAT与INT新老拷贝对应布局及数据.mp4",
+   "dir": false
+  },
+  {
+   "name": "23.1_MODIFIER-导入地址表引用修复过程及硬编码匹配 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "23.2_MODIFIER-程序入口点修改万能公式.mp4",
+   "dir": false
+  },
+  {
+   "name": "23.3_MODIFIER-二进制补丁构建SHELLCODE篡改.mp4",
+   "dir": false
+  },
+  {
+   "name": "23.4_MODIFIER-动态SHELLCODE重定向数据实现 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "23.5_MODIFIER-编译器生成代码体积优化策略.mp4",
+   "dir": false
+  },
+  {
+   "name": "23.6_MODIFIER-SHELLCODE框架思路及数据引用.mp4",
+   "dir": false
+  },
+  {
+   "name": "23.7_MODIFIER-LDR_DATA_TABLE_ENT [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "23.8_MODIFIER-线程及进程环境块信息定位模块基址.mp4",
+   "dir": false
+  },
+  {
+   "name": "23.9_MODIFIER-通用函数模板匹配定位导出地址 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "24.0_MODIFIER-无依赖集成SHELLCODE环境搭建 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "24.1_MODIFIER-硬编码数据提取及调用测试 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "24.2_MODIFIER-远程shellcode注入执行轻量级.mp4",
+   "dir": false
+  },
+  {
+   "name": "24.3_项目实战-DBG&CE实现原理与框架浅析 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "24.4_项目实战-项目框架环境搭建_DEFINE.mp4",
+   "dir": false
+  },
+  {
+   "name": "24.5_项目实战-项目框架环境搭建_STRUCT_ENUM_G.mp4",
+   "dir": false
+  },
+  {
+   "name": "24.6_项目实战-项目框架环境搭建_OEP与用户交互及数据显示.mp4",
+   "dir": false
+  },
+  {
+   "name": "24.7_项目实战-进程列表信息实现 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "24.8_项目实战-附加进程实现 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "24.9_项目实战-加载模块数据及内存区间.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.0_项目实战-模块信息遍历显示.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.1_项目实战-内存区间信息扫描探测.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.2_项目实战-首次扫描区间限定及类型处理.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.3_项目实战-搜索类型数据初始化及页面数量计算.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.4_项目实战-搜索框架数据导入及算法优化执行效率策略.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.5_项目实战-数据通配模板及扫描结果写回.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.6_项目实战-扫搜进度条百分比同步显示技巧.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.7_项目实战-数据模块信息过滤与显示流程对接.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.8_项目实战-扫描结果数据临时显示完善.mp4",
+   "dir": false
+  },
+  {
+   "name": "25.9_项目实战-全部结果页面处理及开发常见计算样式.mp4",
+   "dir": false
+  },
+  {
+   "name": "26.0_项目实战-控制台数据翻页功能实现及跳转执行.mp4",
+   "dir": false
+  },
+  {
+   "name": "26.1_项目实战-再次扫描思路及实现执行流程 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "26.2_项目实战-CE初次扫描-二次扫描-数据匹配显示功能完结 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "26.3_项目实战-结果数据修改模板生成.mp4",
+   "dir": false
+  },
+  {
+   "name": "26.4_项目实战-自写CE修改扫描器完结.mp4",
+   "dir": false
+  },
+  {
+   "name": "26.5_路线规划-Windows平台开发篇学习路线 [itjc8.com].mp4",
+   "dir": false
+  },
+  {
+   "name": "26.6_路线规划-Windows逆向工程刚需体系掌握.mp4",
+   "dir": false
+  },
+  {
+   "name": "26.7_路线规划-Windows攻防篇前置引导 [itjc8.com].mp4",
+   "dir": false
+  }
+ ]
+}

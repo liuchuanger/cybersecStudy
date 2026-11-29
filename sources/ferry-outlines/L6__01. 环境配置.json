@@ -1,0 +1,34 @@
+{
+ "name": "01. 环境配置",
+ "dir": true,
+ "children": [
+  {
+   "name": "1.0 环境搭建-Visual Studio & SDK & WDK  .sz",
+   "dir": false
+  },
+  {
+   "name": "1.1 环境搭建-驱动环境部署 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.2 环境搭建-虚拟机配置 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.3 环境搭建-双机内核调试 .sz",
+   "dir": false
+  },
+  {
+   "name": "1.4 环境搭建-Source Ingisht & WRK .sz",
+   "dir": false
+  },
+  {
+   "name": "1.5 环境搭建-IDA & PDB .sz",
+   "dir": false
+  },
+  {
+   "name": "1.6 环境搭建-VMware & VC6.0++ .sz",
+   "dir": false
+  }
+ ]
+}

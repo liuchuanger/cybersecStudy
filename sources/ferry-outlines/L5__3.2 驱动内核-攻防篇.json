@@ -1,0 +1,226 @@
+{
+ "name": "3.2 驱动内核-攻防篇",
+ "dir": true,
+ "children": [
+  {
+   "name": "01.0 前言-Windows内核攻防篇前置要求 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.1 前言-工具链与通用项目基础库 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.2 前言-攻防项目路线与内容要求 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.3 特征码引擎-项目工程框架初始化 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.4 特征码引擎-特征码解析思路与转换结构 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.5 特征码引擎-系统模块信息获取 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.6 特征码引擎-内核模块数据提取 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.7 特征码引擎-特征码数据解析与转换 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.8 特征码引擎-通配符匹配技巧 .sz",
+   "dir": false
+  },
+  {
+   "name": "01.9 特征码引擎-SSDT&SHADOW定位 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.0 特征码引擎-代码执行模拟定位测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.1 特征码引擎-SSDT&SHADOW函数获取 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.2 特征码引擎-SHADOWSSDT数据解析方式 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.3 特征码引擎-LDE反汇编引擎解析器 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.4 特征码引擎-内核PDB符合信息 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.5 无模块驱动-无模块驻留实现思路与攻防角度 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.6 无模块驱动-项目框架搭建与内存加载流程 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.7 无模块驱动-内存加载步骤及模块导入信息 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.8 无模块驱动-模块数据验证及状态转换 .sz",
+   "dir": false
+  },
+  {
+   "name": "02.9 无模块驱动-重定位数据校验修正 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.0 无模块驱动-导入模块信息获取 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.1 无模块驱动-通过名称转发导出函数地址 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.2 无模块驱动-导入函数地址表数据修复 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.3 无模块驱动-security cookie fixed .sz",
+   "dir": false
+  },
+  {
+   "name": "03.4 无模块驱动-入口点执行 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.5 无模块驱动-隐藏驱动测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.6 通信隐藏-通信的本质及自定义通信 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.7 通信隐藏-自定义通信思路与安全防御 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.8 通信隐藏-通信协议设计与同步并发处理思路 .sz",
+   "dir": false
+  },
+  {
+   "name": "03.9 通信隐藏-生命周期与权限身份校验 .sz",
+   "dir": false
+  },
+  {
+   "name": "04.0 通信隐藏-通信协议通用库数据 .sz",
+   "dir": false
+  },
+  {
+   "name": "04.1 通信隐藏-CMD命令与统一错误处理 .sz",
+   "dir": false
+  },
+  {
+   "name": "04.2 通信隐藏-通信缓冲区结构设计思路 .sz",
+   "dir": false
+  },
+  {
+   "name": "04.3 通信隐藏-通用头文件共享数据 .sz",
+   "dir": false
+  },
+  {
+   "name": "04.4 通信隐藏-用户态连接驱动初始化magic .sz",
+   "dir": false
+  },
+  {
+   "name": "04.5 通信隐藏-用户态握手连接与痕迹抹除 .sz",
+   "dir": false
+  },
+  {
+   "name": "04.6 通信隐藏-内核态框架初始化 .sz",
+   "dir": false
+  },
+  {
+   "name": "04.7 通信隐藏-驱动工作线程INIT .sz",
+   "dir": false
+  },
+  {
+   "name": "04.8 通信隐藏-定位R3通信进程流程 .sz",
+   "dir": false
+  },
+  {
+   "name": "04.9 通信隐藏-绑定进程及通信关联 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.0 通信隐藏-握手完成与通信接受回调 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.1 通信隐藏-多线程下发包约束与门禁 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.2 通信隐藏-通信发送接口完善 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.3 通信隐藏-抽象类接口对接 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.4 通信隐藏-驱动监听响应请求数据 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.5 通信隐藏-驱动通知用户态响应请求 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.6 通信隐藏-用户态代码审核重构 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.7 通信隐藏-内核态代码审核重构_1 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.8 通信引擎-内核态代码审核重构_2 .sz",
+   "dir": false
+  },
+  {
+   "name": "05.9 通信引擎-无模块无对象无拦截替换HOOK通信测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "06.0 保护进程-ObCallBack保护进程思路 .sz",
+   "dir": false
+  },
+  {
+   "name": "06.1 保护进程-配置操作注册与回调注册结构 .sz",
+   "dir": false
+  },
+  {
+   "name": "06.2 保护进程-内核对象访问拦截过滤测试 .sz",
+   "dir": false
+  },
+  {
+   "name": "06.3 保护进程-PS_PROTECTION .sz",
+   "dir": false
+  },
+  {
+   "name": "06.4 保护进程-HandleTableEntry_Access .sz",
+   "dir": false
+  }
+ ]
+}
